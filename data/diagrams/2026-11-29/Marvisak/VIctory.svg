@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400">
+  <rect width="360" height="400" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 16px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <text x="180" y="30" text-anchor="middle">VIctory 在中間補上平台</text>
+  <rect x="40" y="48" width="280" height="64" fill="#ebe4d4" stroke="#1c1915" stroke-width="2"/>
+  <text x="180" y="76" text-anchor="middle">遊戲的 x86-64 程式碼</text>
+  <text x="180" y="98" text-anchor="middle" class="sub">檔案由使用者自己提供</text>
+  <line x1="180" y1="112" x2="180" y2="138" stroke="#1c1915" stroke-width="2" marker-end="url(#箭頭)"/>
+  <rect x="40" y="142" width="280" height="110" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/>
+  <text x="180" y="168" text-anchor="middle">VIctory</text>
+  <rect x="56" y="182" width="118" height="56" fill="#f4f0e6" stroke="#1c1915" stroke-width="1.5"/>
+  <text x="115" y="207" text-anchor="middle" font-size="15">補上平台</text>
+  <text x="115" y="227" text-anchor="middle" class="sub">像轉接插頭</text>
+  <rect x="186" y="182" width="118" height="56" fill="#f4f0e6" stroke="#1c1915" stroke-width="1.5"/>
+  <text x="245" y="207" text-anchor="middle" font-size="15">翻譯著色器</text>
+  <text x="245" y="227" text-anchor="middle" class="sub">給顯示卡用</text>
+  <line x1="180" y1="252" x2="180" y2="278" stroke="#1c1915" stroke-width="2" marker-end="url(#箭頭)"/>
+  <rect x="40" y="282" width="280" height="64" fill="#ebe4d4" stroke="#1c1915" stroke-width="2"/>
+  <text x="180" y="310" text-anchor="middle">Windows 電腦與顯示卡</text>
+  <text x="180" y="332" text-anchor="middle" class="sub">目前每秒約 1 格畫面</text>
+  <text x="180" y="378" text-anchor="middle" class="sub">狀態截至 2026-11-25</text>
+</svg>

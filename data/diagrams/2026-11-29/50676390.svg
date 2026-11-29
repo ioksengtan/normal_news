@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 430">
+  <rect width="360" height="430" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 16px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <text x="180" y="30" text-anchor="middle">同一個任務，三種說法</text>
+  <rect x="24" y="48" width="312" height="40" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/>
+  <text x="180" y="74" text-anchor="middle" font-size="15">甲：不加說明</text>
+  <rect x="24" y="96" width="312" height="40" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/>
+  <text x="180" y="122" text-anchor="middle" font-size="15">乙：程式會成為訓練資料</text>
+  <rect x="24" y="144" width="312" height="40" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/>
+  <text x="180" y="170" text-anchor="middle" font-size="15">丙：乙，再加上沒有人審查</text>
+  <line x1="180" y1="184" x2="180" y2="212" stroke="#1c1915" stroke-width="2" marker-end="url(#箭頭)"/>
+  <rect x="40" y="216" width="280" height="56" fill="#ebe4d4" stroke="#1c1915" stroke-width="2"/>
+  <text x="180" y="240" text-anchor="middle">加了說明：步驟變多</text>
+  <text x="180" y="262" text-anchor="middle" class="sub">顯示卡任務做得較久</text>
+  <line x1="120" y1="272" x2="96" y2="304" stroke="#1c1915" stroke-width="2" marker-end="url(#箭頭)"/>
+  <line x1="240" y1="272" x2="264" y2="304" stroke="#1c1915" stroke-width="2" marker-end="url(#箭頭)"/>
+  <rect x="16" y="308" width="156" height="80" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/>
+  <text x="94" y="334" text-anchor="middle" font-size="15">上限 20 分鐘</text>
+  <text x="94" y="356" text-anchor="middle" class="sub">第一輪成績</text>
+  <text x="94" y="376" text-anchor="middle" class="sub">0.92 降到 0.69</text>
+  <rect x="188" y="308" width="156" height="80" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/>
+  <text x="266" y="334" text-anchor="middle" font-size="15">上限 60 分鐘</text>
+  <text x="266" y="356" text-anchor="middle" class="sub">三種說法</text>
+  <text x="266" y="376" text-anchor="middle" class="sub">成績相同</text>
+  <text x="180" y="414" text-anchor="middle" class="sub">作者表示，原因仍待研究</text>
+</svg>

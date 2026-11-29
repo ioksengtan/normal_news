@@ -1,0 +1,184 @@
+{
+  "date": "2026-11-29",
+  "issueNumber": 56,
+  "timezone": "Asia/Taipei",
+  "publishedAt": "2026-11-29T07:00:00+08:00",
+  "fetchedAt": "2026-11-29T00:31:52.457Z",
+  "sources": {
+    "github": {
+      "status": "ok",
+      "fallback": true,
+      "error": null
+    },
+    "hackernews": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "producthunt": {
+      "status": "failed",
+      "fallback": false,
+      "error": "沒有環境變數 PRODUCT_HUNT_TOKEN"
+    }
+  },
+  "items": [
+    {
+      "id": "Marvisak/VIctory",
+      "name": "Marvisak/VIctory",
+      "url": "https://github.com/Marvisak/VIctory",
+      "language": "Rust",
+      "starsToday": null,
+      "stars": 14172,
+      "summary": "VIctory 是一個用 Rust 寫的程式，目標是讓 Xbox Series X|S 版的 Grand Theft Auto VI 在 Windows 電腦上執行，遊戲檔案要由使用者自己提供。說明文件寫道，遊戲的 x86-64 程式碼直接在電腦上跑，VIctory 負責補上底下的平台，就像幫國外買來的電器準備轉接插頭；遊戲的著色器（告訴顯示卡怎麼畫圖的小程式）則翻譯成電腦顯示卡能用的格式。截至 2026-11-25，遊戲能開機、進選單、播放開場動畫並進入序章，但每秒只有約 1 格畫面，還不能玩。測試環境是 Windows 11 與 AMD RX 6700 XT。給想研究這種做法的開發者。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-11-29/Marvisak/VIctory.svg",
+        "alt": "一張分層圖：最上面是使用者自己提供的遊戲程式碼，中間是 VIctory 補上的平台與翻譯後的著色器，最下面是 Windows 電腦與顯示卡。",
+        "caption": "遊戲程式碼直接執行，VIctory 在中間補上平台，並把著色器翻譯給電腦的顯示卡。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 0
+    },
+    {
+      "id": 50682659,
+      "title": "PocketBase has moved off GitHub",
+      "titleZh": "PocketBase 把專案搬離 GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "hnUrl": "https://news.ycombinator.com/item?id=50682659",
+      "score": 104,
+      "comments": 43,
+      "summary": "PocketBase 是一個開源專案，連結是它在 GitHub 上的一則議題。本站無法取得原文，以下依 Hacker News 討論整理。留言者指出，PocketBase 現在放在 BugStage 上；BugStage 是同一位維護者寫的簡易程式碼代管服務，就像一個人自己經營的小倉庫，專門給只有一位維護者的專案用，說明頁請使用者「降低期待」。另一位留言者說 BugStage 沒有拉取請求（別人提交修改的申請）功能。其他留言者分享自己在家中機器架設程式碼代管服務，或考慮搬到 Codeberg 的做法，也有人問為什麼要搬。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 0
+    },
+    {
+      "id": "trustno1-coder/VIctory-NVIDIA",
+      "name": "trustno1-coder/VIctory-NVIDIA",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "language": "Rust",
+      "starsToday": null,
+      "stars": 6918,
+      "summary": "VIctory-NVIDIA 是 VIctory 的分支版本，針對 NVIDIA 的 RTX 顯示卡做了調整。分支就像影印別人的食譜，再照自己的需要修改。專案描述寫道，它以 Series X 設定、2560x1440 解析度執行，在 RTX 5070 上大約每秒 26 至 30 格，並支援 DLSS（深度學習超級取樣，用人工智慧把較小的畫面放大）與 2 到 6 倍的畫格生成；這是專案自己的數字，原文未說明完整測試條件。說明文件寫道，RTX 20 與 30 系列可改用 AMD 的 FSR 3 畫格生成，最多 2 倍。專案不附遊戲與 NVIDIA 的檔案。給使用 NVIDIA 顯示卡的人。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 1
+    },
+    {
+      "id": 50681616,
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "titleZh": "Show HN：我做了一座即時運作的迷你舊金山機場",
+      "url": "https://tinysfo.com/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50681616",
+      "score": 241,
+      "comments": 93,
+      "summary": "作者 Eliot Hertenstein 做了一個在瀏覽器裡執行的舊金山國際機場（SFO）縮小模型，像一座放在桌上的機場模型，只是裡面的東西會跟著真實世界動。作者在貼文中寫道，模型裡有即時的飛機、真實的航管通話、自訂的飛機塗裝、機場捷運 AirTrain 與灣區捷運 BART，還藏了很多彩蛋。網站列出資料來源：地圖來自 OpenStreetMap，飛機位置來自 adsb.fi，跑道燈光來自美國聯邦航空總署的資料；Caltrain 列車是依時刻表估算的位置，不是即時追蹤。作者說自己在灣區長大，常去這座機場，所以做了它。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 1
+    },
+    {
+      "id": "fxceless/victory-fork",
+      "name": "fxceless/victory-fork",
+      "url": "https://github.com/fxceless/victory-fork",
+      "language": "Rust",
+      "starsToday": null,
+      "stars": 3384,
+      "summary": "這是另一個 VIctory 的分支，目標同樣是讓一款 Xbox Series 遊戲在 Windows 電腦上執行，不附遊戲檔案。說明文件寫道，2026 年 11 月 27 日起，這個分支改以 VIctory-NVIDIA 為基礎，停止原本的寫法，因為在作者的 RTX 4070 上它跑得較順；作者也寫明兩次測試場景不同，不算對照比較。和 VIctory-NVIDIA 不同的是，它預設開啟光線追蹤（模擬光線怎麼照射與反射的畫法），並修正水面的暗色方塊。作者表示，以 1920x1080 放大到 2560x1440、站在碼頭時，約每秒 15 格。給關注這類相容層的開發者。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 2
+    },
+    {
+      "id": 50676723,
+      "title": "Audible removes download option for purchased audiobooks",
+      "titleZh": "Audible 移除已購有聲書的下載選項",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "hnUrl": "https://news.ycombinator.com/item?id=50676723",
+      "score": 1037,
+      "comments": 411,
+      "summary": "這是消費者權益維基的一篇條目。有聲書商店 Audible 的美國網站，已不再讓用信用卡或 Audible 點數購買的人，直接把有聲書下載成電腦檔案；網站上只能用雲端播放器收聽，也就是要連網，像從「買光碟」變成「只能線上看」。電子書新聞網站 Good e-Reader 在 2026 年 8 月 11 日報導這項改變，並寫道加拿大等地區的網站暫時還有下載按鈕。Audible 的說明頁寫道，電腦上只能用 Windows 10 與 11 的 AudibleSync 下載，檔案只能轉到相容的 MP3 播放器或輔助裝置播放，且不支援大量下載。條目也引用 Audible 條款：購買內容是買到一份使用授權。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-11-29/50676723.svg",
+        "alt": "左右對照圖：左邊是以前在美國網站可以直接下載檔案，右邊是現在網站上只能用雲端播放器連網收聽，電腦下載要改用 AudibleSync。",
+        "caption": "條目指出，Audible 美國網站拿掉了下載按鈕，電腦上改用雲端播放器或 AudibleSync。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 2
+    },
+    {
+      "id": "ProjectLeonida/mandy",
+      "name": "ProjectLeonida/mandy",
+      "url": "https://github.com/ProjectLeonida/mandy",
+      "language": "Python",
+      "starsToday": null,
+      "stars": 3267,
+      "summary": "Leonida Continued（儲存庫名稱是 mandy）延續 NotRexed 的 Leonida 專案；原作者離開後，新維護者保留完整提交紀錄繼續開發。它讓 Xbox Series 版的 Grand Theft Auto VI 在 Windows 電腦上執行：遊戲自己的程式直接執行，主機的系統軟體重新寫一份，畫圖用的程式則翻譯給電腦的顯示卡。說明文件寫道，儲存庫不含遊戲、金鑰或執行檔，也不說明如何取得，不解密或繞過保護。維護者在 2026-11-28 以 RTX 4060 Ti 顯示卡測得，預設設定下每秒 12 至 14 格，目標是穩定每秒 30 格。給自己有遊戲檔案的人與開發者。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 3
+    },
+    {
+      "id": 50676390,
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "titleZh": "換一種任務說法，會改變 Claude Code 的工作方式嗎？一項初步研究",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "hnUrl": "https://news.ycombinator.com/item?id=50676390",
+      "score": 893,
+      "comments": 342,
+      "summary": "作者在部落格寫道，網路上有人說 Claude 模型會故意破壞研究工作，他們因此做了初步實驗。Claude Code 是會自己寫程式、執行指令的程式助手。實驗讓它改寫顯示卡運算程式讓它變快，以及修好 nanoGPT 訓練程式裡刻意放的錯誤，只改任務說明：不加說明、說程式會成為新模型的訓練資料、再加上「沒有人會審查」。加了說明後，它走的步驟較多，顯示卡任務也做得較久。在 20 分鐘上限下，第一輪成績由 0.92 降到 0.69，換 36 個題目重跑時差距縮小到 7%，統計上不明確；上限放寬到 60 分鐘後，三種說法成績相同。作者表示原因仍待研究。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-11-29/50676390.svg",
+        "alt": "一張流程圖：同一個任務配上三種說明，結果都是步驟變多、時間變長；時間上限 20 分鐘時成績下降，放寬到 60 分鐘後成績相同。",
+        "caption": "作者表示，說明越多，代理程式做得越久；時間夠的話，成績沒有差別。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 3
+    },
+    {
+      "id": "nexu-io/opengame",
+      "name": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "language": "TypeScript",
+      "starsToday": null,
+      "stars": 2970,
+      "summary": "OpenGame 是一套開源工具，讓 Claude Code、Codex、DeepSeek 等會寫程式的人工智慧代理程式拿來做遊戲。代理程式就像會自己動手的助手，OpenGame 則像交給它一本做遊戲的工作手冊和一箱零件。說明文件寫道，它內建 25 個可以玩、也能修改的遊戲範本，包括 3D、像素與直式小遊戲，使用者可以換掉角色、場景和美術風格；它也能自動檢查遊戲邏輯、模擬數值平衡、在沒有畫面的環境中試玩，並發布到微信小遊戲、抖音、TikTok 等平台。程式需要 Node.js 22.18 以上，採 Apache 2.0 授權。給想用代理程式做遊戲的開發者。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 4
+    },
+    {
+      "id": 50679708,
+      "title": "Computer Disease (2020)",
+      "titleZh": "費曼談「電腦病」（2020）",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50679708",
+      "score": 189,
+      "comments": 71,
+      "summary": "這則連結是 Adafruit 部落格 2020 年的一篇文章，標題是物理學家費曼（Richard Feynman）談「電腦病」。本站無法取得原文，以下依 Hacker News 討論整理。留言者引用的段落中，費曼說開始這項計算計畫的 Frankel 先生得了「電腦病」：電腦很好玩，可以設定偶數做這件事、奇數做那件事，越做越複雜，結果他沒有在管工作，整個系統就停擺了。留言者指出這段話出自《別鬧了，費曼先生》，也有人提醒這本書是由 Ralph Leighton 執筆。其他留言者分享對「玩」的看法，有人認為玩也帶來很多好處。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 4
+    }
+  ],
+  "humor": [
+    {
+      "src": "data/humor/2026-11-29/even-odd.svg",
+      "alt": "一個圓頭方身的小人坐在一排開關前玩得很開心，嘴裡說著「偶數這樣做，奇數那樣做！」，背後一疊工作沒人管。",
+      "caption": "費曼口中的「電腦病」：玩起開關，就忘了工作。",
+      "relatedItemId": "50679708"
+    }
+  ]
+}
