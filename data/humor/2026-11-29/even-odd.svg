@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320">
+  <rect width="360" height="320" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 16px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+  </style>
+  <text x="180" y="30" text-anchor="middle">今日一笑</text>
+  <rect x="16" y="44" width="232" height="40" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/>
+  <text x="132" y="70" text-anchor="middle" font-size="15">「偶數這樣做，奇數那樣做！」</text>
+  <line x1="80" y1="84" x2="74" y2="100" stroke="#1c1915" stroke-width="2"/>
+  <circle cx="70" cy="122" r="20" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/>
+  <circle cx="63" cy="118" r="2" fill="#1c1915"/>
+  <circle cx="77" cy="118" r="2" fill="#1c1915"/>
+  <path d="M62,128 Q70,136 78,128" fill="none" stroke="#1c1915" stroke-width="2"/>
+  <rect x="48" y="144" width="44" height="64" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/>
+  <line x1="92" y1="160" x2="116" y2="170" stroke="#1c1915" stroke-width="2"/>
+  <rect x="112" y="160" width="120" height="50" fill="#ebe4d4" stroke="#1c1915" stroke-width="2"/>
+  <rect x="124" y="172" width="12" height="26" fill="#fffdf8" stroke="#1c1915" stroke-width="1.5"/>
+  <rect x="146" y="172" width="12" height="26" fill="#1c1915"/>
+  <rect x="168" y="172" width="12" height="26" fill="#fffdf8" stroke="#1c1915" stroke-width="1.5"/>
+  <rect x="190" y="172" width="12" height="26" fill="#1c1915"/>
+  <rect x="212" y="172" width="12" height="26" fill="#fffdf8" stroke="#1c1915" stroke-width="1.5"/>
+  <rect x="266" y="176" width="64" height="12" fill="#fffdf8" stroke="#1c1915" stroke-width="1.5"/>
+  <rect x="270" y="164" width="64" height="12" fill="#fffdf8" stroke="#1c1915" stroke-width="1.5"/>
+  <rect x="264" y="152" width="64" height="12" fill="#fffdf8" stroke="#1c1915" stroke-width="1.5"/>
+  <rect x="268" y="140" width="64" height="12" fill="#fffdf8" stroke="#1c1915" stroke-width="1.5"/>
+  <text x="298" y="208" text-anchor="middle" class="sub">工作</text>
+  <rect x="20" y="238" width="320" height="64" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/>
+  <text x="180" y="262" text-anchor="middle">玩起開關，就忘了工作。</text>
+  <text x="180" y="286" text-anchor="middle" class="sub">費曼說，這就是「電腦病」</text>
+</svg>
