@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400">
+  <rect width="360" height="400" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 16px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <text x="180" y="30" text-anchor="middle">替軟體做一支打字的遙控器</text>
+  <rect x="40" y="48" width="280" height="62" fill="#ebe4d4" stroke="#1c1915" stroke-width="2"/>
+  <text x="180" y="75" text-anchor="middle">既有的軟體</text>
+  <text x="180" y="97" text-anchor="middle" class="sub">例如 GIMP、Blender、Zoom</text>
+  <line x1="180" y1="110" x2="180" y2="134" stroke="#1c1915" stroke-width="2" marker-end="url(#箭頭)"/>
+  <rect x="40" y="138" width="280" height="80" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/>
+  <text x="180" y="164" text-anchor="middle">CLI-Anything</text>
+  <g fill="#f4f0e6" stroke="#1c1915" stroke-width="1.5">
+    <rect x="56" y="180" width="28" height="24"/><rect x="92" y="180" width="28" height="24"/>
+    <rect x="128" y="180" width="28" height="24"/><rect x="164" y="180" width="28" height="24"/>
+    <rect x="200" y="180" width="28" height="24"/><rect x="236" y="180" width="28" height="24"/>
+    <rect x="272" y="180" width="28" height="24"/>
+  </g>
+  <text x="70" y="197" text-anchor="middle" font-size="13">1</text><text x="106" y="197" text-anchor="middle" font-size="13">2</text>
+  <text x="142" y="197" text-anchor="middle" font-size="13">3</text><text x="178" y="197" text-anchor="middle" font-size="13">4</text>
+  <text x="214" y="197" text-anchor="middle" font-size="13">5</text><text x="250" y="197" text-anchor="middle" font-size="13">6</text>
+  <text x="286" y="197" text-anchor="middle" font-size="13">7</text>
+  <line x1="180" y1="218" x2="180" y2="242" stroke="#1c1915" stroke-width="2" marker-end="url(#箭頭)"/>
+  <rect x="40" y="246" width="280" height="62" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/>
+  <text x="180" y="273" text-anchor="middle">命令列介面（CLI）</text>
+  <text x="180" y="295" text-anchor="middle" class="sub">打字下指令，不必點按鈕</text>
+  <line x1="180" y1="308" x2="180" y2="332" stroke="#1c1915" stroke-width="2" marker-end="url(#箭頭)"/>
+  <rect x="40" y="336" width="280" height="50" fill="#ebe4d4" stroke="#1c1915" stroke-width="2"/>
+  <text x="180" y="367" text-anchor="middle">人工智慧代理程式來操作</text>
+</svg>
