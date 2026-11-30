@@ -1,0 +1,184 @@
+{
+  "date": "2026-11-30",
+  "issueNumber": 57,
+  "timezone": "Asia/Taipei",
+  "publishedAt": "2026-11-30T07:00:00+08:00",
+  "fetchedAt": "2026-11-30T00:31:31.853Z",
+  "sources": {
+    "github": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "hackernews": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "producthunt": {
+      "status": "failed",
+      "fallback": false,
+      "error": "沒有環境變數 PRODUCT_HUNT_TOKEN"
+    }
+  },
+  "items": [
+    {
+      "id": "elementalsouls/Claude-BugHunter",
+      "name": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "language": "Python",
+      "starsToday": 1221,
+      "stars": 28573,
+      "summary": "claude-bughunter 是一組給 Claude Code 用的技能包。技能包就像放進工具箱的一本操作手冊，人工智慧助手讀了，才知道某件事要怎麼做。說明文件寫道，它有 85 個技能與 16 個斜線指令，內容整理自 681 份已公開的漏洞回報，涵蓋 24 類常見漏洞。用途是漏洞懸賞（替公司找出安全漏洞並領取獎金）、網頁應用程式的滲透測試，以及從網際網路對企業系統做紅隊演練（由人扮演攻擊者，檢查防守是否有破口）。內容分成四層：思考方法、找網頁漏洞、測試對外的企業系統、驗證與撰寫報告。說明文件也寫明，進入內部網路之後的橫向移動等階段不在範圍內。給從事資安測試的人使用。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-11-30/elementalsouls/Claude-BugHunter.svg",
+        "alt": "四個由上往下排的方框，依序是思考方法、找網頁漏洞、測試對外的企業系統、驗證與撰寫報告，旁邊標著 85 個技能與 681 份公開回報。",
+        "caption": "claude-bughunter 的四層內容：先想方法，再找漏洞、測對外系統，最後驗證並寫報告。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 0
+    },
+    {
+      "id": 50693315,
+      "title": "Banned from Google?",
+      "titleZh": "帳號被 Google 停用之後怎麼辦",
+      "url": "https://bannedfromgoogle.com/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50693315",
+      "score": 142,
+      "comments": 61,
+      "summary": "bannedfromgoogle 是一個網站，替 Google 帳號被停用、或想事先準備的人，整理替換 Google 服務的步驟。網站寫道，申訴值得提出，但不能當作讓生活照常運作的計畫。它列出 19 份服務指南，最先處理的五項是 Google Authenticator（產生六位數登入碼的程式）、「用 Google 登入」按鈕、Gmail、存在 Chrome 的密碼與 Google Voice，因為這些常是其他帳號找回密碼的管道，就像一把鑰匙掉了，整串門都打不開。網站另有登入盤點、資料匯出與事先準備的清單。網站說明自己與 Google 無關，也不能保證幫人恢復帳號，清單只存在使用者的瀏覽器裡。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 0
+    },
+    {
+      "id": "HKUDS/CLI-Anything",
+      "name": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "language": "Python",
+      "starsToday": 622,
+      "stars": 68163,
+      "summary": "CLI-Anything 想讓既有的軟體都能用命令列介面（command-line interface，CLI）操作，讓人工智慧代理程式（能自己動手完成任務的人工智慧助手）直接使用。命令列介面就像一支用打字下指令的遙控器，不必用滑鼠點按鈕。專案提供分成 7 個階段的產生流程，替軟體做出這種遙控器，說明文件的例子有 GIMP、Blender、LibreOffice 與 Zoom。另有 CLI-Hub 目錄，可以瀏覽、安裝社群做好的工具。說明文件寫道，它可以搭配 Claude Code、Cursor 等工具。給想讓人工智慧助手操作桌面軟體的開發者。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-11-30/HKUDS/CLI-Anything.svg",
+        "alt": "左邊是一般軟體的方框，中間是 CLI-Anything 的 7 個階段，產生一支打字下指令的遙控器，右邊是人工智慧代理程式拿著遙控器操作軟體。",
+        "caption": "CLI-Anything 替既有軟體做出命令列介面，像一支打字下指令的遙控器，交給人工智慧代理程式使用。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 1
+    },
+    {
+      "id": 50692564,
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "titleZh": "麻省理工學院的密碼學研討會曾排了一場「理解 Anthropic 的結果」座談",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "hnUrl": "https://news.ycombinator.com/item?id=50692564",
+      "score": 268,
+      "comments": 156,
+      "summary": "連結是 GitHub 上 zkpstandard/latticefrontier 專案的一筆提交（commit），也就是一次修改紀錄。這是一場研討會的議程網頁。這筆修改把中午 12:00 到 12:30 那場座談的標題，從「Understanding the Anthropic results」改成「Discussion」。Hacker News 留言者指出，這個時段在會議開始前標示為「待公布」；也有留言者引述他人說法，認為這件事對研究密碼系統以外的人影響不大。原文沒有說明「Anthropic 的結果」是什麼。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 1
+    },
+    {
+      "id": "jingyaogong/minimind",
+      "name": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "language": "Python",
+      "starsToday": 353,
+      "stars": 72970,
+      "summary": "MiniMind 是一個教人從零開始訓練小型大型語言模型（large language model，LLM）的開源專案。大型語言模型就像讀過大量文字、能接著往下寫的文字接龍高手。說明文件寫道，主線模型約有 6,400 萬個參數，體積約是 GPT-3 的 2700 分之一；「2 小時」是在單張 NVIDIA 3090 顯示卡上跑完一輪監督微調的實測時間，「3 塊錢」是同一時段租用顯示卡的費用。專案用 PyTorch 從頭寫出核心程式，涵蓋資料清理、預訓練、微調與強化學習等步驟，不依賴第三方套件的高階介面。作者說，它也是一套給入門者的教學。授權是 Apache 2.0。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 2
+    },
+    {
+      "id": 50690685,
+      "title": "Why I can't sell you a €1 email inbox",
+      "titleZh": "為什麼我不能賣你每月 1 歐元的電子郵件信箱",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50690685",
+      "score": 627,
+      "comments": 303,
+      "summary": "作者經營 Ghost 網站代管服務 Magic Pages，公司在奧地利。他在歐洲的伺服器上，用開源郵件伺服器 Stalwart 做好了每月 1 歐元的電子郵件信箱；問卷中有 23 位客戶表示願意付費。作者寫道，依歐盟網路安全指令 NIS2，提供公開電子通訊服務的業者不論規模都要納管，電子郵件也算在內，賣出第一個信箱，整間公司就要遵守規定。他說相關文件大約一天就能準備好，問題在第 26 條：通訊業者要向每一個提供服務的國家分別登記，就像同一張證件要到 25 個窗口各辦一次，而 Magic Pages 在 25 個歐盟國家有客戶。作者已請商會確認他的解讀，信箱目前暫不開放。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-11-30/50690685.svg",
+        "alt": "左邊是一個每月 1 歐元的信箱，箭頭分到右邊 25 個小方格，代表要向 25 個國家分別登記。",
+        "caption": "依作者的解讀，賣出一個信箱，就要向 25 個有客戶的歐盟國家分別登記。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 2
+    },
+    {
+      "id": "firecrawl/firecrawl",
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "language": "TypeScript",
+      "starsToday": 655,
+      "stars": 212964,
+      "summary": "Firecrawl 把網站內容轉成整理好的文字，交給人工智慧代理程式使用。它像一台影印機，把雜亂的網頁印成只剩內文的乾淨稿紙，格式是 Markdown（用簡單符號標出標題與清單的純文字格式）。說明文件列出三種用法：在自己電腦上執行的 Firecrawl Local、官方代管的 Firecrawl Cloud，以及自己架設伺服器；Cloud 版另有 550 多個資料來源。Local 版可以抓單一網頁、爬整個網站、列出所有網址，也能把自己加進 Claude Code、Cursor 等工具，成為模型情境協定（Model Context Protocol，MCP）伺服器。主要授權是 AGPL-3.0。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 3
+    },
+    {
+      "id": 50693326,
+      "title": "Are atmospheric CO2 levels lowering our intelligence and making us anxious?",
+      "titleZh": "大氣二氧化碳濃度上升，是否讓我們變笨又焦慮？",
+      "url": "https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious",
+      "hnUrl": "https://news.ycombinator.com/item?id=50693326",
+      "score": 62,
+      "comments": 23,
+      "summary": "連結是 ResearchGate 上的一篇論文頁面。本站無法取得原文，以下依 Hacker News 討論整理。論文標題問的是：大氣中的二氧化碳濃度上升，是否正在降低人類的智力、讓人更焦慮。有留言者分享，自己用二氧化碳感測器搭配自動開關的通風扇，把室內濃度壓在 1,000 ppm 以下；ppm 是濃度單位，意思是一百萬份空氣裡有幾份。也有留言者附上一篇期刊文章與先前的相關討論，另有人說網站要求關閉廣告阻擋器，所以看不到原文。討論中的看法各不相同，論文的研究方法與結論，本站無法確認。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 3
+    },
+    {
+      "id": "nginx/nginx",
+      "name": "nginx/nginx",
+      "url": "https://github.com/nginx/nginx",
+      "language": "C",
+      "starsToday": 94,
+      "stars": 33872,
+      "summary": "這是 NGINX 開源版的官方儲存庫。NGINX 是一套網頁伺服器，也可以當負載平衡器、反向代理、應用程式介面（application programming interface，API）閘道與內容快取。負載平衡器就像餐廳門口的帶位員，把客人分到不同的桌子，讓每張桌子不會太擠。說明文件寫道，NGINX 由一個主行程管理多個工作行程，工作行程的數量可以在設定檔指定，或依處理器核心數自動調整；功能由一個個模組組成，也能事後載入動態模組。授權是類似 BSD 的兩條款授權，F5 公司另外提供企業版與商業支援。Windows 版目前仍屬概念驗證階段，只建議用於開發與測試。給架設網站的人與系統管理員。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 4
+    },
+    {
+      "id": 50693623,
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "titleZh": "藍綠菌能適應模擬的火星環境",
+      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50693623",
+      "score": 24,
+      "comments": 1,
+      "summary": "這篇報導介紹一項實驗：研究人員在實驗室培養藍綠菌 Synechococcus nidulans CCALA 188，看它能不能在模擬火星的條件下生長。藍綠菌是會行光合作用的微生物，像一座能用陽光和廢料做出養分的小工廠。他們把模擬火星土壤泡水濾出的液體，和稀釋過的人造尿液混合，取代 40% 的培養液；在一般空氣下，生長沒有受阻，抗氧化能力增加 33%。改通入純二氧化碳時，培養液很快變酸，前六天生長被壓住，之後細胞適應，濃度回到起始水準；蛋白質與醣類減少，脂質比例增加。研究團隊有 Mattia Casula 等六人。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 4
+    }
+  ],
+  "humor": [
+    {
+      "src": "data/humor/2026-11-30/one-euro-forms.svg",
+      "alt": "一個圓頭方身的小人捧著寫著 1 歐元的信封，面前是一疊高高的登記表，上面寫著 25 份。",
+      "caption": "信箱一個月 1 歐元，登記表要 25 份。",
+      "relatedItemId": "50690685"
+    }
+  ]
+}
