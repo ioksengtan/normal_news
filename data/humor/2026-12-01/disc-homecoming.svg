@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320">
+  <rect width="360" height="320" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 16px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <rect x="220" y="70" width="120" height="190" fill="#ebe4d4" stroke="#1c1915" stroke-width="2"/>
+  <rect x="236" y="54" width="88" height="26" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/>
+  <text x="280" y="73" text-anchor="middle" font-size="14">4K 光碟</text>
+  <line x1="220" y1="140" x2="340" y2="140" stroke="#1c1915" stroke-width="2"/>
+  <line x1="220" y1="200" x2="340" y2="200" stroke="#1c1915" stroke-width="2"/>
+  <g fill="#fffdf8" stroke="#1c1915" stroke-width="1.5">
+    <rect x="232" y="104" width="14" height="36"/><rect x="250" y="104" width="14" height="36"/>
+  </g>
+  <text x="300" y="180" text-anchor="middle" class="sub">空位</text>
+  <circle cx="90" cy="170" r="40" fill="#fffdf8" stroke="#1c1915" stroke-width="2.5"/>
+  <circle cx="90" cy="170" r="9" fill="#f4f0e6" stroke="#1c1915" stroke-width="2"/>
+  <circle cx="76" cy="156" r="3" fill="#1c1915"/><circle cx="104" cy="156" r="3" fill="#1c1915"/>
+  <path d="M78,188 Q90,196 102,188" fill="none" stroke="#1c1915" stroke-width="2"/>
+  <line x1="74" y1="210" x2="68" y2="250" stroke="#1c1915" stroke-width="2"/>
+  <line x1="106" y1="210" x2="112" y2="250" stroke="#1c1915" stroke-width="2"/>
+  <line x1="130" y1="175" x2="148" y2="205" stroke="#1c1915" stroke-width="2"/>
+  <rect x="138" y="205" width="36" height="28" rx="3" fill="#ebe4d4" stroke="#1c1915" stroke-width="2"/>
+  <path d="M150,205 L150,199 L162,199 L162,205" fill="none" stroke="#1c1915" stroke-width="2"/>
+  <rect x="14" y="40" width="170" height="56" rx="10" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/>
+  <path d="M80,96 L90,116 L100,96" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/>
+  <rect x="81" y="92" width="18" height="6" fill="#fffdf8"/>
+  <text x="99" y="64" text-anchor="middle">我回來了。</text>
+  <text x="99" y="86" text-anchor="middle" class="sub">只有 4K 的喔</text>
+  <line x1="20" y1="260" x2="340" y2="260" stroke="#1c1915" stroke-width="2"/>
+  <text x="180" y="296" text-anchor="middle" class="sub">百思買門市重新上架 4K 超高畫質光碟</text>
+</svg>

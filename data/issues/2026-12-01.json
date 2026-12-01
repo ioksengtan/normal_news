@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-01",
+  "issueNumber": 58,
+  "timezone": "Asia/Taipei",
+  "publishedAt": "2026-12-01T07:00:00+08:00",
+  "fetchedAt": "2026-12-01T00:31:41.770Z",
+  "sources": {
+    "github": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "hackernews": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "producthunt": {
+      "status": "failed",
+      "fallback": false,
+      "error": "沒有環境變數 PRODUCT_HUNT_TOKEN"
+    }
+  },
+  "items": [
+    {
+      "id": "openvinotoolkit/openvino",
+      "name": "openvinotoolkit/openvino",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "language": "C++",
+      "starsToday": 143,
+      "stars": 13307,
+      "summary": "OpenVINO 是一套開源工具組，用來最佳化並部署深度學習模型，讓模型在電腦上做推論（用訓練好的模型去回答新問題）。開源工具組就像一盒大家都能拿來用、也能改的工具箱。說明文件寫道，它可以讀進用 PyTorch、TensorFlow、ONNX、Keras、PaddlePaddle、JAX 等框架訓練的模型，轉換後不必再裝原本的框架。它支援在中央處理器（x86、ARM）、Intel 的圖形處理器，以及 Intel 的神經處理器（NPU）上執行，用途包括影像辨識、語音辨識與大型語言模型。可以用 pip install -U openvino 安裝。給要把人工智慧模型放進產品或裝置的開發者。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-01/openvinotoolkit/openvino.svg",
+        "alt": "左邊是 PyTorch、TensorFlow、ONNX 三個模型方框，箭頭指向中間的 OpenVINO 轉換，再分到右邊的中央處理器、圖形處理器、神經處理器三個方框。",
+        "caption": "OpenVINO 把不同框架訓練的模型轉換後，放到中央處理器、圖形處理器或神經處理器上做推論。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 0
+    },
+    {
+      "id": 50707834,
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "titleZh": "密碼事件審查小組對 Anthropic 格密碼研究結果的初步評估",
+      "url": "https://cirg.org/statements/1/?dedupe",
+      "hnUrl": "https://news.ycombinator.com/item?id=50707834",
+      "score": 213,
+      "comments": 135,
+      "summary": "這篇聲明由密碼事件審查小組（CIRG）在 2026 年 11 月 30 日發表。格密碼是一類「後量子密碼」，也就是設計來防範未來量子電腦破解的加密方法。聲明寫道，Anthropic 在 11 月 16 日把一批研究結果交給他們，主要是一種用量子電腦攻擊「結構化格」問題的新演算法。小組表示，用在美國國家標準與技術研究院（NIST）的 ML-KEM 與 ML-DSA 標準上，這個攻擊需要的計算量遠多於已知的攻擊，而已知的攻擊本來就無法實際執行；它的意義在於理論上的增長速度。Anthropic 表示沒有找到對一般電腦攻擊的改進。小組建議繼續換用後量子密碼，並選用最高的安全等級。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-01/50707834.svg",
+        "alt": "一條代表計算量的長尺，左邊標著已知攻擊，已經在實際能做到的範圍之外，右邊更遠處標著 Anthropic 的新攻擊。",
+        "caption": "依 CIRG 的評估：用在 NIST 現行標準上，新攻擊需要的計算量比已知攻擊多很多，而已知攻擊本來就做不到。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 0
+    },
+    {
+      "id": "cathrynlavery/diagram-design",
+      "name": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "language": "HTML",
+      "starsToday": 683,
+      "stars": 76213,
+      "summary": "diagram-design 是一個給人工智慧程式助手用的技能（skill）。技能就像交給助手的一份工作說明書，助手讀了就知道某類工作要怎麼做。這個技能讓助手畫圖表，輸出成一個獨立的 HTML 檔，裡面用 SVG（用文字描述圖形的格式）畫圖，雙擊就能在瀏覽器打開。說明文件寫道，它有 52 種圖表類型，例如架構圖、流程圖、時序圖與狀態圖，每種有淺色、深色與編輯風格三個版本，不需要建置步驟或 JavaScript。使用者也可以給它一個網址，讓它取用該網站的配色與字型。它可以裝在 Claude Code、Codex、Cursor、GitHub Copilot 等工具上，授權是 MIT。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 1
+    },
+    {
+      "id": 50707904,
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "titleZh": "針對整數格與模格、計算量極大的準多項式時間量子演算法（PDF）",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "hnUrl": "https://news.ycombinator.com/item?id=50707904",
+      "score": 113,
+      "comments": 43,
+      "summary": "連結是 Anthropic 在 GitHub 上 formal-math 專案裡的一篇論文 PDF。本站沒有讀取 PDF 本身，以下依同一資料夾的說明文件整理。這個資料夾有四篇關於格問題與格密碼的論文，以及用 Lean 4 寫成的形式化證明，也就是把數學證明寫成電腦能逐步檢查的程式，像讓機器一行一行對答案。說明文件寫道，結果由 Anthropic 內部的研究用 Claude 模型發現，形式化由人工智慧模型撰寫。第一篇提出一種量子演算法，在理論上能於準多項式時間解出某些模格問題。說明文件也寫明，這些結果是漸近的，演算法對 ML-KEM 與 ML-DSA 的參數並不實用。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 1
+    },
+    {
+      "id": "mvanhorn/last30days-skill",
+      "name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "language": "Python",
+      "starsToday": 763,
+      "stars": 78224,
+      "summary": "last30days 是一個人工智慧代理程式（能自己動手完成任務的人工智慧助手）用的技能。使用者輸入一個主題，例如一個人或一家公司，它會同時去 Reddit、X、YouTube、TikTok、Hacker News、Polymarket（用金錢下注預測事件的網站）與 GitHub 等來源，搜尋過去 30 天的內容。說明文件寫道，結果會依按讚數、留言數、相關程度與新舊程度評分，把不同平台上談同一件事的內容合併，再整理成一份註明來源的摘要。像一位先替你翻過各個論壇的助理。可以安裝在 Claude Code、Codex、Cursor、Gemini CLI 等工具。給想先了解某個主題近況的人使用。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 2
+    },
+    {
+      "id": 50705136,
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "titleZh": "CrowdGPT：大家一起用自己的電腦訓練的人工智慧模型",
+      "url": "https://www.crowdgpt.net/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50705136",
+      "score": 270,
+      "comments": 106,
+      "summary": "CrowdGPT 是一個由社群一起訓練語言模型的計畫。它不使用資料中心，而是讓志願者在自己的電腦上執行程式，用閒置的顯示卡幫忙訓練，就像很多人各抄一小段，合起來完成一本書。網站寫道，流程分四步：伺服器發給每台電腦 10MB 的公開資料與最新模型；電腦在本機訓練，只把模型的變化量傳回去；伺服器檢查這些變化量的大小與數值，擋掉異常的更新；通過的更新定期平均後併入模型，並公開在 Hugging Face 上。第一版模型有 10 億個參數。網站表示，客戶端是一個可閱讀的 Python 檔，不會讀取使用者的個人檔案。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-01/50705136.svg",
+        "alt": "四個由上往下排的方框：分派資料、在自己電腦訓練、伺服器檢查、平均後併入模型，最後一格有箭頭繞回第一格。",
+        "caption": "CrowdGPT 的四個步驟：分派資料、本機訓練、檢查更新、平均併入模型。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 2
+    },
+    {
+      "id": "google-labs-code/stitch-skills",
+      "name": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "language": "TypeScript",
+      "starsToday": 571,
+      "stars": 14855,
+      "summary": "stitch-skills 是 Google Labs 為介面設計服務 Google Stitch 整理的一組代理程式技能。技能就像交給人工智慧助手的工作說明書。這些技能必須搭配 Stitch 的 MCP 伺服器（Model Context Protocol，模型情境協定，讓助手連上外部服務的接頭規格）使用。內容分三組：設計組可從文字或圖片產生畫面，或把前端程式碼轉成設計；建置組可把畫面轉成 React 或 React Native 元件；工具組可整理設計規範檔、改寫提示詞。說明文件列出可搭配 Codex、Claude Code、Cursor 等工具。給用人工智慧助手做網頁介面的人。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 3
+    },
+    {
+      "id": 50707866,
+      "title": "Best Buy will officially sell physical media in stores again",
+      "titleZh": "百思買門市將重新販售實體影音光碟",
+      "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50707866",
+      "score": 61,
+      "comments": 27,
+      "summary": "這篇文章由 Media4k 在 2026 年 11 月 30 日刊出，引述 Media Play News 與 CNET 的報導。美國電子產品零售商百思買（Best Buy）在 2023 年宣布全面停售 DVD 與藍光光碟。文章寫道，執行長 Jason Bonfig 在上週的財報電話會議上表示，因為收藏者的興趣增加，大多數門市會重新販售新上市的 4K 超高畫質光碟，但一般 DVD 不會回來。這次是從電影《奧德賽》開始，先在門市前方擺小型展示架，之後在網路上推出更多選擇。文章也引用數字：實體影音銷售額從 2005 年的 160 億美元，降到 2024 年的不到 10 億美元。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 3
+    },
+    {
+      "id": "mjmirza/app-store-compliance",
+      "name": "mjmirza/app-store-compliance",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "language": "Shell",
+      "starsToday": 538,
+      "stars": 9777,
+      "summary": "app-store-compliance 是一份公開的手冊加一支檢查腳本，目的是在 iOS 與 Android 應用程式送審前，先找出可能被 App Store 或 Google Play 退件的原因。它就像出門前對照的檢查清單。專案描述寫道，它整理了 128 種有記錄的退件情況與修正方法，追蹤 117 個期限，包含歐盟人工智慧法案、兒童線上隱私保護法等規定。執行兩行指令就能掃描專案，結果分成 BLOCKED（發現嚴重風險）、CLEAR（程式碼沒有嚴重風險）等。說明文件寫明，掃描不保證過審，帳號與商店頁面仍要人自己檢查。給上架應用程式的開發者。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 4
+    },
+    {
+      "id": 50701252,
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "titleZh": "Anthropic 一篇密碼分析論文的標題提前外流",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "hnUrl": "https://news.ycombinator.com/item?id=50701252",
+      "score": 499,
+      "comments": 693,
+      "summary": "連結是一則 X（舊稱推特）貼文。該網站的 robots.txt 不允許本站抓取，所以以下依 Hacker News 討論整理。發文者另外附上英國《衛報》的報導與電腦科學家 Scott Aaronson 部落格的連結。有留言者引述 Aaronson 的說法：一位事先得知研究內容的人，在網路上公布了論文標題的雜湊值（把文字算成一串固定長度的代碼，像先封進信封再蓋章，日後可以證明自己早就知道）；之後另一個人用 Gemini 與 Fable 模型，逐一猜測可能的標題，對出了答案。另有留言者整理，這項研究是對格密碼的理論量子攻擊，還不是需要立刻更換系統的漏洞。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 4
+    }
+  ],
+  "humor": [
+    {
+      "src": "data/humor/2026-12-01/disc-homecoming.svg",
+      "alt": "一片光碟提著小行李箱，走回貼著「4K 光碟」標示的商店貨架，店員舉手打招呼。",
+      "caption": "百思買門市重新上架 4K 超高畫質光碟。",
+      "relatedItemId": "50707866"
+    }
+  ]
+}
