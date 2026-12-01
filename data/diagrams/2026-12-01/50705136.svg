@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400">
+  <rect width="360" height="400" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 16px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <text x="180" y="30" text-anchor="middle">CrowdGPT 一輪訓練</text>
+  <g fill="#fffdf8" stroke="#1c1915" stroke-width="2">
+    <rect x="60" y="50" width="220" height="60"/>
+    <rect x="60" y="140" width="220" height="60"/>
+    <rect x="60" y="230" width="220" height="60"/>
+    <rect x="60" y="320" width="220" height="60"/>
+  </g>
+  <text x="170" y="76" text-anchor="middle">1 分派</text>
+  <text x="170" y="98" text-anchor="middle" class="sub">10MB 公開資料＋最新模型</text>
+  <text x="170" y="166" text-anchor="middle">2 在自己電腦訓練</text>
+  <text x="170" y="188" text-anchor="middle" class="sub">只傳回模型的變化量</text>
+  <text x="170" y="256" text-anchor="middle">3 伺服器檢查</text>
+  <text x="170" y="278" text-anchor="middle" class="sub">擋掉異常的更新</text>
+  <text x="170" y="346" text-anchor="middle">4 平均後併入模型</text>
+  <text x="170" y="368" text-anchor="middle" class="sub">公開在 Hugging Face</text>
+  <g stroke="#1c1915" stroke-width="2" fill="none">
+    <line x1="170" y1="110" x2="170" y2="136" marker-end="url(#箭頭)"/>
+    <line x1="170" y1="200" x2="170" y2="226" marker-end="url(#箭頭)"/>
+    <line x1="170" y1="290" x2="170" y2="316" marker-end="url(#箭頭)"/>
+    <path d="M280,350 L322,350 L322,80 L286,80" marker-end="url(#箭頭)"/>
+  </g>
+  <text x="340" y="220" text-anchor="middle" class="sub" transform="rotate(90 340 220)">下一輪</text>
+</svg>
