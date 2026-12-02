@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-02",
+  "issueNumber": 59,
+  "timezone": "Asia/Taipei",
+  "publishedAt": "2026-12-02T07:00:00+08:00",
+  "fetchedAt": "2026-12-02T00:31:53.891Z",
+  "sources": {
+    "github": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "hackernews": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "producthunt": {
+      "status": "failed",
+      "fallback": false,
+      "error": "沒有環境變數 PRODUCT_HUNT_TOKEN"
+    }
+  },
+  "items": [
+    {
+      "id": "obra/superpowers",
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "language": "Shell",
+      "starsToday": 1022,
+      "stars": 330567,
+      "summary": "Superpowers 是一套給「程式代理」用的開發方法。程式代理是會自己讀寫程式碼的人工智慧助手，像一位會聽指令動手做的實習生。說明文件寫道，它由一組可以組合的「技能」構成：代理看到你要做東西時，不會直接寫程式，而是先問清楚需求，把規格分成短段落給你確認，再寫出實作計畫，強調先寫測試再寫程式的測試驅動開發（TDD）。你說開始後，它會派出子代理逐項完成工作並互相檢查。它可以裝在 Claude Code、Codex、Cursor、Gemini CLI 等十多種工具上，給用程式代理寫軟體的開發者。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-02/obra/superpowers.svg",
+        "alt": "由上而下四個方框：先問需求、分段確認規格、寫實作計畫、子代理逐項做並互相檢查，方框之間有箭頭。",
+        "caption": "Superpowers 讓程式代理先問清楚、再確認規格與計畫，最後才由子代理動手並互相檢查。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 0
+    },
+    {
+      "id": 50722317,
+      "title": "Warren Buffett has died",
+      "titleZh": "華倫・巴菲特過世",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "hnUrl": "https://news.ycombinator.com/item?id=50722317",
+      "score": 658,
+      "comments": 246,
+      "summary": "這篇是美國財經媒體 CNBC 的報導。報導寫道，投資人華倫・巴菲特在 2026 年 12 月 1 日（美國時間星期二）過世，享年 96 歲，消息由他長年經營的波克夏・海瑟威公司宣布。他在 2025 年底卸下執行長，由 Greg Abel 接任；今年 9 月再卸下董事長，由兒子 Howard Buffett 接任。報導指出，他主張長期持有股票，帶領波克夏約六十年，年複合報酬率接近 20%，約是標普 500 指數的兩倍；波克夏在星期二收盤時市值為 1.2 兆美元。他在 2006 年承諾捐出 99% 財產，至今已捐出超過 600 億美元。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 0
+    },
+    {
+      "id": "cursor/plugins",
+      "name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "language": "TypeScript",
+      "starsToday": 228,
+      "stars": 20847,
+      "summary": "這個儲存庫放的是 Cursor 官方的外掛，以及外掛的格式規格。Cursor 是一款內建人工智慧助手的程式編輯器；外掛就像替手機加裝的 App，讓編輯器多會一些事。說明文件列出數十個外掛，例如 Gmail、Google 雲端硬碟、Google 日曆等工作工具，以及程式碼審查、平行派出多個雲端代理處理大型工作的開發工具。每個外掛是一個獨立資料夾，有自己的 plugin.json 說明檔，裡面可以放技能、規則與 MCP 伺服器設定。根目錄的 marketplace.json 列出全部外掛。給使用 Cursor、或想替它寫外掛的開發者。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 1
+    },
+    {
+      "id": 50718402,
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "titleZh": "亞馬遜發表開放權重模型 Ergo",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "hnUrl": "https://news.ycombinator.com/item?id=50718402",
+      "score": 870,
+      "comments": 365,
+      "summary": "這篇是亞馬遜前沿模型研究團隊的發表文章。開放權重是指公開模型訓練好的參數，就像公開一道菜的完整配方，別人可以拿回家自己煮、自己改。文章寫道，Ergo 是「混合專家」架構，總共 1.1 兆個參數，但每處理一個字詞只用到其中 550 億個，上下文長度為 100 萬個字詞單位。亞馬遜表示，在 Amazon Bedrock 上每秒可輸出 400 個以上字詞單位，每百萬輸入字詞單位 1 美元、輸出 3 美元。亞馬遜公布的成績包括 DeepSWE 程式測試 74.2%，多數成績是該公司自行測試。權重可在 Hugging Face 下載，採免費的 Amazon Ergo 開放權重授權，可商用，但須遵守使用政策。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-02/50718402.svg",
+        "alt": "一大格代表 1.1 兆個參數的許多小方格，其中只有幾格被塗黑，標示每個字詞只用到 550 億個。",
+        "caption": "依亞馬遜的說明：Ergo 共有 1.1 兆個參數，每處理一個字詞只用到其中 550 億個。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 1
+    },
+    {
+      "id": "Tracer-Cloud/opensre",
+      "name": "Tracer-Cloud/opensre",
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "language": "Python",
+      "starsToday": 314,
+      "stars": 17327,
+      "summary": "OpenSRE 是一個在終端機裡執行的開源人工智慧代理，處理持續整合與持續部署（CI/CD）出錯的情況。CI/CD 像工廠的自動檢查線：每次改程式都會自動建置、測試。說明文件寫道，檢查失敗時，它會讀取失敗的紀錄、近期的提交與部署，在呼叫外部語言模型前可以先遮住敏感資料，接著測試幾種可能原因，分辨是檢查環境的問題還是程式碼的問題，再把修正推到拉取請求的分支上，交給人審查。它可以架在自己的機器上，搭配自己選的模型。專案目前是公開測試初期版本，採 Apache 2.0 授權。給要維護建置流程的開發團隊。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-02/Tracer-Cloud/opensre.svg",
+        "alt": "一條流程：檢查失敗，到讀取紀錄，到分辨原因，到推出修正，最後由人審查。",
+        "caption": "OpenSRE 在檢查失敗後讀紀錄、找原因、推出修正，最後交給人審查。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 2
+    },
+    {
+      "id": 50698717,
+      "title": "Advent of Code 2026",
+      "titleZh": "2026 年程式降臨曆開跑",
+      "url": "https://adventofcode.com/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50698717",
+      "score": 333,
+      "comments": 495,
+      "summary": "Advent of Code（程式降臨曆）是一個每年 12 月舉辦的程式解謎活動，由 Eric Wastl 製作。降臨曆原本是聖誕節前每天拆一格的月曆，這個活動則是每天開放一道小謎題。網站說明寫道，謎題可以用任何程式語言解，不需要電腦科學背景，每一題都有在十年前的電腦上 15 秒內跑完的解法。活動從 12 月 1 日開始，每天開放新題，到 12 月中旬結束；謎題在美東時間午夜開放。全球排行榜已經取消，只保留私人排行榜。說明頁也寫道，作者不建議用人工智慧解題，並比喻成「請朋友代你上健身房，你自己不會變強壯」。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 2
+    },
+    {
+      "id": "toeverything/AFFiNE",
+      "name": "toeverything/AFFiNE",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "language": "TypeScript",
+      "starsToday": 485,
+      "stars": 81299,
+      "summary": "AFFiNE 是一套開源的知識工作空間，把寫文件、畫白板與做規劃放在同一個地方。說明文件寫道，它的文件和白板合在一起：任何「區塊」都能放到一張沒有邊界的畫布上，包括文字、便利貼、嵌入的網頁、可以切換檢視方式的資料表、連結的頁面、圖形與投影片。區塊就像積木，可以拿來拼成不同的頁面。它採「本機優先」的做法，資料存在自己的硬碟上，不必依賴雲端，同時支援網頁與各平台應用程式的即時同步與多人協作，也可以自己架設伺服器。說明文件也提到內建人工智慧功能，可以把大綱整理成投影片或心智圖。給想自己掌握筆記與資料的個人和團隊。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 3
+    },
+    {
+      "id": 50720734,
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "titleZh": "數百萬玩家協助找出與發炎性腸道疾病有關的細菌",
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "hnUrl": "https://news.ycombinator.com/item?id=50720734",
+      "score": 102,
+      "comments": 27,
+      "summary": "這篇是加州大學聖地牙哥分校的新聞稿。該校與麥基爾大學的研究人員，用玩家在遊戲裡留下的資料訓練人工智慧，找出兩種與發炎性腸道疾病有關的腸道細菌：Alistipes 與 Pseudoruminococcus。資料來自《邊緣禁地 3》裡的小遊戲 Borderlands Science，玩家解類似拼圖的關卡，其實是在幫忙排列腸道微生物的基因序列，像替一堆零散的拼圖片找到對的位置。新聞稿寫道，這項研究用了約 2 萬名玩家的資料；這個小遊戲自 2020 年上線以來，有超過 600 萬名玩家參與。研究人員 Rob Knight 表示，這些發現還需要用小鼠與人體實驗確認機制。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-02/50720734.svg",
+        "alt": "左邊是玩家解拼圖關卡，箭頭指向中間的人工智慧，再指向右邊的腸道微生物資料，最後得出兩種細菌的名字。",
+        "caption": "玩家排列基因序列的解法拿來訓練人工智慧，再用來分析腸道微生物資料。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 3
+    },
+    {
+      "id": "XiaoYouChR/Ghost-Downloader-3",
+      "name": "XiaoYouChR/Ghost-Downloader-3",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "language": "Python",
+      "starsToday": 821,
+      "stars": 22708,
+      "summary": "Ghost Downloader 是一款跨平台的下載工具，用 Python 寫成，支援 Windows、macOS、Linux 與 Android。說明文件寫道，它支援 HTTP、磁力連結與 BT、FTP、M3U8、MPEG-DASH、eD2k 等下載方式，也能下載 YouTube 與 Bilibili 的影片並選擇畫質與字幕，下載 GitHub 和 HuggingFace 的檔案時可以走鏡像站。它會把檔案切成小塊同時下載，像把一箱貨分給幾個人一起搬。搭配瀏覽器擴充功能，可以列出網頁上的影音並交給桌面程式下載。它另有指令列工具 ghd，以及和 aria2 相容的遠端呼叫介面，讓其他程式也能新增任務。給需要下載各種檔案與影片的使用者。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 4
+    },
+    {
+      "id": 50719485,
+      "title": "ATProto's private data protocol is now in beta",
+      "titleZh": "AT 協定的私人資料功能「空間」進入公開測試",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "hnUrl": "https://news.ycombinator.com/item?id=50719485",
+      "score": 207,
+      "comments": 90,
+      "summary": "這篇是 AT 協定（AT Protocol，簡稱 atproto）官方部落格的公告。AT 協定是 Bluesky 等社群服務共用的開放規則，像各家郵局都遵守的同一套寄信規則。公告寫道，新功能「空間」（spaces）進入公開測試：開發者可以做出只讓特定一群人看到資料的應用程式，例如家人群組、私人書籤或社群。資料仍存在每個人自己的個人資料伺服器（PDS）上，被授權進入某個空間的人或應用程式，可以讀取該空間裡的全部資料。公告表示，上線 24 小時內有超過 1,300 台個人資料伺服器啟用這項功能。官方也同時推出文件、教學與範例程式。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 4
+    }
+  ],
+  "humor": [
+    {
+      "src": "data/humor/2026-12-02/gym-friend.svg",
+      "alt": "一個圓頭小人坐在電腦前解謎題，旁邊另一個小人舉著啞鈴說：我替你去健身房？",
+      "caption": "程式降臨曆的說明頁：請朋友代你上健身房，你自己不會變強壯。",
+      "relatedItemId": "50698717"
+    }
+  ]
+}
