@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400">
+  <rect width="360" height="400" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <text x="180" y="30" text-anchor="middle">玩家的解法變成研究工具</text>
+  <rect class="box" x="20" y="50" width="150" height="80" rx="6"/>
+  <rect x="38" y="66" width="22" height="22" fill="#ebe4d4" stroke="#1c1915" stroke-width="1.5"/>
+  <rect x="64" y="66" width="22" height="22" fill="#ebe4d4" stroke="#1c1915" stroke-width="1.5"/>
+  <rect x="90" y="66" width="22" height="22" fill="#fffdf8" stroke="#1c1915" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <text x="95" y="118" text-anchor="middle">玩家解關卡</text>
+  <line class="ln" x1="170" y1="90" x2="196" y2="90"/>
+  <rect class="box" x="200" y="50" width="140" height="80" rx="6"/>
+  <text x="270" y="86" text-anchor="middle">排列基因序列</text>
+  <text x="270" y="110" text-anchor="middle" class="sub">約 2 萬名玩家的資料</text>
+  <line class="ln" x1="270" y1="130" x2="270" y2="166"/>
+  <rect class="box" x="200" y="170" width="140" height="60" rx="6"/>
+  <text x="270" y="206" text-anchor="middle">訓練人工智慧</text>
+  <line class="ln" x1="200" y1="200" x2="174" y2="200"/>
+  <rect class="box" x="20" y="170" width="150" height="60" rx="6"/>
+  <text x="95" y="198" text-anchor="middle">分析腸道</text>
+  <text x="95" y="218" text-anchor="middle">微生物資料</text>
+  <line class="ln" x1="95" y1="230" x2="95" y2="266"/>
+  <rect class="box" x="20" y="270" width="320" height="80" rx="6"/>
+  <text x="180" y="298" text-anchor="middle">與發炎性腸道疾病有關的細菌</text>
+  <text x="180" y="324" text-anchor="middle" class="sub">Alistipes</text>
+  <text x="180" y="342" text-anchor="middle" class="sub">Pseudoruminococcus</text>
+  <text x="180" y="382" text-anchor="middle" class="sub">還需小鼠與人體實驗確認機制</text>
+</svg>
