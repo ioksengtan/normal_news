@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400">
+  <rect width="360" height="400" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <text x="180" y="30" text-anchor="middle">nvdriver 換掉的是哪一層</text>
+  <rect class="box" x="40" y="50" width="280" height="70" rx="6"/>
+  <text x="180" y="80" text-anchor="middle">CUDA、PyTorch、nvidia-smi</text>
+  <text x="180" y="104" text-anchor="middle" class="sub">上層軟體：不用修改</text>
+  <line class="ln" x1="180" y1="120" x2="180" y2="154"/>
+  <rect x="40" y="158" width="280" height="96" rx="6" fill="#fffdf8" stroke="#1c1915" stroke-width="3"/>
+  <text x="180" y="186" text-anchor="middle" class="sub">核心驅動（翻譯員）</text>
+  <text x="110" y="222" text-anchor="middle" class="sub" text-decoration="line-through">原廠驅動</text>
+  <line class="ln" x1="150" y1="216" x2="196" y2="216"/>
+  <text x="250" y="222" text-anchor="middle" font-weight="bold">nvdriver</text>
+  <text x="180" y="244" text-anchor="middle" class="sub">用 Rust 重新寫出</text>
+  <line class="ln" x1="180" y1="254" x2="180" y2="288"/>
+  <rect class="box" x="40" y="292" width="280" height="62" rx="6"/>
+  <text x="180" y="320" text-anchor="middle">NVIDIA 顯示卡</text>
+  <text x="180" y="342" text-anchor="middle" class="sub">Maxwell 到 Blackwell、Rubin</text>
+  <text x="180" y="384" text-anchor="middle" class="sub">只換中間這一層</text>
+</svg>

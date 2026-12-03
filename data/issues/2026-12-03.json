@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-03",
+  "issueNumber": 60,
+  "timezone": "Asia/Taipei",
+  "publishedAt": "2026-12-03T07:00:00+08:00",
+  "fetchedAt": "2026-12-03T00:32:23.763Z",
+  "sources": {
+    "github": {
+      "status": "ok",
+      "fallback": true,
+      "error": null
+    },
+    "hackernews": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "producthunt": {
+      "status": "failed",
+      "fallback": false,
+      "error": "沒有環境變數 PRODUCT_HUNT_TOKEN"
+    }
+  },
+  "items": [
+    {
+      "id": "QuixiAI/nvdriver",
+      "name": "QuixiAI/nvdriver",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "language": "Rust",
+      "starsToday": null,
+      "stars": 5644,
+      "summary": "nvdriver 是用 Rust 語言寫的開源 Linux 核心驅動程式，給 NVIDIA 顯示卡用。驅動程式像翻譯員，讓作業系統和顯示卡互相聽懂。說明文件寫道，它是不參考原始碼、重新寫出的版本，可以直接替換 NVIDIA 不公開原始碼的核心驅動，CUDA、PyTorch、nvidia-smi 等上層軟體不用修改。作者表示，它拿掉了原廠驅動依產品等級設下的軟體限制，例如顯示卡之間直接傳資料；支援從 Maxwell 到 Blackwell、Rubin 的多代顯示卡。說明文件也寫道，在作者測試的 V100-SXM2-32GB 系統上，記憶體時脈從 877.5 MHz 調到 1107 MHz，頻寬增加 26.2%。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-03/QuixiAI/nvdriver.svg",
+        "alt": "三層方框：上層是 CUDA、PyTorch 等軟體，不用修改；中間的核心驅動從 NVIDIA 原廠驅動換成 nvdriver；下層是 NVIDIA 顯示卡。",
+        "caption": "nvdriver 只換掉中間那一層驅動，上面的 CUDA、PyTorch 等軟體照舊使用。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 0
+    },
+    {
+      "id": 50736464,
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "titleZh": "WireGuard 談後量子加密與 WireGuard 第二版",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "hnUrl": "https://news.ycombinator.com/item?id=50736464",
+      "score": 373,
+      "comments": 87,
+      "summary": "這是 WireGuard 作者 Jason A. Donenfeld 在 12 月 2 日寄到郵件論壇的信。WireGuard 是一種虛擬私人網路（VPN）協定，像在網路上替兩台電腦挖一條加密的專用隧道。他寫道，最近有人工智慧帶來的數學進展可能影響密碼安全，專案正在規劃對策。他建議能用的人開啟 256 位元預先共享金鑰：若能用安全的離線方式交換這把金鑰，安全性就落在 ChaCha20 金鑰上。做不到的人，可以在隧道裡另跑後量子金鑰交換，再把結果放進預先共享金鑰的位置。他也表示已開始研究第二版協定，並坦言要保留原有特性並不容易。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-03/50736464.svg",
+        "alt": "兩台電腦之間有一條加密隧道，隧道上方標示公開金鑰交換，另外有一把事先離線交給雙方的鑰匙，也接到隧道上。",
+        "caption": "WireGuard 作者建議：能事先離線交換一把 256 位元金鑰的人，就把它放進預先共享金鑰的位置。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 0
+    },
+    {
+      "id": "Nwflower/Reims-Go",
+      "name": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "language": "Go",
+      "starsToday": null,
+      "stars": 1767,
+      "summary": "Reims-Go 是一個 Windows 桌面程式，讓人在 Windows 電腦上用虛擬機器執行 macOS。虛擬機器像在電腦裡再開一台「假裝的電腦」，可以裝另一套作業系統。說明文件寫道，它是社群為 reims-vgpu 做的操作介面：安裝執行環境、從 Apple 下載 macOS、建立和使用虛擬機器，都在同一個視窗完成。macOS 的 Metal 繪圖會透過 Vulkan 交給 Windows 的獨立顯示卡處理。需要 64 位元 Windows 10 或 11、支援 Vulkan 的獨立顯示卡、至少 16 GB 記憶體。專案說明目前在早期開發，並提醒 macOS 授權只允許在 Apple 硬體上虛擬化。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 1
+    },
+    {
+      "id": 50730738,
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "titleZh": "美國國家安全局建議立即改用後量子密碼",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50730738",
+      "score": 1525,
+      "comments": 848,
+      "summary": "美國國家安全局（NSA）網站的 robots.txt 拒絕本站抓取，本則未讀取原文，以下依 Hacker News 討論整理。標題是 NSA 建議立即轉換到後量子密碼，也就是設計來抵抗量子電腦破解的加密方法。留言者引用 NSA 同日另一份新聞稿：NSA 與相關科技公司評估，近期人工智慧的進展對現行加密「不構成立即且廣泛的威脅」，但呼籲業界與政府加快升級。有留言者指出，英國國家網路安全中心的聲明語氣較緩，仍以 2031 年 1 月 1 日前完成最優先事項為目標。也有留言者質疑，改用後量子密碼為何能防範人工智慧找到的傳統數學攻擊。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 1
+    },
+    {
+      "id": "lobomfz/VIctory-xmem",
+      "name": "lobomfz/VIctory-xmem",
+      "url": "https://github.com/lobomfz/VIctory-xmem",
+      "language": "Rust",
+      "starsToday": null,
+      "stars": 1535,
+      "summary": "VIctory xmem 讓 VIctory 這個專案能在裝有 AMD 顯示卡的 Linux 電腦上執行遊戲，並附有和 Xbox 畫面逐格比對的工具。它修改了 AMD 顯示卡的開源驅動 RADV，把遊戲的記憶體直接對應給顯示卡使用，就像主機上處理器和顯示卡共用同一塊記憶體，所以不必每一格畫面都把資料搬來搬去。儲存庫只有原始碼，作者要求使用者只用自己合法取得的遊戲副本。第一次執行要先準備繪圖流程，約需幾分鐘和 6 GiB 快取。說明文件列出作者在 RX 9070 XT、1920×1080 下的測試，平均每秒 28.5 到 45 格，並註明每次路線不同，數字只是概略。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 2
+    },
+    {
+      "id": 50734452,
+      "title": "What to Make of the NSA Advisory",
+      "titleZh": "如何解讀美國國家安全局的建議",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50734452",
+      "score": 478,
+      "comments": 146,
+      "summary": "這是密碼學工程師 Filippo Valsorda 在 12 月 2 日的部落格文章，解讀美國國家安全局（NSA）要求立即轉換到後量子密碼的建議。作者指出，NSA 列出要清點的演算法時，把 P-256 與 Ed25519 等 256 位元橢圓曲線排除在核准清單外，卻沒有點名 RSA；他由此判斷 256 位元橢圓曲線可能被破解或比預期弱。他也引述 NSA 的文字：前沿人工智慧公司已向美國政府揭露會影響部分密碼系統的新發現。作者建議盡快讓連線改用 ML-KEM 混合金鑰交換，憑證改用 ML-DSA；做不到時，暫時改用 RSA 3072 或 P-384。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 2
+    },
+    {
+      "id": "Wangdev0/ebti",
+      "name": "Wangdev0/ebti",
+      "url": "https://github.com/Wangdev0/ebti",
+      "language": "TypeScript",
+      "starsToday": null,
+      "stars": 1160,
+      "summary": "Ebti 是一個開源程式，把不同來源的交易紀錄整理成同一種格式。說明文件寫道，它能讀 Solana 與 Robinhood Chain 這兩條區塊鏈上的交易，以及券商匯出的表格檔，再把每一筆寫成一句看得懂的話，例如「某帳號在 Solana 用 2 SOL 換了 250 USDC」。每筆紀錄都附一個「證明」，也就是用紀錄內容算出的雜湊值，像一枚封條：只要有人改了紀錄，重新計算就對不上。用 verify 指令就能檢查每一列是否被改過。說明文件也寫明，它不會重新執行區塊鏈，只確認紀錄和當初封存時的來源一致。需要 Node 22 以上，採用 MIT 授權，給要整理多個市場交易紀錄的開發者。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-03/Wangdev0/ebti.svg",
+        "alt": "左邊三個方框：Solana、Robinhood Chain、券商表格檔，箭頭匯入中間的 Ebti，右邊輸出一句話加一枚封條代表證明。",
+        "caption": "三種來源的紀錄經過 Ebti，變成一句話加上一個可以重新計算的證明。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 3
+    },
+    {
+      "id": 50732864,
+      "title": "The end of freelance web development",
+      "titleZh": "自由接案網頁開發的終點",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "hnUrl": "https://news.ycombinator.com/item?id=50732864",
+      "score": 312,
+      "comments": 275,
+      "summary": "這是一位法國網頁開發者在個人網站 MarcArea 發表的文章，標題是〈人工智慧與我〉。作者寫道，他接案做網頁開發 17 年，現在打算結束這門生意，因為客戶用少量的語言模型「詞元」就能以更低的價格拿到成果。詞元是模型計費的單位，像按字數收費。他認為現在的工作變成管理程式代理，但必須讀完模型產出的每一行，比較像逐項盯人。他也舉出自己用語言模型做的事：學日文、把免費資料轉成 macOS 日法字典、讓 2011 年版法文字典《Le Petit Robert》在新版 macOS 上重新可用，以及產生並翻譯日文字幕。他表示還不清楚自己的職涯方向。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 3
+    },
+    {
+      "id": "gokayfem/glsl-studies",
+      "name": "gokayfem/glsl-studies",
+      "url": "https://github.com/gokayfem/glsl-studies",
+      "language": "GLSL",
+      "starsToday": null,
+      "stars": 1122,
+      "summary": "GLSL Studies 是 454 個電腦繪圖練習的合集，用 GLSL ES 3.00 寫成，可以在支援 WebGL2 的瀏覽器裡執行。GLSL 是寫「著色器」的語言；著色器像一份給顯示卡的上色食譜，告訴它畫面上每一點該是什麼顏色。這些練習都是用程式算出圖案，而不是貼上照片，題材從編織布料、動物毛皮、樹葉，到冰河地形與大氣光學。說明文件把它們分成三十多類，例如材質、地形、紡織品、雪與冰、礦物與晶體，每個練習都附原始碼和預先畫好的預覽圖。程式碼、文件與預覽圖採用 MIT 授權，給想學習或取用繪圖技巧的開發者與學生。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 4
+    },
+    {
+      "id": 50719276,
+      "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+      "titleZh": "「密西根左轉」：用繞道減少左轉車禍的道路設計",
+      "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50719276",
+      "score": 99,
+      "comments": 144,
+      "summary": "這是汽車網站 Jalopnik 在 11 月 30 日的文章，介紹美國密西根州常見的「密西根左轉」。在中間有分隔島的大路口，駕駛不能直接左轉，而要先右轉上大路、切到最左線，從分隔島的迴轉道掉頭，再前往目的地；就像想往左走時，先往右繞一小段路。文章引述美國聯邦公路總署的資料，這種設計搭配雙向停車號誌，讓致死與受傷車禍減少 54%；密西根州交通部則估計安全性提高 30% 到 60%。文章寫道，這種路口在 1960 年為了紓解底特律地區的塞車而首次採用，之後州政府又設了 700 處；文章也引述研究，通過路口的時間減少 40%，但沒有寫明研究出處。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-03/50719276.svg",
+        "alt": "一條有分隔島的大路與一條小路交叉，箭頭顯示車子從小路先右轉，切到內側車道，從分隔島的開口迴轉，再往反方向走。",
+        "caption": "密西根左轉：先右轉、再從分隔島迴轉，代替在路口直接左轉。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 4
+    }
+  ],
+  "humor": [
+    {
+      "src": "data/humor/2026-12-03/right-to-left.svg",
+      "alt": "一個圓頭方身的小人看著路牌，路牌上寫著想左轉請先右轉，小人頭上冒出問號。",
+      "caption": "密西根左轉：想往左走，先往右繞一小段。",
+      "relatedItemId": "50719276"
+    }
+  ]
+}
