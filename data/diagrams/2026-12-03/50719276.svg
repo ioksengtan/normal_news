@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400">
+  <rect width="360" height="400" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <text x="180" y="30" text-anchor="middle">密西根左轉怎麼走</text>
+  <rect x="0" y="120" width="360" height="40" fill="#ebe4d4"/>
+  <rect x="0" y="180" width="360" height="40" fill="#ebe4d4"/>
+  <rect x="0" y="160" width="360" height="20" fill="#fffdf8" stroke="#1c1915" stroke-width="1.5"/>
+  <rect x="250" y="160" width="30" height="20" fill="#ebe4d4"/>
+  <text x="70" y="174" text-anchor="middle" class="sub" font-size="11">分隔島</text>
+  <rect x="80" y="220" width="40" height="120" fill="#ebe4d4"/>
+  <text x="100" y="360" text-anchor="middle" class="sub">小路</text>
+  <text x="30" y="144" class="sub" font-size="12">← 往西</text>
+  <text x="290" y="206" class="sub" font-size="12">往東 →</text>
+  <path class="ln" d="M110,330 L110,210 Q110,200 130,200 L240,200"/>
+  <text x="140" y="290" font-size="14">① 先右轉</text>
+  <path class="ln" d="M240,200 Q265,200 265,180 L265,160 Q265,140 245,140 L180,140"/>
+  <text x="200" y="250" font-size="14">② 從分隔島迴轉</text>
+  <line x1="214" y1="236" x2="250" y2="190" stroke="#5e584e" stroke-width="1.5"/>
+  <text x="150" y="100" font-size="14">③ 往反方向走</text>
+  <text x="180" y="384" text-anchor="middle" class="sub">不在路口直接左轉</text>
+</svg>
