@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-04",
+  "issueNumber": 61,
+  "timezone": "Asia/Taipei",
+  "publishedAt": "2026-12-04T07:00:00+08:00",
+  "fetchedAt": "2026-12-04T00:31:33.554Z",
+  "sources": {
+    "github": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "hackernews": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "producthunt": {
+      "status": "failed",
+      "fallback": false,
+      "error": "沒有環境變數 PRODUCT_HUNT_TOKEN"
+    }
+  },
+  "items": [
+    {
+      "id": "elementalsouls/Claude-BugHunter",
+      "name": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "language": "Python",
+      "starsToday": 1422,
+      "stars": 34446,
+      "summary": "Claude-BugHunter 是一組給 Claude Code 用的技能包，主題是找資安漏洞與外部紅隊演練。技能包像一本工具手冊，人工智慧助手遇到相關工作時會翻到對應的那一頁；紅隊演練則是受委託、扮演攻擊方來檢查系統防守。說明文件寫道，它有 85 個技能、16 個斜線指令，以及從 681 份已公開的 HackerOne 漏洞報告整理出的模式，分成 24 類核心漏洞，另有企業身分系統與基礎設施的攻擊對照表。內容分四層：思考方法、網頁應用程式檢測、企業平台檢測、驗證與撰寫報告。使用者用一般英文描述要測試的東西，相關技能會自動載入。它可以當作 Claude Code 外掛安裝，也可以複製到本機。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-04/elementalsouls/Claude-BugHunter.svg",
+        "alt": "四個由上到下堆疊的方框：思考方法、網頁應用程式檢測、企業平台檢測、驗證與報告，左邊有一個人用一般英文描述要測試什麼，箭頭指向技能包。",
+        "caption": "Claude-BugHunter 的四層內容；使用者描述要測試的東西，相關技能自動載入。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 0
+    },
+    {
+      "id": 50749376,
+      "title": "Prelude 9B open European model",
+      "titleZh": "OpenEuroLLM 發表第一個開放模型 Prelude 9B",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "hnUrl": "https://news.ycombinator.com/item?id=50749376",
+      "score": 780,
+      "comments": 188,
+      "summary": "OpenEuroLLM 聯盟發表第一個正式模型 Prelude 9B，約 90 億個參數，只處理文字。它是基礎模型，像只讀過大量書、還沒學會聊天的學生：沒有做指令調整與安全過濾，只會接著往下寫，不適合直接當聊天機器人。聯盟表示，模型、中間存檔、訓練資料、程式碼、訓練紀錄與評測結果都以 Apache 2.0 授權公開。它在歐洲的 Leonardo 超級電腦上用 1,024 張顯示卡訓練，約 10 兆個詞元，資料涵蓋 35 種語言，其中 80% 是英文、數學與程式碼。聯盟表示，在多種多語言評測中，它在所評測的開放模型裡名列前段；指令調整版會在幾週內推出。這個聯盟由歐盟的數位歐洲計畫共同出資。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 0
+    },
+    {
+      "id": "HKUDS/CLI-Anything",
+      "name": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "language": "Python",
+      "starsToday": 585,
+      "stars": 70541,
+      "summary": "CLI-Anything 是 HKUDS 團隊的開源專案，目標是替各種軟體產生命令列介面（CLI），讓人工智慧代理程式也能操作。命令列介面就像用打字下指令的遙控器，不必用滑鼠點按鈕。說明文件寫道，使用者在 Claude Code、Cursor 等代理工具裡執行 /cli-anything 指令，就會依七個階段的方法替指定軟體產生一套命令列工具，例如 GIMP。專案另有 CLI-Hub，用 pip 安裝後可以瀏覽、安裝與更新社群做好的命令列工具，例如 Blender、Zotero、QGIS。說明文件列出的理由包括：文字指令容易串接、可用 --help 查說明、能輸出 JSON 格式的資料。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 1
+    },
+    {
+      "id": 50752861,
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+      "titleZh": "macOS 27.3 改了「輔助使用」權限的授權流程，開發者批評警告畫面",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50752861",
+      "score": 173,
+      "comments": 104,
+      "summary": "macOS 開發者 Wojciech Kulik 在部落格撰文。macOS 有一項權限，過去叫「輔助使用」，可以讓 App 模擬鍵盤與滑鼠、讀取並調整其他 App 的視窗，Alfred、Raycast 等工具都需要它。他寫道，macOS 27.3 把它改名為「System & App Protection Override」，授權也從到系統設定加入 App，改成要點 9 下的警告流程。他認為對話框用紅色警告圖示、寫著 App 能存取所有檔案，與這項權限的實際用途不符；受沙盒限制的 App Store App 也看到同樣警告。沙盒像替 App 圍起的遊戲區，只能在裡面活動。他認為這會讓使用者不敢安裝這類工具。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 1
+    },
+    {
+      "id": "jingyaogong/minimind",
+      "name": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "language": "Python",
+      "starsToday": 513,
+      "stars": 75276,
+      "summary": "MiniMind 是一個從零開始訓練小型語言模型的開源專案，最小的主線版本約 6400 萬個參數。參數像模型腦中可以調整的旋鈕，數量越多，模型越大。說明文件寫道，在單張 NVIDIA 3090 顯示卡上跑完一輪監督微調約需 2 小時，租用顯示卡的成本約人民幣 3 元；作者也註明，這個 2 小時只指監督微調階段。專案公開完整的訓練流程程式碼，包括資料清理、預訓練、監督微調、LoRA、DPO、PPO、GRPO 與模型蒸餾，核心演算法用 PyTorch 自行寫成，不依賴第三方框架的高層介面。作者表示，這也是一套給初學者的大型語言模型入門教材，採 Apache 2.0 授權。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-04/jingyaogong/minimind.svg",
+        "alt": "一排由左到右的方框，以箭頭相連：資料清理、預訓練、監督微調、偏好與強化學習、蒸餾，下方註明監督微調在單張 3090 上約 2 小時。",
+        "caption": "MiniMind 公開從資料清理到蒸餾的整條訓練流程；2 小時只指監督微調這一步。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 2
+    },
+    {
+      "id": 50751083,
+      "title": "NixOS 26.11",
+      "titleZh": "NixOS 26.11 發布",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50751083",
+      "score": 335,
+      "comments": 144,
+      "summary": "NixOS 26.11「Zokor」在 12 月 3 日發布。NixOS 是一套 Linux 作業系統，整台電腦的設定都寫在設定檔裡，像照食譜做菜，同一份食譜做出同樣的系統。這一版的錯誤修正與安全更新提供到 2027 年 6 月 30 日；上一版 26.05 在 2026 年 12 月 31 日後停止安全更新。這一版有 3,348 位貢獻者、73,910 次提交。套件庫 Nixpkgs 新增 8,486 個套件、更新 23,965 個、移除 3,098 個過時套件；NixOS 新增 135 個模組與 2,276 個設定選項。GNOME 更新到 51 版，GCC 更新到 16 版，LLVM 維持 21 版。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 2
+    },
+    {
+      "id": "firecrawl/firecrawl",
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "language": "TypeScript",
+      "starsToday": 966,
+      "stars": 216247,
+      "summary": "Firecrawl 是讓人工智慧代理程式讀取網頁的工具。它像幫忙跑腿的圖書館員：代理程式說要哪一頁，它把網頁整理成乾淨的 Markdown 文字或結構化資料交回來。說明文件寫道，它有三種用法：在自己電腦上跑的 Firecrawl Local，提供 MCP 伺服器和本機的應用程式介面（API）；雲端版 Firecrawl Cloud，另外加上搜尋與 Alexandria；以及自己架設整套伺服器。Alexandria 是該公司的資料庫，代理程式可以查詢公司申報文件、法院紀錄、研究論文等。不註冊、不用金鑰時，每月有 1,000 點免費額度。這個儲存庫放的是本機版、自架伺服器與開發套件。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 3
+    },
+    {
+      "id": 50751970,
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "titleZh": "Axel Labs 在一張 RTX 4090 上跑 7,480 億參數的 DeepSeek-V4.1-Flash",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "hnUrl": "https://news.ycombinator.com/item?id=50751970",
+      "score": 148,
+      "comments": 31,
+      "summary": "Axel Labs 表示，他們用一張 24 GB 記憶體的 RTX 4090 顯示卡和一顆 AMD EPYC 9534 處理器，跑起完整、未經修改的 DeepSeek-V4.1-Flash，約 7,480 億個參數。官方權重檔有 510.3 GB，顯示卡放不下，大部分放在主記憶體：他們的 Axel Engine 用了 468.1 GiB 主記憶體，顯示卡用了 22.7 GiB。像書桌太小，書多半放在旁邊書架。他們請模型畫一隻背著 RTX 4090 騎腳踏車的鵜鶘動畫，產生 6,862 個詞元，花 91.61 秒，生成階段平均每秒 78.76 個詞元。同一台機器跑 18 個較短請求時，平均每秒 42.81 個詞元。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-04/50751970.svg",
+        "alt": "一個大方框代表主記憶體，標示 468.1 GiB，放著大部分模型權重；旁邊一個小方框代表 RTX 4090 顯示卡，標示 22.7 GiB，兩者以雙向箭頭相連。",
+        "caption": "510.3 GB 的模型權重大部分放在主記憶體，顯示卡只用了 22.7 GiB。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 3
+    },
+    {
+      "id": "nginx/nginx",
+      "name": "nginx/nginx",
+      "url": "https://github.com/nginx/nginx",
+      "language": "C",
+      "starsToday": 119,
+      "stars": 34351,
+      "summary": "這是 NGINX 開源版的官方程式碼儲存庫。NGINX 是網頁伺服器，也能當負載平衡器、反向代理、應用程式介面（API）閘道與內容快取。負載平衡器像餐廳門口的帶位員，把客人平均帶到不同的桌子，讓每台伺服器不會忙不過來。說明文件寫道，NGINX 由一個個模組組成，每個模組加上一種可設定的功能，模組可以在編譯時放進去，也可以動態載入。這份說明是寫給新手的入門，內容包括安裝、啟用 TLS 加密、負載平衡、限制請求頻率、快取，以及從原始碼編譯。它採用類似 BSD 的兩條款授權，F5 公司提供企業版與商業支援。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 4
+    },
+    {
+      "id": 50749139,
+      "title": "Rex is now available to everyone",
+      "titleZh": "終端機軟體 Rex 取消候補名單，開放所有人下載",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "hnUrl": "https://news.ycombinator.com/item?id=50749139",
+      "score": 594,
+      "comments": 221,
+      "summary": "Superlogical 公司宣布，終端機軟體 Rex 取消候補名單，不需邀請或帳號就能下載。終端機是用打字操作電腦的視窗；多工器像一個總機，讓好幾個工作同時在背景跑，人離開也不中斷。公司表示，Rex 從 10 月 5 日公開測試，邀請了將近 14 萬名報名者。目前有 macOS、iPhone 與 iPad 版，以及 Linux、Windows、FreeBSD 的伺服器版；工作在 Rex 伺服器上執行，斷線後繼續跑，換裝置也能接著看。它的命令列工具讓程式與人工智慧代理程式開新窗格、等指令完成、讀取畫面。公司表示 Rex 免費、沒有遙測或追蹤；Windows 版預計 2027 年初公開。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-04/50749139.svg",
+        "alt": "中間一個方框是 Rex 伺服器，裡面有正在執行的工作；Mac、iPhone 與 iPad 三個小方框用箭頭連到伺服器，旁邊註明斷線後工作繼續跑。",
+        "caption": "工作在 Rex 伺服器上執行，Mac、iPhone、iPad 都能連上去接著看。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 4
+    }
+  ],
+  "humor": [
+    {
+      "src": "data/humor/2026-12-04/pelican-gpu.svg",
+      "alt": "一隻簡筆的鵜鶘騎著腳踏車，背上綁著一個寫著 RTX 4090 的大方塊。",
+      "caption": "模型接到的題目：畫一隻背著 RTX 4090 騎腳踏車的鵜鶘。",
+      "relatedItemId": "50751970"
+    }
+  ]
+}
