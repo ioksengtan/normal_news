@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420">
+  <rect width="360" height="420" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <text x="180" y="30" text-anchor="middle">MiniMind 的訓練流程</text>
+  <rect class="box" x="90" y="50" width="180" height="46" rx="6"/>
+  <text x="180" y="79" text-anchor="middle">資料清理</text>
+  <line class="ln" x1="180" y1="96" x2="180" y2="114"/>
+  <rect class="box" x="90" y="118" width="180" height="46" rx="6"/>
+  <text x="180" y="147" text-anchor="middle">預訓練</text>
+  <line class="ln" x1="180" y1="164" x2="180" y2="182"/>
+  <rect x="90" y="186" width="180" height="46" rx="6" fill="#ebe4d4" stroke="#1c1915" stroke-width="3"/>
+  <text x="180" y="215" text-anchor="middle">監督微調</text>
+  <line class="ln" x1="180" y1="232" x2="180" y2="250"/>
+  <rect class="box" x="90" y="254" width="180" height="46" rx="6"/>
+  <text x="180" y="276" text-anchor="middle" font-size="15">DPO、PPO、GRPO</text>
+  <text x="180" y="294" text-anchor="middle" class="sub">偏好與強化學習</text>
+  <line class="ln" x1="180" y1="300" x2="180" y2="318"/>
+  <rect class="box" x="90" y="322" width="180" height="46" rx="6"/>
+  <text x="180" y="351" text-anchor="middle">模型蒸餾</text>
+  <text x="180" y="396" text-anchor="middle" class="sub">灰底這一步：單張 3090 約 2 小時</text>
+</svg>

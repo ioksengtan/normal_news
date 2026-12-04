@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400">
+  <rect width="360" height="400" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <text x="180" y="30" text-anchor="middle">Claude-BugHunter 的四層</text>
+  <circle cx="44" cy="90" r="16" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/>
+  <rect x="30" y="108" width="28" height="36" fill="#ebe4d4" stroke="#1c1915" stroke-width="2"/>
+  <text x="44" y="168" text-anchor="middle" class="sub">用一般英文</text>
+  <text x="44" y="186" text-anchor="middle" class="sub">描述要測什麼</text>
+  <line class="ln" x1="80" y1="130" x2="118" y2="130"/>
+  <rect class="box" x="124" y="56" width="220" height="56" rx="6"/>
+  <text x="234" y="90" text-anchor="middle">思考方法</text>
+  <rect class="box" x="124" y="124" width="220" height="56" rx="6"/>
+  <text x="234" y="158" text-anchor="middle">網頁應用程式檢測</text>
+  <rect class="box" x="124" y="192" width="220" height="56" rx="6"/>
+  <text x="234" y="226" text-anchor="middle">企業平台檢測</text>
+  <rect class="box" x="124" y="260" width="220" height="56" rx="6"/>
+  <text x="234" y="294" text-anchor="middle">驗證與撰寫報告</text>
+  <text x="180" y="352" text-anchor="middle" class="sub">85 個技能、16 個斜線指令</text>
+  <text x="180" y="374" text-anchor="middle" class="sub">相關技能依描述自動載入</text>
+</svg>
