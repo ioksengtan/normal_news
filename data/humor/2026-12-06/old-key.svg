@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300">
+  <rect width="360" height="300" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 16px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+  </style>
+  <circle cx="80" cy="150" r="24" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/>
+  <rect x="58" y="176" width="44" height="70" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/>
+  <circle cx="132" cy="196" r="12" fill="none" stroke="#1c1915" stroke-width="3"/>
+  <line x1="144" y1="196" x2="176" y2="196" stroke="#1c1915" stroke-width="3"/>
+  <line x1="168" y1="196" x2="168" y2="206" stroke="#1c1915" stroke-width="3"/>
+  <line x1="102" y1="196" x2="120" y2="196" stroke="#1c1915" stroke-width="2"/>
+  <rect x="230" y="150" width="90" height="60" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/>
+  <path d="M230,150 L275,184 L320,150" fill="none" stroke="#1c1915" stroke-width="2"/>
+  <rect x="18" y="30" width="170" height="64" rx="10" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/>
+  <path d="M70,94 L80,120 L92,94" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/>
+  <text x="103" y="58" text-anchor="middle">這把金鑰</text>
+  <text x="103" y="80" text-anchor="middle">要不要換？</text>
+  <rect x="204" y="40" width="140" height="64" rx="10" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/>
+  <path d="M262,104 L272,140 L284,104" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/>
+  <text x="274" y="68" text-anchor="middle">DKIM：</text>
+  <text x="274" y="90" text-anchor="middle">沒有規定要換</text>
+  <text x="180" y="282" text-anchor="middle" class="sub">DKIM 不要求定期更換金鑰。</text>
+</svg>

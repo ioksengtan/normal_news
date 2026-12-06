@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360">
+  <rect width="360" height="360" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <text x="180" y="30" text-anchor="middle">機密資料集中放在一個保險箱</text>
+  <rect class="box" x="100" y="52" width="160" height="96" rx="6"/>
+  <text x="180" y="82" text-anchor="middle">Infisical</text>
+  <rect x="120" y="96" width="120" height="36" fill="#ebe4d4" stroke="#1c1915" stroke-width="2"/>
+  <text x="180" y="119" text-anchor="middle" class="sub">密碼・憑證・金鑰</text>
+  <rect class="box" x="16" y="220" width="96" height="50" rx="6"/>
+  <text x="64" y="251" text-anchor="middle">開發</text>
+  <rect class="box" x="132" y="220" width="96" height="50" rx="6"/>
+  <text x="180" y="251" text-anchor="middle">正式環境</text>
+  <rect class="box" x="248" y="220" width="96" height="50" rx="6"/>
+  <text x="296" y="251" text-anchor="middle">代理程式</text>
+  <line class="ln" x1="130" y1="152" x2="64" y2="216"/>
+  <line class="ln" x1="180" y1="152" x2="180" y2="216"/>
+  <line class="ln" x1="230" y1="152" x2="296" y2="216"/>
+  <text x="180" y="312" text-anchor="middle" class="sub">各環境從同一處取用，</text>
+  <text x="180" y="334" text-anchor="middle" class="sub">可記錄版本、定期輪換</text>
+</svg>
