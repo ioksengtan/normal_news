@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-06",
+  "issueNumber": 62,
+  "timezone": "Asia/Taipei",
+  "publishedAt": "2026-12-06T07:00:00+08:00",
+  "fetchedAt": "2026-12-06T00:31:39.880Z",
+  "sources": {
+    "github": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "hackernews": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "producthunt": {
+      "status": "failed",
+      "fallback": false,
+      "error": "沒有環境變數 PRODUCT_HUNT_TOKEN"
+    }
+  },
+  "items": [
+    {
+      "id": "Infisical/infisical",
+      "name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "language": "TypeScript",
+      "starsToday": 499,
+      "stars": 31969,
+      "summary": "Infisical 是開源的資安基礎平台，用來集中管理機密資料、憑證、金鑰、特權存取，以及人工智慧代理程式的存取權限。機密資料指密碼、應用程式介面（API）金鑰這類不能外流的字串；Infisical 像一個上鎖的共用保險箱，各環境的程式都從同一處取用。說明文件列出的功能包括：機密的版本紀錄與還原、定期輪換密碼、產生用完即失效的臨時密碼、掃描程式碼裡誤提交的密碼並在提交前攔下，以及簽發與更新 X.509 憑證、管理加密金鑰。它可以用官方雲端服務，也可以自己架設。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-06/Infisical/infisical.svg",
+        "alt": "上方一個標著 Infisical 的保險箱方框，裡面寫著密碼、憑證、金鑰，三條箭頭分別指向開發、正式環境與代理程式三個方框。",
+        "caption": "各環境從 Infisical 這一處取用機密資料。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 0
+    },
+    {
+      "id": 50775641,
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "titleZh": "Anthropic 與 OpenAI 就密碼學新進展發表聯合聲明",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "hnUrl": "https://news.ycombinator.com/item?id=50775641",
+      "score": 844,
+      "comments": 624,
+      "summary": "Anthropic 與 OpenAI 發表聯合聲明，說兩家的研究人員在測試尚未發表的模型時，各自發現網路上部分密碼學方法有弱點。密碼學就像替訊息上鎖的數學方法。聲明表示，弱點出在底層數學，一直都存在；不影響美國國家標準暨技術研究院（NIST）的後量子密碼標準，對大眾也不是立即的威脅。兩家已通報美國政府，政府在 12 月 2 日的公告中提到這些發現，並呼籲加快改用後量子密碼。兩家表示，會把自家系統的遷移提前到 2027 年上半年，關鍵系統更早完成，並限制這些發現的存取，不公開方法與確切的發現時間。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 0
+    },
+    {
+      "id": "jundot/omlx",
+      "name": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "language": "Python",
+      "starsToday": 81,
+      "stars": 24481,
+      "summary": "oMLX 是給搭載 Apple Silicon 晶片的 Mac 用的大型語言模型（LLM）推論伺服器，可以從選單列管理。推論伺服器就像廚房的出餐口，負責接單、讓模型產生回答再送出。說明文件寫道，它支援連續批次處理，把多個請求排在一起算；並把 KV 快取分成記憶體裡的熱層與固態硬碟（SSD）上的冷層。KV 快取像模型讀過內容的筆記，存下來後同樣的前文不必重算。它支援文字模型、視覺語言模型、文字辨識、嵌入與重新排序模型，並有網頁管理介面。作者表示，做它是為了讓本機模型能搭配 Claude Code 等工具寫程式。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 1
+    },
+    {
+      "id": 50778049,
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "titleZh": "OpenBridge：工業操作介面的設計標準",
+      "url": "https://www.openbridge.no",
+      "hnUrl": "https://news.ycombinator.com/item?id=50778049",
+      "score": 140,
+      "comments": 25,
+      "summary": "OpenBridge 是一套給工業操作介面用的設計標準。操作介面就像機器的儀表板和按鈕，讓人看狀態、下指令。這個網站的 robots.txt 禁止人工智慧代理程式抓取，本則未讀原文，依 Hacker News 討論整理。討論中有人提到，許多元件只連到 Figma 與 Storybook，也有人問有沒有完整的示範頁。有留言者注意到它有夜間、暗、亮、強光四種亮度模式；也有人表示在手機上瀏覽時選單互相重疊。另有留言者問，螢幕上的操作介面在緊急狀況下是否不如實體旋鈕與拉桿，並舉美國海軍艦艇碰撞的調查為例，但表示自己記得的不一定準確。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 1
+    },
+    {
+      "id": "unslothai/unsloth",
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "language": "Python",
+      "starsToday": 181,
+      "stars": 81210,
+      "summary": "Unsloth 是在自己電腦上執行與訓練人工智慧模型的桌面程式，支援 Windows、Linux、WSL 與 macOS，以及 NVIDIA、AMD、Intel 顯示卡與中央處理器。訓練在這裡指微調，就像讓已經讀過很多書的學生再補習一門專科。說明文件列出可用的模型格式包括 GGUF、MLX、FP8，模型例如 Qwen4、Gemma 4、FLUX。它也能讓本機模型搭配 Claude Code、Codex 使用，並提供與 OpenAI 相容的應用程式介面（API）。Unsloth 表示，微調速度是 2 倍、顯示記憶體少用 70%，準確度沒有損失；原文未說明測試條件。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 2
+    },
+    {
+      "id": 50779419,
+      "title": "The bitter lesson for agent memory",
+      "titleZh": "代理程式記憶的「苦澀教訓」",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "hnUrl": "https://news.ycombinator.com/item?id=50779419",
+      "score": 14,
+      "comments": 1,
+      "summary": "Hatchery 這篇文章討論人工智慧代理程式的記憶。代理程式的記憶像便條和相簿，讓每次重新開始的模型能找回過去的事。作者引用 Richard Sutton 的「苦澀教訓」：搜尋與學習這類通用方法，勝過靠人類專業知識設計的系統。作者表示，在他們選的五項記憶評測中，讓代理程式對自己的事件紀錄執行 SQL 查詢與全文搜尋，成績等於或高於專門的記憶系統。作者認為，記憶系統事先壓縮資料會丟掉有用的資訊，並提出三層設計：常用資料的快取、指向紀錄的索引，以及不修改的完整事件紀錄。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-06/50779419.svg",
+        "alt": "三個由上到下、越來越寬的方框：第 0 層快取、第 1 層索引、第 2 層完整事件紀錄，中間以向下箭頭相連。",
+        "caption": "作者提出的三層記憶設計，越往下越完整、要找的步數越多。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 2
+    },
+    {
+      "id": "mattpocock/skills",
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "language": "Shell",
+      "starsToday": 1125,
+      "stars": 340480,
+      "summary": "mattpocock/skills 是 Matt Pocock 公開的一組「技能」檔案，給 Claude Code、Codex、GitHub Copilot、Gemini CLI 等程式代理工具使用。技能像一張張工作小抄，代理工具做到某類工作時，會照小抄上的步驟走。說明文件寫道，這些技能小、容易修改，也能互相組合，可搭配任何模型。工程類技能包括測試驅動開發（TDD）、診斷錯誤、程式碼審查、把規格拆成工作單等，分成只能由使用者輸入指令叫出的，以及代理工具可以自己取用的兩種。作者把它和 GSD、BMAD、Spec-Kit 等接管整個流程的做法對比，表示自己的技能讓使用者保有控制權。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 3
+    },
+    {
+      "id": 50776787,
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "titleZh": "DKIM 生不逢時：CVE-2008-0166 滿二十年",
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "hnUrl": "https://news.ycombinator.com/item?id=50776787",
+      "score": 155,
+      "comments": 26,
+      "summary": "作者回顧 2006 到 2008 年間，Debian 打包的 OpenSSL 密碼程式庫有個錯誤：亂數產生器只剩程序編號一個變動來源，每種架構、每種金鑰類型只能產生 32,768 把金鑰。這就像一把鎖只有三萬多種鑰匙，可以一一試完。同一時期，網域金鑰識別郵件（DKIM）開始推行，它用數位簽章證明郵件來自某個網域，而且不要求定期換金鑰。作者幾週前抓取 Tranco 排名前一百萬個網域的 DKIM 紀錄，發現 96 個仍使用這個漏洞產生的金鑰，任何人都能替這些網域偽造有效簽章的郵件。作者表示已寫信通知大多數網域，數字從 101 降到 96。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 3
+    },
+    {
+      "id": "bitcoin/bitcoin",
+      "name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "language": "C++",
+      "starsToday": 307,
+      "stars": 91307,
+      "summary": "bitcoin/bitcoin 是 Bitcoin Core 的原始碼儲存庫，「integration/staging tree」指新程式碼進入正式版本之前的整合區。Bitcoin Core 會連上比特幣的點對點網路，下載並完整驗證每一個區塊與交易。點對點網路像同學之間直接傳紙條，不經過老師轉交。軟體也附有錢包，以及可以選擇是否建置的圖形介面。說明文件寫道，master 分支會定期建置與測試，但不保證完全穩定，正式版本以標籤標示；專案採 MIT 授權。文件也寫道，測試與程式碼審查是開發的瓶頸，因為這是任何錯誤都可能讓人損失金錢的資安關鍵專案。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 4
+    },
+    {
+      "id": 50777765,
+      "title": "Cryptography rumors are getting more specific",
+      "titleZh": "密碼學傳聞愈來愈具體",
+      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50777765",
+      "score": 93,
+      "comments": 49,
+      "summary": "John Cook 寫道，近兩週關於密碼學進展的傳聞愈來愈具體：有人推測新演算法會讓 N 位元橢圓曲線金鑰的安全強度從 N/2 位元降到 N/3 位元，RSA 則沒有變化。安全強度以位元計算，每多 1 位元，破解所需的計算量就加倍，像猜硬幣多猜一次，可能的組合就多一倍。作者算出，若傳聞屬實，常用的 256 位元金鑰會從 128 位元降到約 85 位元；他估計破解約需煮沸一座湖的能量，費用在 1 千萬到 10 億美元之間。他也提到，美國國家安全局多年來建議改用 P-384 曲線，在 N/3 的情況下正好是 128 位元。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-06/50777765.svg",
+        "alt": "兩條長條：上面一條標 128 位元，是原本以為的 N/2；下面較短的一條標約 85 位元，是傳聞的 N/3。",
+        "caption": "依傳聞，256 位元橢圓曲線金鑰的安全強度從 128 位元降到約 85 位元。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 4
+    }
+  ],
+  "humor": [
+    {
+      "src": "data/humor/2026-12-06/old-key.svg",
+      "alt": "一個圓頭方身的小人拿著一把鑰匙，問要不要換；旁邊的信封回答 DKIM 沒有規定要換。",
+      "caption": "DKIM 不要求定期更換金鑰。",
+      "relatedItemId": "50776787"
+    }
+  ]
+}

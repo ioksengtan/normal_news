@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360">
+  <rect width="360" height="360" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <text x="180" y="30" text-anchor="middle">傳聞：256 位元金鑰的安全強度</text>
+  <text x="70" y="80" text-anchor="middle" class="sub">原本以為</text>
+  <text x="70" y="102" text-anchor="middle" class="sub">N/2</text>
+  <rect x="140" y="62" width="200" height="40" fill="#ebe4d4" stroke="#1c1915" stroke-width="2"/>
+  <text x="240" y="88" text-anchor="middle">128 位元</text>
+  <text x="70" y="160" text-anchor="middle" class="sub">傳聞若屬實</text>
+  <text x="70" y="182" text-anchor="middle" class="sub">N/3</text>
+  <rect x="140" y="142" width="133" height="40" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/>
+  <text x="206" y="168" text-anchor="middle">約 85 位元</text>
+  <text x="180" y="236" text-anchor="middle">每多 1 位元，計算量加倍</text>
+  <text x="180" y="276" text-anchor="middle" class="sub">作者估計破解約要煮沸一座湖的能量</text>
+  <text x="180" y="300" text-anchor="middle" class="sub">費用約 1 千萬到 10 億美元</text>
+  <text x="180" y="334" text-anchor="middle" class="sub">RSA 沒有變化</text>
+</svg>
