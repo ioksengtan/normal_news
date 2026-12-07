@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360">
+  <rect width="360" height="360" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <text x="180" y="30" text-anchor="middle">代理程式透過 MCP 操作瀏覽器</text>
+  <rect class="box" x="100" y="50" width="160" height="50" rx="6"/>
+  <text x="180" y="81" text-anchor="middle">寫程式的代理程式</text>
+  <rect class="box" x="130" y="134" width="100" height="46" rx="6"/>
+  <text x="180" y="163" text-anchor="middle">MCP 插座</text>
+  <rect class="box" x="100" y="214" width="160" height="50" rx="6"/>
+  <text x="180" y="245" text-anchor="middle">Chrome 瀏覽器</text>
+  <line class="ln" x1="180" y1="102" x2="180" y2="130"/>
+  <line class="ln" x1="180" y1="182" x2="180" y2="210"/>
+  <text x="180" y="300" text-anchor="middle" class="sub">截圖・網路請求・主控台訊息</text>
+  <text x="180" y="322" text-anchor="middle" class="sub">效能紀錄・自動操作網頁</text>
+</svg>
