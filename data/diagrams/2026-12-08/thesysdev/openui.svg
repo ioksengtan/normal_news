@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 440">
+  <rect width="360" height="440" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <text x="180" y="30" text-anchor="middle">模型邊輸出，畫面邊組出來</text>
+  <rect class="box" x="70" y="50" width="220" height="50" rx="6"/>
+  <text x="180" y="74" text-anchor="middle">元件庫</text>
+  <text x="180" y="92" text-anchor="middle" class="sub">圖表、表單、表格……</text>
+  <line class="ln" x1="180" y1="102" x2="180" y2="124"/>
+  <rect class="box" x="70" y="128" width="220" height="44" rx="6"/>
+  <text x="180" y="156" text-anchor="middle">給模型的指示</text>
+  <line class="ln" x1="180" y1="174" x2="180" y2="196"/>
+  <rect class="box" x="70" y="200" width="220" height="44" rx="6"/>
+  <text x="180" y="228" text-anchor="middle">人工智慧模型</text>
+  <line class="ln" x1="180" y1="246" x2="180" y2="268"/>
+  <rect class="box" x="70" y="272" width="220" height="44" rx="6"/>
+  <text x="180" y="300" text-anchor="middle">OpenUI Lang 串流</text>
+  <line class="ln" x1="180" y1="318" x2="180" y2="340"/>
+  <rect class="box" x="70" y="344" width="220" height="64" rx="6"/>
+  <text x="180" y="368" text-anchor="middle">畫面</text>
+  <rect x="96" y="380" width="40" height="18" fill="none" stroke="#5e584e" stroke-width="1.5"/>
+  <circle cx="180" cy="389" r="9" fill="none" stroke="#5e584e" stroke-width="1.5"/>
+  <rect x="214" y="380" width="50" height="18" fill="none" stroke="#5e584e" stroke-width="1.5"/>
+  <text x="180" y="430" text-anchor="middle" class="sub">網頁、手機程式或聊天平台的訊息</text>
+</svg>
