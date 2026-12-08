@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-08",
+  "issueNumber": 64,
+  "timezone": "Asia/Taipei",
+  "publishedAt": "2026-12-08T07:00:00+08:00",
+  "fetchedAt": "2026-12-08T00:31:32.126Z",
+  "sources": {
+    "github": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "hackernews": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "producthunt": {
+      "status": "failed",
+      "fallback": false,
+      "error": "沒有環境變數 PRODUCT_HUNT_TOKEN"
+    }
+  },
+  "items": [
+    {
+      "id": "thesysdev/openui",
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "language": "TypeScript",
+      "starsToday": 1306,
+      "stars": 20574,
+      "summary": "OpenUI 是一套讓人工智慧模型直接「畫出」操作畫面的開源框架，給想在聊天機器人或應用程式裡顯示圖表、表單、表格的開發者使用。它的核心是一種叫 OpenUI Lang 的精簡語言：開發者先準備一組元件，就像先給模型一盒規定好的樂高積木；框架依這盒積木產生給模型的指示，模型一邊輸出，畫面就一邊組出來。說明文件寫到，它支援 React、Vue、Svelte、Angular、SwiftUI 與 Jetpack Compose，也能把同樣的結果變成 Slack、Microsoft Teams、Discord、Telegram、WhatsApp 裡可以點按的訊息。專案表示，OpenUI Lang 比 JSON 最多少用 67% 的詞元（token），原文未說明測試條件。採 MIT 授權。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-08/thesysdev/openui.svg",
+        "alt": "由左到右五個方框以箭頭相連：元件庫、給模型的指示、模型、OpenUI Lang 串流、畫面。",
+        "caption": "OpenUI 依元件庫產生指示，模型邊輸出、畫面邊組出來。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 0
+    },
+    {
+      "id": 50800677,
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "titleZh": "自 4.11 版起，Linux 核心的一般使用者可以劫持 TCP 連接埠",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "hnUrl": "https://news.ycombinator.com/item?id=50800677",
+      "score": 335,
+      "comments": 70,
+      "summary": "Juan Agustin Niccolini 在 oss-security 郵件清單公布漏洞 CVE-2026-143532。連接埠就像一棟大樓的門牌號碼，網路連線靠它找到對的服務。文中說明，Linux 核心從 2017 年的 4.11 版起，為了加快速度，在某些情況下跳過衝突檢查；沒有特殊權限的使用者或程式，可以藉此搶走另一個程式在 0.0.0.0 上監聽的 TCP 連接埠，收到它所有的新連線，原本的服務不會被停掉。核心的漏洞編號機構給的 CVSS 分數是 7.8。修補已放進 7.4-rc4，以及 6.1.194、6.6.164、6.12.121、6.18.67、7.3.8 等穩定版。作者表示沒有不帶副作用的通用緩解方法，建議更新核心。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-08/50800677.svg",
+        "alt": "左邊是服務程式在 0.0.0.0 監聽一個連接埠，攻擊者先放一個只用 IPv6 的連線位置，再放第二個被核心跳過檢查的位置，新連線的箭頭轉向攻擊者。",
+        "caption": "核心跳過檢查後，新連線被轉到攻擊者的程式。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 0
+    },
+    {
+      "id": "magnitudedev/magnitude",
+      "name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "language": "Rust",
+      "starsToday": 1026,
+      "stars": 11742,
+      "summary": "Magnitude 是開源的推論引擎，讓一般的 Mac 和個人電腦也能執行大型開放模型。推論引擎就像替模型開車的引擎：模型是地圖，引擎負責在你的電腦上把答案算出來。說明文件寫到，很多大型模型屬於「混合專家」架構，就像一間有幾百位專科醫師的醫院，每次只請約 5% 的醫師看診；Magnitude 把最常用的部分放在顯示卡記憶體，其次放在系統記憶體，其餘放在固態硬碟，並在需要前先搬上來。它支援 Apple 晶片、NVIDIA、AMD、Intel，或只用中央處理器，可接上 Codex、Claude Code、Cline 等程式設計代理程式。採 Apache 2.0 授權。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-08/magnitudedev/magnitude.svg",
+        "alt": "三層方框由上到下是顯示卡記憶體、系統記憶體、固態硬碟，向上的箭頭表示模型的部分被預先搬上來。",
+        "caption": "Magnitude 把模型分放在三層，需要前先往上搬。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 1
+    },
+    {
+      "id": 50798828,
+      "title": "Thank You HN: Six Years of Mathematics",
+      "titleZh": "謝謝 Hacker News：六年的數學",
+      "url": null,
+      "hnUrl": "https://news.ycombinator.com/item?id=50798828",
+      "score": 590,
+      "comments": 77,
+      "summary": "這是一則沒有外部連結的 Hacker News 貼文，以下摘要貼文本身，並參考貼文連結的作者部落格。作者 Susam Pal 寫到，六年前一則 Hacker News 留言讓他報名英國開放大學的數學課程。開放大學就像一所主要靠課本和網路上課的學校，不用每天到校園。當時他有全職工作，也已經離開學校 15 年。他原本只把數學當興趣，一門課接著一門課，每年只修一門，今年完成數學碩士學位，論文主題是代數圖論，獲得優等成績。部落格寫到，六年間他讀了約 1800 頁課程講義和五本、合計約 1400 頁的教科書。他在貼文最後感謝當年留言的使用者 EliRivers。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 1
+    },
+    {
+      "id": "lukasz-madon/awesome-remote-job",
+      "name": "lukasz-madon/awesome-remote-job",
+      "url": "https://github.com/lukasz-madon/awesome-remote-job",
+      "language": null,
+      "starsToday": 1780,
+      "stars": 54242,
+      "summary": "awesome-remote-job 是一份由社群整理的遠距工作資源清單，給想在家或在任何地方上班的人，以及想管理遠距團隊的公司參考。遠距工作就像用網路把辦公室搬到每個人家裡的書桌上。說明文件把資源分成多個類別，包括文章、影片、書籍、求職網站、求職網站匯整、住宿、移居獎勵、面試、活動、電子報、播客、遠距工作公司名單、社群、研討會、工具，以及法律與財務。清單另有西班牙文、法文、簡體中文與日文版本。想新增資源的人，可以照著貢獻指南，直接在網頁上修改說明文件並送出合併請求。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 2
+    },
+    {
+      "id": 50800830,
+      "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+      "titleZh": "存在 21 年的 Linux 核心漏洞，可用特製 IPv6 封包繞過防火牆",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50800830",
+      "score": 122,
+      "comments": 27,
+      "summary": "資安公司 Orca Security 在部落格整理漏洞 CVE-2026-139281，CVSS 分數 9.1。文中寫到，問題在 Linux 核心的 IPv6 連線追蹤模組：防火牆就像大樓門口的警衛，靠一本登記簿記下每個訪客要去幾樓。程式用只能存到 255 的欄位記錄位置，當封包的延伸標頭讓位置超過 255 時，數字會歸零，登記簿記下的目的地和實際送達的不一樣，例如記成 UDP 53 埠，實際送到 9999 埠。這個問題從 2006 年的 2.6.15 版就存在，由法國國家資訊系統安全局的研究人員發現。文章表示撰文時沒有公開的攻擊程式，也沒有實際被利用的報告；修補版本包括 6.1.193、6.6.163、6.12.119、7.3.6 與 7.4-rc1。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 2
+    },
+    {
+      "id": "flectar/mail",
+      "name": "flectar/mail",
+      "url": "https://github.com/flectar/mail",
+      "language": "Rust",
+      "starsToday": 270,
+      "stars": 2989,
+      "summary": "Flectar Mail 是用 Rust 程式語言寫成的電子郵件程式，把郵件、行事曆和聯絡人放在同一個應用程式裡，支援 Windows、macOS、Linux、Android 與 iOS。它不用內建瀏覽器來顯示郵件，而是用自己的 Rust 程式處理郵件裡的網頁格式，也不執行郵件裡的程式碼；說明文件也提醒，這套顯示方式還在實驗中，複雜的郵件可能顯示不正確。專案表示，在 Linux 上用一個 IMAP 帳號、860 封郵件測試，閒置時私人記憶體約 19.6 至 19.8 MiB，同一條件下 Thunderbird 159 約 244 至 248 MiB。它支援 Gmail、Outlook 與 IMAP、CalDAV 等標準服務，遠端圖片預設不載入。採 AGPLv3 授權。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 3
+    },
+    {
+      "id": 50802424,
+      "title": "Beyond the Theorem Economy",
+      "titleZh": "超越「定理經濟」",
+      "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+      "hnUrl": "https://news.ycombinator.com/item?id=50802424",
+      "score": 21,
+      "comments": 5,
+      "summary": "數學家出身的作者 David Bessis 在 Substack 撰文，整理他 11 月 18 日在巴黎高等師範學院對數學系學生的演講。他所說的「定理經濟」，是指數學界長期以「證出哪個定理」來分配名聲和工作機會，就像只用比賽獎牌決定誰能進校隊。作者認為，人工智慧系統證明定理的能力提高，會讓這套制度難以為繼。演講提出六個主張，包括數學是人類重要的思考基礎，不論定理由人或機器證出，這個價值都還在。作者也寫到，他在社群平台 X 發起的投票中，763 位投票者裡有 40% 預期人工智慧會在 2027 年底前證出黎曼猜想；演講兩天後，Levent Alpöge 宣布一份由人工智慧協助的黎曼猜想證明提案。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 3
+    },
+    {
+      "id": "jackwener/OpenCLI",
+      "name": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "language": "JavaScript",
+      "starsToday": 124,
+      "stars": 32187,
+      "summary": "OpenCLI 是一個命令列工具，讓人或人工智慧代理程式透過你已經登入的 Chrome 瀏覽器操作網站。命令列工具就像用打字下指令的遙控器，不用滑鼠點來點去。說明文件寫到，它可以開網頁、點按、填表單、擷取內容和截圖；對 Bilibili、知乎、小紅書、Reddit、Hacker News、X 等網站，另有內建的轉接程式，把網站功能變成固定的指令。它透過一個 Chrome 擴充功能和本機的小程式連到瀏覽器，指令預設回傳 JSON 格式的結果。使用者可以從桌面應用程式安裝，或用 npm 安裝，需要 Node.js 20.18.1 以上。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 4
+    },
+    {
+      "id": 50802529,
+      "title": "AI circular financing, mapped: is there an AI bubble?",
+      "titleZh": "把人工智慧的「循環融資」畫成地圖：有沒有泡沫？",
+      "url": "https://ai-circular-economy.com/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50802529",
+      "score": 17,
+      "comments": 8,
+      "summary": "這個網站由 Will Francis 製作，把人工智慧產業中公司之間的交易畫成一張地圖。每條線是一筆交易，箭頭指向錢流動的方向。「循環融資」就像甲借錢給乙，乙再拿這筆錢向甲買東西，錢最後又回到甲手上。網站寫到，Anthropic 於 11 月 19 日上市後，Google、Nvidia、AMD、Broadcom、Microsoft、Micron 與 TSMC 共買進 260 億美元股份，而這些公司多半是它的運算供應商。網站另有一個泡沫指數，一半依頁面上的交易計算，一半由作者手動設定並附上來源；作者說明這不是預測，也不是投資建議。網站表示每個金額都附有出處。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 4
+    }
+  ],
+  "humor": [
+    {
+      "src": "data/humor/2026-12-08/one-module.svg",
+      "alt": "一個圓頭方身的小人坐在書桌前，旁邊疊著六本書，每本寫著一年，對話框寫著「一年一門，慢慢來」。",
+      "caption": "每年修一門課，六年後完成數學碩士。",
+      "relatedItemId": "50798828"
+    }
+  ]
+}

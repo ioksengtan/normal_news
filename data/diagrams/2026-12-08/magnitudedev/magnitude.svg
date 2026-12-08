@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360">
+  <rect width="360" height="360" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <text x="180" y="30" text-anchor="middle">把大型模型分成三層存放</text>
+  <rect class="box" x="24" y="56" width="230" height="64" rx="6"/>
+  <text x="139" y="84" text-anchor="middle">顯示卡記憶體</text>
+  <text x="139" y="106" text-anchor="middle" class="sub">最常用的部分</text>
+  <rect class="box" x="24" y="152" width="230" height="64" rx="6"/>
+  <text x="139" y="180" text-anchor="middle">系統記憶體</text>
+  <text x="139" y="202" text-anchor="middle" class="sub">次常用的部分</text>
+  <rect class="box" x="24" y="248" width="230" height="64" rx="6"/>
+  <text x="139" y="276" text-anchor="middle">固態硬碟</text>
+  <text x="139" y="298" text-anchor="middle" class="sub">其餘的部分</text>
+  <line class="ln" x1="300" y1="290" x2="300" y2="194"/>
+  <line class="ln" x1="300" y1="186" x2="300" y2="96"/>
+  <text x="300" y="80" text-anchor="middle" class="sub">先搬上來</text>
+  <text x="180" y="342" text-anchor="middle" class="sub">需要之前，Magnitude 先把下一步要用的部分往上搬</text>
+</svg>
