@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320">
+  <rect width="360" height="320" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <text x="180" y="30" text-anchor="middle">勘誤信越堆越高</text>
+  <circle cx="70" cy="150" r="24" class="box"/>
+  <circle cx="62" cy="146" r="2" fill="#1c1915"/>
+  <circle cx="78" cy="146" r="2" fill="#1c1915"/>
+  <path class="plain" d="M62,160 Q70,156 78,160"/>
+  <rect class="box" x="48" y="176" width="44" height="60" rx="4"/>
+  <rect class="box" x="20" y="236" width="320" height="14"/>
+  <rect class="box" x="130" y="210" width="50" height="26"/>
+  <text x="155" y="228" text-anchor="middle" class="sub">17</text>
+  <rect class="box" x="196" y="170" width="50" height="66"/>
+  <text x="221" y="208" text-anchor="middle" class="sub">91</text>
+  <rect class="box" x="262" y="96" width="60" height="140"/>
+  <text x="292" y="172" text-anchor="middle" class="sub">200 多</text>
+  <rect class="box" x="16" y="54" width="170" height="44" rx="10"/>
+  <text x="101" y="82" text-anchor="middle">先暫停獎金</text>
+  <path class="plain" d="M70,98 L72,122"/>
+  <text x="180" y="290" text-anchor="middle" class="sub">一個錯誤 2.56 美元的支票，先停一停</text>
+</svg>

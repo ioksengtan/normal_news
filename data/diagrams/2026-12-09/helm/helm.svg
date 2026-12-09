@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420">
+  <rect width="360" height="420" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <text x="180" y="30" text-anchor="middle">Helm 怎麼安裝一個 Chart</text>
+  <rect class="box" x="60" y="52" width="240" height="110" rx="6"/>
+  <text x="180" y="78" text-anchor="middle">Chart（料理包）</text>
+  <rect class="box" x="78" y="94" width="96" height="50" rx="4"/>
+  <text x="126" y="124" text-anchor="middle" class="sub">Chart.yaml</text>
+  <rect class="box" x="186" y="94" width="96" height="50" rx="4"/>
+  <text x="234" y="124" text-anchor="middle" class="sub">範本</text>
+  <line class="ln" x1="180" y1="164" x2="180" y2="200"/>
+  <rect class="box" x="100" y="204" width="160" height="58" rx="6"/>
+  <text x="180" y="230" text-anchor="middle">Helm</text>
+  <text x="180" y="250" text-anchor="middle" class="sub">把範本填好</text>
+  <line class="ln" x1="180" y1="264" x2="180" y2="300"/>
+  <rect class="box" x="60" y="304" width="240" height="58" rx="6"/>
+  <text x="180" y="330" text-anchor="middle">Kubernetes</text>
+  <text x="180" y="350" text-anchor="middle" class="sub">應用程式介面（API）</text>
+  <text x="180" y="396" text-anchor="middle" class="sub">就像 Kubernetes 版的 apt 或 Homebrew</text>
+</svg>
