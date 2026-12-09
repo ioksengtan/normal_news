@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-09",
+  "issueNumber": 65,
+  "timezone": "Asia/Taipei",
+  "publishedAt": "2026-12-09T07:00:00+08:00",
+  "fetchedAt": "2026-12-09T00:31:33.935Z",
+  "sources": {
+    "github": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "hackernews": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "producthunt": {
+      "status": "failed",
+      "fallback": false,
+      "error": "沒有環境變數 PRODUCT_HUNT_TOKEN"
+    }
+  },
+  "items": [
+    {
+      "id": "helm/helm",
+      "name": "helm/helm",
+      "url": "https://github.com/helm/helm",
+      "language": "Go",
+      "starsToday": 23,
+      "stars": 30726,
+      "summary": "Helm 是給 Kubernetes 用的套件管理工具。Kubernetes 像碼頭的調度中心，負責把裝好程式的貨櫃（容器）分派到許多台電腦上執行。Helm 管理的單位叫 Chart，就像一份配好材料的料理包：裡面至少有一份說明檔 Chart.yaml，以及一個或多個描述要建立哪些資源的範本。說明文件把它比作 Kubernetes 版的 apt、yum 或 Homebrew；Helm 會把範本填好，再交給 Kubernetes 的應用程式介面（API）。使用者可以安裝別人包好的軟體、分享自己的 Chart，也能管理每一次發布的版本。目前穩定版是 Helm v4；v3 的錯誤修正到 2026 年 7 月 8 日，安全修正到 2026 年 11 月 11 日。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-09/helm/helm.svg",
+        "alt": "左邊一個標著 Chart 的盒子，裡面有 Chart.yaml 與範本，箭頭指向 Helm，再指向 Kubernetes 應用程式介面。",
+        "caption": "Helm 把 Chart 裡的範本填好，交給 Kubernetes。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 0
+    },
+    {
+      "id": 50814491,
+      "title": "After the Lead Detonation in Iowa",
+      "titleZh": "愛荷華州引爆疊氮化鉛之後",
+      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "hnUrl": "https://news.ycombinator.com/item?id=50814491",
+      "score": 250,
+      "comments": 146,
+      "summary": "原文刊在《科學》期刊網站的部落格。本站依抓取規範讀取時，該網站回傳 403 拒絕存取，所以沒有讀到原文，本則只依標題與 Hacker News 討論整理，內容未經本站直接查證。根據留言，愛荷華州一座彈藥工廠存放的疊氮化鉛已被引爆處理；疊氮化鉛是一種用來引發爆炸的含鉛化學品。一名留言者以約 9,700 磅計算，推估其中約 6,900 磅是鉛。另一名留言者引述原文說，長期疏忽造成這個局面，但到了那一步，引爆是唯一出路，作者對處理過程表示肯定。也有留言者提到，網路上流傳誇大鉛擴散範圍的地圖。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 0
+    },
+    {
+      "id": "ruvnet/ruflo",
+      "name": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "language": "TypeScript",
+      "starsToday": 129,
+      "stars": 83397,
+      "summary": "ruflo 是一套讓多個人工智慧代理程式分工合作的工具，給使用 Claude Code、Codex 或其他支援模型上下文協定（MCP）工具的開發者。代理程式就像能自己讀檔、改程式、跑測試的助手；ruflo 把好幾個助手編成一組，像一支分好工的小隊。說明文件寫到，在專案資料夾執行 npx ruflo@latest init，會加入 ruflo 的代理程式、掛鉤（hooks）、記憶與 MCP 伺服器，Claude Code 下次啟動時就會讀到。完整安裝包含 98 個代理程式、60 多個指令與 30 個技能；也可以只用 Claude Code 外掛，不在專案裡新增檔案。文件提醒，外掛以使用者帳號的權限執行，安裝前應先檢查程式碼。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 1
+    },
+    {
+      "id": 50810966,
+      "title": "Nano Banana 3",
+      "titleZh": "Google 發表圖像模型 Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50810966",
+      "score": 793,
+      "comments": 392,
+      "summary": "Google 在 12 月 8 日發表圖像模型 Nano Banana 系列的第 3 版，稱它是該公司目前最精確的圖像模型。Google 表示，模型能辨認畫面中的個別物件，使用者點一下、圈一下或用文字描述，就能只改其中一樣東西，其餘不動。它也能把一張平面圖拆成背景、物件與文字等圖層，像把一張拼貼畫拆回一張張透明片，並補上被遮住的部分。其他功能包括用色碼指定顏色、指定字型、做透明背景，以及在應用程式介面（API）中輸出可編輯文字的向量檔。輸出為 1K 與 2K，可放大到 4K 與 8K。模型從當天起在 Gemini 應用程式、Google Flow 與 Gemini API 推出，Adobe、Figma 等工具也會整合。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-09/50810966.svg",
+        "alt": "左邊一張平面圖，箭頭指向右邊三張分開疊放的透明片：背景、物件、文字。",
+        "caption": "Nano Banana 3 可以把一張圖拆成背景、物件與文字圖層。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 1
+    },
+    {
+      "id": "prettier/prettier",
+      "name": "prettier/prettier",
+      "url": "https://github.com/prettier/prettier",
+      "language": "JavaScript",
+      "starsToday": 19,
+      "stars": 52661,
+      "summary": "Prettier 是一個程式碼排版工具，給寫 JavaScript、TypeScript、CSS、HTML、JSON、Markdown、YAML 等語言的開發者使用。它就像一位只照固定規則排版的編輯：先把程式碼讀懂、拆成結構，再依自己的規則重新印出來，並考慮每行最長能寫幾個字，太長就自動換行。說明文件舉例，一行塞了四個參數的函式呼叫，會被改成每個參數各占一行。開發者可以在編輯器存檔時、在提交程式碼前，或在持續整合（CI）流程裡執行它，讓整個專案的寫法一致。說明文件表示，這樣在程式碼審查時就不必再為排版細節留言。其他語言可以透過外掛支援。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 2
+    },
+    {
+      "id": 50813672,
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "titleZh": "一封加密的心聲：限制用大型語言模型做密碼學研究是錯的",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "hnUrl": "https://news.ycombinator.com/item?id=50813672",
+      "score": 156,
+      "comments": 51,
+      "summary": "密碼學者 Paul Grubbs 在 12 月 8 日發表文章，主張限制用大型語言模型做密碼學研究，會傷害公開的密碼學研究。文中整理時間線：12 月 2 日美國國家安全局（NSA）呼籲立即改用後量子密碼，理由是人工智慧公司未公開的發現；之後多家媒體報導，NSA 要求人工智慧實驗室暫停相關研究，並考慮限制商業用戶。作者引述 Anthropic 的公告，新的使用政策禁止用 Claude 開發破解常用密碼的新方法，該公司預估影響不到 Opus 0.006% 的工作階段。作者認為這些安全顧慮有道理，但建議與學界一起訂出範圍窄的限制，並為獨立研究者開放不需安全許可的存取管道。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 2
+    },
+    {
+      "id": "fluxcd/flux2",
+      "name": "fluxcd/flux2",
+      "url": "https://github.com/fluxcd/flux2",
+      "language": "Go",
+      "starsToday": 13,
+      "stars": 8693,
+      "summary": "Flux 是一套讓 Kubernetes 叢集與設定來源保持同步的工具，給管理 Kubernetes 的團隊使用。它的做法叫 GitOps：把系統該長什麼樣子寫在 Git 儲存庫裡，就像把一張「標準擺設圖」貼在牆上，Flux 定時對照，發現現場和圖不一樣就把它調回來；有新程式要上線時，也能自動更新設定。說明文件寫到，第二版建立在 Kubernetes 的擴充介面上，支援多個團隊共用叢集，也能同步任意數量的 Git 儲存庫與 OCI 映像檔來源。它由一組叫 GitOps Toolkit 的控制器組成，分別負責抓來源、套用 Kustomize 設定、管理 Helm 發布與發送通知。Flux 是雲端原生運算基金會（CNCF）的畢業專案。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-09/fluxcd/flux2.svg",
+        "alt": "上方是 Git 儲存庫裡的設定，下方是 Kubernetes 叢集，中間的 Flux 不斷對照兩邊，把不一樣的地方調回設定的樣子。",
+        "caption": "Flux 對照 Git 裡的設定，把叢集調回該有的樣子。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 3
+    },
+    {
+      "id": 50813095,
+      "title": "Vega",
+      "titleZh": "Niantic Spatial 推出空間模型 Vega",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "hnUrl": "https://news.ycombinator.com/item?id=50813095",
+      "score": 249,
+      "comments": 61,
+      "summary": "Niantic Spatial 在 12 月 8 日推出 Vega，稱它是給「實體人工智慧」用的基礎模型，目標是讓機器了解真實世界的位置與形狀。該公司表示，Vega 能用手機、360 度相機、光達、無人機或衛星的影像，重建出有真實尺寸的 3D 場景；就像拿一疊照片，拼回一座按比例縮小的模型。該公司說，標準輸入下重建速度平均是它先前方法的 15 倍，一分鐘的全景影片約一分鐘完成；重建城市快 500 倍以上，舊金山的模型一個週末建成。除了水下場景註明使用一張繪圖卡，原文未說明測試條件。Vega 也能在沒有衛星定位時，只靠相機畫面判斷位置與方向，用途包括現場巡檢與機器人訓練，目前開放申請搶先使用。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 3
+    },
+    {
+      "id": "rohitg00/ai-engineering-from-scratch",
+      "name": "rohitg00/ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "language": "Python",
+      "starsToday": 219,
+      "stars": 82375,
+      "summary": "ai-engineering-from-scratch 是一套免費、開源的人工智慧工程課程，給想從底層學起的人使用。說明文件寫到，課程有 542 堂課、分成 20 個階段，用到 Python、TypeScript、Rust、Julia 與 Go；從開發環境設定與數學基礎開始，一路到 Transformer、大型語言模型、代理程式與上線部署。學法有三種：在網站上直接讀、在本機執行課程程式，或執行一行指令，把自己的程式設計代理程式變成家教。課程像一棟樓，文件說數學是地基，代理程式與上線部署是屋頂。另有十題的分級測驗，幫學習者決定從哪個階段開始；文件估計從第 0 階段開始約需 306 小時。採 MIT 授權。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 4
+    },
+    {
+      "id": 50809071,
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "titleZh": "Donald Knuth 的年度講座「Claude 與電腦程式設計藝術」",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "hnUrl": "https://news.ycombinator.com/item?id=50809071",
+      "score": 620,
+      "comments": 462,
+      "summary": "這篇 LessWrong 文章記錄電腦科學家 Donald Knuth 今年的耶誕講座，題目是「Claude 與電腦程式設計藝術」。Knuth 從 1962 年開始寫《電腦程式設計藝術》，每找到書中一個錯誤，他會寄出 2.56 美元的支票。作者寫到，Knuth 在講座中說，大約從今年 5 月起，回報錯誤的信大量增加，有一封附了 17 個錯誤、一封 91 個，之後超過兩百個，他因此暫停了獎金。這些用人工智慧找出的回報，後來還附上他在章節末尾提出的研究問題的解答。留言者記下 Knuth 的話：9 月 1 日以後，他很難分辨這些成果和他帶過最好的研究生有什麼不同。文章作者沒看完直播，後半段由留言補上。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 4
+    }
+  ],
+  "humor": [
+    {
+      "src": "data/humor/2026-12-09/errata-pile.svg",
+      "alt": "一個圓頭方身的小人坐在書桌前，桌上的信一封比一封高，分別寫著 17、91、200 多，對話框寫著「先暫停獎金」。",
+      "caption": "回報錯誤的信從一封 17 個，堆到超過兩百個。",
+      "relatedItemId": "50809071"
+    }
+  ]
+}
