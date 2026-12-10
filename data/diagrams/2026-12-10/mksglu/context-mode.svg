@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420">
+  <rect width="360" height="420" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .dash { fill: none; stroke: #5e584e; stroke-width: 2; stroke-dasharray: 6 4; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <text x="180" y="30" text-anchor="middle">context-mode 怎麼整理輸出</text>
+  <rect class="box" x="80" y="48" width="200" height="54" rx="6"/>
+  <text x="180" y="72" text-anchor="middle">讀檔、跑指令</text>
+  <text x="180" y="92" text-anchor="middle" class="sub">在本機沙盒執行</text>
+  <line class="ln" x1="180" y1="104" x2="180" y2="134"/>
+  <rect class="box" x="60" y="138" width="240" height="70" rx="6"/>
+  <text x="180" y="166" text-anchor="middle">SQLite 索引</text>
+  <text x="180" y="190" text-anchor="middle" class="sub">完整輸出留在自己電腦</text>
+  <line class="ln" x1="180" y1="210" x2="180" y2="250"/>
+  <text x="192" y="236" class="sub">只取需要的一段</text>
+  <rect class="box" x="40" y="254" width="280" height="110" rx="6"/>
+  <text x="180" y="280" text-anchor="middle">上下文視窗（固定大小的桌面）</text>
+  <rect class="box" x="140" y="300" width="80" height="40" rx="4"/>
+  <text x="180" y="326" text-anchor="middle" class="sub">一小段</text>
+  <text x="180" y="398" text-anchor="middle" class="sub">桌面不會被整份輸出塞滿</text>
+</svg>
