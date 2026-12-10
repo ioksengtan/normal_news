@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-10",
+  "issueNumber": 66,
+  "timezone": "Asia/Taipei",
+  "publishedAt": "2026-12-10T07:00:00+08:00",
+  "fetchedAt": "2026-12-10T00:31:31.991Z",
+  "sources": {
+    "github": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "hackernews": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "producthunt": {
+      "status": "failed",
+      "fallback": false,
+      "error": "沒有環境變數 PRODUCT_HUNT_TOKEN"
+    }
+  },
+  "items": [
+    {
+      "id": "BitterSecurity/Decepticon",
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "language": "Python",
+      "starsToday": 601,
+      "stars": 9942,
+      "summary": "Decepticon 是給紅隊用的自動化代理程式。紅隊就像受僱來「演小偷」的人，在取得同意的範圍內攻擊自己人的系統，好找出漏洞。說明文件寫，每次行動都從操作者核准的目標與交戰規則開始，再由 16 個分工的代理程式依序做偵察、入侵、提權與橫向移動。所有指令都在一個獨立網路上的 Kali Linux 沙盒裡執行；沙盒就像隔開的實驗室，裡面的動作不會碰到管理用的網路。安裝需要 Docker 與 Docker Compose，支援 macOS、Linux 與 Windows。專案表示，在 XBOW 驗證測試題的所有等級中通過 104 題裡的 102 題。團隊正把專案改寫成 Rust。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-10/BitterSecurity/Decepticon.svg",
+        "alt": "操作者核准目標與規則，交給 Decepticon 的代理程式，代理程式只在隔開的 Kali Linux 沙盒網路裡執行指令，旁邊另有管理網路。",
+        "caption": "先由人核准目標與規則，指令只在隔開的沙盒網路裡跑。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 0
+    },
+    {
+      "id": 50826306,
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "titleZh": "網路需要換新鎖，別讓美國國家安全局來挑",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50826306",
+      "score": 666,
+      "comments": 224,
+      "summary": "這是一篇個人部落格的評論文章。作者寫，美國國家安全局在 2026 年 12 月 2 日建議立即改用後量子密碼學；12 月 5 日，OpenAI 與 Anthropic 證實其研究人員發現部分網路加密方式有弱點。密碼學就像門鎖，金鑰越長越難撬。作者指出，該局核可的橢圓曲線只有 384 位元以上，Google 也宣布 Chrome 將在 2027 年 3 月 15 日起不再信任使用最常見 256 位元曲線的網站憑證。作者以 Dual_EC_DRBG 標準等前例，認為不應只照該局的清單選擇，主張改用較保守的 FrodoKEM 與 SLH-DSA，並指出德、法、荷三國資安機關支持前者。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 0
+    },
+    {
+      "id": "unslothai/unsloth",
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "language": "Python",
+      "starsToday": 344,
+      "stars": 82865,
+      "summary": "Unsloth 是一套在自己電腦上執行與訓練語言模型的工具，可以用桌面應用程式、網頁介面或程式碼三種方式使用。訓練模型就像讓學生做練習題，「微調」則是拿一份已經學過很多東西的模型，再針對特定工作補習。說明文件列出支援 Windows、Linux、macOS，以及 NVIDIA、AMD、Intel 顯示卡與一般處理器，可載入 Qwen4、Gemma 4、DeepSeek-V4 等模型。它也能用一行指令，讓 Claude Code、Codex 等寫程式的代理程式改用本機模型。專案表示，微調速度約快 2 倍、顯示卡記憶體少用 70%，且不損失準確度；原文未說明測試條件。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 1
+    },
+    {
+      "id": 50829167,
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "titleZh": "Olo：仿照 BeOS 精神做成的一整套 Linux 桌面",
+      "url": "https://olo-desktop.com/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50829167",
+      "score": 159,
+      "comments": 101,
+      "summary": "Olo 是一套 Linux 桌面環境。桌面環境就像電腦的「客廳擺設」，決定視窗、選單與檔案怎麼排。它沿用 1990 年代 BeOS 作業系統的做法：每個視窗頂端有一個黃色標籤，每個視窗都有自己的選單列，資料夾以空間方式開啟。官網列出七種視窗並排版面，以及給寫程式代理程式用的功能：每個視窗也是一棵有名稱的元件樹，代理程式依名稱讀取並按下按鈕，在自己的獨立畫面上工作，不會移動使用者的滑鼠。安裝方式是在 Fedora 44 或 45 Workstation 上執行安裝程式，登入時可選 Olo 或 GNOME。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 1
+    },
+    {
+      "id": "hindsightai/hindsight",
+      "name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "language": "Python",
+      "starsToday": 1573,
+      "stars": 68340,
+      "summary": "Hindsight 是給人工智慧代理程式用的記憶系統，以 MIT 授權開放原始碼。代理程式像一位助理，但每次對話結束常會忘記先前的事；Hindsight 像一本會整理的筆記本，把資料存起來，之後再找回或歸納。說明文件把核心動作分成保存、找回與反思三種。它可以用 Docker、pip 或 Kubernetes 安裝，也有付費的雲端代管版本，並能接上 25 個以上的語言模型服務。專案表示，它在 LongMemEval 長期記憶測試的成績，已由維吉尼亞理工學院的研究人員與《華盛頓郵報》重現；其他系統的分數則是各廠商自行公布。開發公司原名 Vectorize，現已改名為 Hindsight AI。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 2
+    },
+    {
+      "id": 50828982,
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "titleZh": "奧克蘭在教室裝空氣清淨機後，學生缺課減少",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50828982",
+      "score": 272,
+      "comments": 146,
+      "summary": "地方媒體 The Oaklandside 報導，奧克蘭聯合學區與俄亥俄州的空氣清淨機業者 Protect/ED 合作，在 2025 年 1 月到 2 月做了一項研究。研究把四所小學分成兩組對照：一所在每間教室與公共空間裝上插電式電漿空氣清淨機，另一所不裝，連續七週每天採集空氣樣本。在學區會議上報告的 Protect/ED 區域副總裁表示，Hoover 小學空氣中的細菌平均比對照校少 41%，Global Family 小學少 22%。和 2024 年同期相比，兩所裝機學校的病假缺課大致持平，兩所對照校則增加。學區之後已在所有幼兒教育中心裝機，今年秋天再擴及特教班、過渡幼兒園班與保健室。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-10/50828982.svg",
+        "alt": "兩組學校對照：Hoover 對 MLK 細菌少 41%，Global Family 對 Bridges 細菌少 22%。",
+        "caption": "兩組學校各一所裝機、一所對照，連續七週採樣。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 2
+    },
+    {
+      "id": "mksglu/context-mode",
+      "name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "language": "JavaScript",
+      "starsToday": 114,
+      "stars": 35384,
+      "summary": "context-mode 是給寫程式代理程式用的免費外掛，在本機執行。代理程式每讀一個檔案、跑一個指令，結果都會塞進它的「上下文視窗」，這就像一張大小固定的桌面，東西放太多就擺不下。這個外掛把指令放在本機沙盒裡執行，完整輸出存進電腦上的 SQLite 資料庫並建立索引，代理程式只拿它需要的那一段。說明文件列出可用於 Claude Code、Codex、Gemini CLI 等 11 種代理程式，需要 Node 24.15.0 以上版本，並表示不回傳任何使用資料。專案表示，在 36 筆原始輸出達 10 KB 以上的測試中，回給代理程式的內容中位數比原始輸出小 99.4%。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-10/mksglu/context-mode.svg",
+        "alt": "工具輸出先進入本機沙盒，完整內容存進 SQLite 索引，只有代理程式要的一小段送進上下文視窗。",
+        "caption": "完整輸出留在本機索引，桌面上只放需要的那一段。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 3
+    },
+    {
+      "id": 50823377,
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "titleZh": "Theta：直接拿神經網路權重來訓練的基礎模型",
+      "url": "https://weightspacelabs.ai/theta/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50823377",
+      "score": 467,
+      "comments": 159,
+      "summary": "Weight Space Labs 發表 Theta。神經網路的「權重」就像一台機器上成千上萬個旋鈕的刻度，決定模型怎麼運作；Theta 不讀文字或圖片，而是讀這些刻度。團隊表示，Theta 有 30 億個參數，用從 Hugging Face 超過 320 萬個模型中挑出的 5 萬個開放權重模型訓練。它能把一個模型壓成一小串數字，也能把數字還原成可用的權重。團隊公布的結果包括：同領域的模型在這串數字的空間裡有 94% 會彼此最接近；壓縮一半的 ResNet-50 還原後，在 ImageNet 的準確率為 60.4%，再調整 10 步後為 67.4%，原模型是 76.3%。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-10/50823377.svg",
+        "alt": "一個模型的權重經 Theta 壓成一小串數字，再由 Theta 還原成可用的權重。",
+        "caption": "把模型壓成一小串數字，也能從數字還原回模型。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 3
+    },
+    {
+      "id": "PurpleDoubleD/locally-uncensored",
+      "name": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "language": "TypeScript",
+      "starsToday": 504,
+      "stars": 6316,
+      "summary": "Locally Uncensored 是一個桌面應用程式，把聊天、圖片與影片產生，以及寫程式的代理程式放在同一個視窗裡。它以 AGPL-3.0 授權開放原始碼，在本機模式下所有運算都在自己的電腦上進行，不需要帳號、Docker 或終端機。說明文件寫，聊天在大多數有 8 GB 記憶體的電腦上可以執行；產生圖片需要 6 到 8 GB 顯示卡記憶體，較大的影片模型需要 12 GB 以上。安裝檔有 Windows、Linux、Apple 晶片的 macOS（測試版）與 Android。顯示卡不夠時，可以付費改用雲端顯示卡：點數包 15 歐元，或每月 19 歐元。目前版本是 3.1.6。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 4
+    },
+    {
+      "id": 50828804,
+      "title": ".NET Framework flaw lets unauthenticated attackers run code",
+      "titleZh": ".NET Framework 漏洞讓未登入的攻擊者可執行程式碼",
+      "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "hnUrl": "https://news.ycombinator.com/item?id=50828804",
+      "score": 55,
+      "comments": 14,
+      "summary": "原文刊在 Cloudflare Radar 網站。本站依抓取規範讀取時，該網站回傳 403 拒絕存取，所以沒有讀到原文，本則只依標題與 Hacker News 討論整理，內容未經本站直接查證。發文者寫，這是 .NET Framework 中 ASP.NET 執行階段編譯流程的程式碼注入漏洞，攻擊者不需登入，送出一個特製請求，就能以網站應用程式的權限執行程式碼。程式碼注入就像在點餐單上偷偷多寫一行指令，讓廚房照做。一名留言者表示，原文寫截至 12 月 8 日尚未發現攻擊，但英國國家網路安全中心當天表示已知有實際攻擊；他也說 .NET Core 與 .NET 5 以後的版本不受影響。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 4
+    }
+  ],
+  "humor": [
+    {
+      "src": "data/humor/2026-12-10/purifier-class.svg",
+      "alt": "教室裡一台方形空氣清淨機，旁邊兩個圓頭方身的小學生坐在桌前，黑板上寫著「細菌 −41%」。",
+      "caption": "裝了空氣清淨機的教室，病假缺課大致持平。",
+      "relatedItemId": "50828982"
+    }
+  ]
+}

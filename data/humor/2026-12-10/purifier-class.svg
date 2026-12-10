@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 340">
+  <rect width="360" height="340" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .dash { fill: none; stroke: #5e584e; stroke-width: 2; stroke-dasharray: 6 4; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <text x="180" y="30" text-anchor="middle">今天的教室</text>
+  <rect class="box" x="70" y="50" width="220" height="70" rx="4" style="fill:#3d4a3f"/>
+  <text x="180" y="94" text-anchor="middle" style="fill:#f4f0e6">細菌 −41%</text>
+  <rect class="box" x="270" y="170" width="60" height="100" rx="6"/>
+  <line class="plain" x1="282" y1="190" x2="318" y2="190"/><line class="plain" x1="282" y1="204" x2="318" y2="204"/><line class="plain" x1="282" y1="218" x2="318" y2="218"/>
+  <text x="300" y="290" text-anchor="middle" class="sub">清淨機</text>
+  <circle cx="80" cy="200" r="18" class="box"/>
+  <rect class="box" x="62" y="220" width="36" height="44" rx="4"/>
+  <circle cx="170" cy="200" r="18" class="box"/>
+  <rect class="box" x="152" y="220" width="36" height="44" rx="4"/>
+  <rect class="box" x="40" y="264" width="190" height="14" rx="2"/>
+  <rect class="box" x="150" y="134" width="110" height="30" rx="12"/>
+  <path class="plain" d="M178,180 L190,164"/>
+  <text x="205" y="155" text-anchor="middle" class="sub">細菌少了</text>
+  <text x="180" y="318" text-anchor="middle" class="sub">病假缺課大致持平</text>
+</svg>
