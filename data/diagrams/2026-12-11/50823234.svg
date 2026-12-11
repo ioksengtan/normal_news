@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400">
+  <rect width="360" height="400" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro 400ei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .dash { fill: none; stroke: #5e584e; stroke-width: 2; stroke-dasharray: 6 4; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" marker400eight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <text x="180" y="30" text-anchor="middle">一個收銀台，還是分工</text>
+  <text x="90" y="62" text-anchor="middle" class="sub">原本</text>
+  <rect class="box" x="30" y="76" width="120" height="44" rx="6"/><text x="90" y="104" text-anchor="middle">一條執行緒</text>
+  <rect class="box" x="40" y="140" width="100" height="34" rx="4"/><text x="90" y="163" text-anchor="middle" class="sub">重繪</text>
+  <rect class="box" x="40" y="182" width="100" height="34" rx="4"/><text x="90" y="205" text-anchor="middle" class="sub">記憶體回收</text>
+  <rect class="box" x="40" y="224" width="100" height="34" rx="4"/><text x="90" y="247" text-anchor="middle" class="sub">執行 Lisp</text>
+  <rect class="box" x="40" y="266" width="100" height="34" rx="4"/><text x="90" y="289" text-anchor="middle" class="sub">語法分析</text>
+  <text x="270" y="62" text-anchor="middle" class="sub">Romacs</text>
+  <rect class="box" x="200" y="76" width="140" height="44" rx="6"/><text x="270" y="104" text-anchor="middle">主程序 Lisp</text>
+  <rect class="box" x="200" y="150" width="140" height="44" rx="6"/><text x="270" y="178" text-anchor="middle">繪圖執行緒</text>
+  <rect class="box" x="200" y="224" width="140" height="44" rx="6"/><text x="270" y="246" text-anchor="middle">工作程序</text><text x="270" y="262" text-anchor="middle" class="sub">處理重的工作</text>
+  <rect class="box" x="200" y="298" width="140" height="44" rx="6"/><text x="270" y="326" text-anchor="middle">Rust 處理常用事</text>
+  <text x="180" y="380" text-anchor="middle" class="sub">一件事卡住，其他的不必一起等</text>
+</svg>

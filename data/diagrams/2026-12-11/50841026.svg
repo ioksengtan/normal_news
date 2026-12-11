@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 380">
+  <rect width="360" height="380" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro 380ei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .dash { fill: none; stroke: #5e584e; stroke-width: 2; stroke-dasharray: 6 4; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" marker380eight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <text x="180" y="30" text-anchor="middle">兩個語音轉文字模型</text>
+  <rect class="box" x="16" y="54" width="158" height="170" rx="6"/>
+  <text x="95" y="84" text-anchor="middle">Transcribe</text>
+  <text x="95" y="106" text-anchor="middle">Live 1</text>
+  <text x="95" y="140" text-anchor="middle" class="sub">即時電話、客服</text>
+  <text x="95" y="164" text-anchor="middle" class="sub">88 種語言</text>
+  <rect class="box" x="186" y="54" width="158" height="170" rx="6"/>
+  <text x="265" y="84" text-anchor="middle">Transcribe 1</text>
+  <text x="265" y="140" text-anchor="middle" class="sub">錄音最長 8 小時</text>
+  <text x="265" y="164" text-anchor="middle" class="sub">最多分 8 位說話者</text>
+  <text x="265" y="188" text-anchor="middle" class="sub">93 種語言</text>
+  <rect class="box" x="70" y="282" width="220" height="56" rx="6"/>
+  <text x="180" y="308" text-anchor="middle">生字表</text>
+  <text x="180" y="328" text-anchor="middle" class="sub">最多 1,000 個專有名詞</text>
+  <line class="ln" x1="140" y1="280" x2="100" y2="228"/>
+  <line class="ln" x1="220" y1="280" x2="260" y2="228"/>
+</svg>
