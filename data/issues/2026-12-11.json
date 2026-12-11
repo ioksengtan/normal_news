@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-11",
+  "issueNumber": 67,
+  "timezone": "Asia/Taipei",
+  "publishedAt": "2026-12-11T07:00:00+08:00",
+  "fetchedAt": "2026-12-11T00:31:46.209Z",
+  "sources": {
+    "github": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "hackernews": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "producthunt": {
+      "status": "failed",
+      "fallback": false,
+      "error": "沒有環境變數 PRODUCT_HUNT_TOKEN"
+    }
+  },
+  "items": [
+    {
+      "id": "langbot-app/LangBot",
+      "name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "language": "Python",
+      "starsToday": 832,
+      "stars": 21736,
+      "summary": "LangBot 是一套開源工具，讓人工智慧助理進到大家已經在用的聊天軟體裡工作。開源就像公開的食譜，誰都能拿來照做或修改。說明文件列出官方維護 Discord、Telegram、Slack、LINE、QQ、微信、企業微信、飛書與釘釘等平台，可以回答社群新成員的問題、幫團隊查內部文件，或依時間排程發提醒。它能接 OpenAI、Claude、Gemini、DeepSeek 等雲端模型，也能用 Ollama 跑本機模型，或接上已在 Dify、Coze、n8n 做好的應用。可以用官方雲端版，也能一行指令或 Docker 自己架設，授權是 Apache 2.0。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-11/langbot-app/LangBot.svg",
+        "alt": "左邊是幾個聊天軟體，中間是 LangBot，右邊是雲端模型、本機模型與既有應用，箭頭把三者連起來。",
+        "caption": "聊天軟體的訊息經過 LangBot，交給選好的模型或應用回覆。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 0
+    },
+    {
+      "id": 50843712,
+      "title": "GitLab pushes a prompt injection to every instance",
+      "titleZh": "GitLab 在每一台伺服器的頁面裡藏了給人工智慧看的指令",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50843712",
+      "score": 351,
+      "comments": 206,
+      "summary": "這是一位自架 GitLab 的使用者寫的部落格文章。作者說，19.2 版以後的 GitLab 在每個議題頁面加入一段畫面上看不見的文字，要求讀取頁面的人工智慧代理程式先去讀專案文件，並把 GitLab 的命令列工具當作「必備工具」，連到 gitlab.com 上一份會變動的說明檔。作者是在自己的代理程式回報「有隱藏指令」時才發現。這種藏在頁面裡指揮人工智慧的文字，稱為提示注入，就像在信封裡夾一張只寫給秘書看的紙條。作者指出，這項改動沒有寫進版本說明，管理者也無法關閉，並提供用 nginx 刪掉這幾行的做法。文末附上 GitLab 工程經理的回覆，該公司已開合併請求修改措辭與連結。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-11/50843712.svg",
+        "alt": "一個議題頁面分成人看得到的部分和隱藏區塊，隱藏區塊只有人工智慧代理程式讀到，並被指向 gitlab.com 上的說明檔。",
+        "caption": "人看不見的那一段，只寫給讀頁面的代理程式。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 0
+    },
+    {
+      "id": "forcedotcom/sf-skills",
+      "name": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "language": "Python",
+      "starsToday": 6,
+      "stars": 1342,
+      "summary": "sf-skills 是 Salesforce 整理的一套「代理技能」。代理技能就像交給助手的工作手冊，每一本寫好某件事該怎麼做，並附上要用的腳本與參考資料。這些技能涵蓋 Agentforce 代理、Lightning 應用、Flow 自動化流程、Apex 程式與 SOQL 查詢等 Salesforce 開發工作。說明文件寫，它針對 Agentforce Vibes 調整，也能用在 Claude Code、Codex、Cursor、OpenCode 等支援技能的工具，可以用 npx 一行指令安裝。專案提醒內容變動頻繁，技能可能改名、重整或移除，不像正式發行的平台應用程式介面那樣保證穩定。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 1
+    },
+    {
+      "id": 50823234,
+      "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
+      "titleZh": "Romacs：用 Rust 重寫的 Emacs，支援多執行緒",
+      "url": "https://thanosapollo.org/posts/romacs-intro/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50823234",
+      "score": 64,
+      "comments": 23,
+      "summary": "這是作者 Thanos Apollo 介紹自製編輯器 Romacs 的文章。Emacs 是一套可以用 Lisp 語言改寫自己的老牌文字編輯器，作者說它的重繪、記憶體回收與程式執行都擠在同一條執行緒上，執行緒就像只有一個收銀台，一件事卡住，全店都停。Romacs 把常用的工作改用 Rust 處理，把較重的工作交給另外的工作程序。作者表示，在 4 萬行的 xdisp.c 上做語法分析，從 GNU Emacs 的 108 毫秒降到 594 微秒，約 181 倍；作者也寫明，在純 Lisp 運算上，GNU 的原生編譯仍快約 3 倍。0.1.0 版只支援 x86_64 Linux。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-11/50823234.svg",
+        "alt": "左邊是一條執行緒底下疊著所有工作，右邊是主程序、繪圖執行緒、工作程序與 Rust 各自分工。",
+        "caption": "原本一個收銀台，Romacs 把重的工作分給其他櫃台。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 1
+    },
+    {
+      "id": "NousResearch/hermes-agent",
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "language": "Python",
+      "starsToday": 384,
+      "stars": 270215,
+      "summary": "Hermes Agent 是 Nous Research 做的人工智慧代理程式，代理程式就像能替你動手做事的助理。說明文件寫，它在完成複雜工作後會自己整理成「技能」，使用時再修改，並能搜尋過去的對話，記住使用者的習慣。它可以在終端機裡用，也能透過 Telegram、Discord、Slack、WhatsApp、Signal 對話，並內建排程，例如每天自動產生報告。使用者可以自選模型來源，例如 OpenRouter、OpenAI 或自己的伺服器。它支援 Linux、macOS、Windows 與 Android 的 Termux，執行環境可選本機、Docker、SSH 等六種。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 2
+    },
+    {
+      "id": 50844197,
+      "title": "Bring back netbooks please",
+      "titleZh": "請把小筆電帶回來",
+      "url": "https://jetgirl.art/bring-back-netbooks-please/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50844197",
+      "score": 133,
+      "comments": 163,
+      "summary": "這是一位部落格作者的個人文章。作者懷念 2010 年代初期的小筆電，例如螢幕 9 到 11 吋、有實體鍵盤與 USB 插槽的 Eee PC，那時主要用來收信、上網與寫部落格。作者說，平板的外接鍵盤與手機螢幕鍵盤都不好打字，現在的輕薄筆電又太大，想要一台能放進包包、可以單手拿著，在餐廳或候診時寫作的小電腦。作者考慮用 Raspberry Pi 與 3D 列印外殼自己做一台。文章後來補充，回應 Hacker News 討論中有人建議用 Chromebook 或 13 吋筆電的意見。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 2
+    },
+    {
+      "id": "XiaomingX/ai-money-maker-handbook",
+      "name": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "language": "CSS",
+      "starsToday": 1184,
+      "stars": 10967,
+      "summary": "ai-money-maker-handbook 是一份用簡體中文寫的資料清單，主題是利用人工智慧做副業賺取額外收入。它不是程式，比較像一本剪貼簿，收集別人寫的文章、網站與工具連結。內容包括作者整理的開始副業建議，例如經營自媒體帶來讀者、做可以持續帶來收入的東西，以及給新創公司合夥人的系列文章，談融資輪次、定價與留存率等題目。專案歡迎讀者用提交議題的方式推薦文章或工具。說明文件也附有英文版本的連結。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 3
+    },
+    {
+      "id": 50841026,
+      "title": "Gemini Transcribe 1",
+      "titleZh": "Google 推出語音轉文字模型 Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50841026",
+      "score": 396,
+      "comments": 224,
+      "summary": "Google 在官方部落格發表兩個語音轉文字模型。Gemini Transcribe Live 1 用於即時串流，例如語音客服與電話，支援 88 種語言；同系列的 Transcribe 1 處理錄好的音檔，最長 8 小時，可標出每個字的時間，15 分鐘內的錄音可分辨最多 8 位說話者，支援 93 種語言。兩者都能一次加入最多 1,000 個專有名詞，像先給速記員一張生字表，讓藥名等詞拼對。Google 表示，在 Artificial Analysis 評測中，Transcribe 1 的非串流字錯誤率從前一代的 2.6% 降到 2.2%。開發者今天起可透過 Gemini 應用程式介面（API）與 Google AI Studio 使用。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-11/50841026.svg",
+        "alt": "兩個方框並排：左邊是即時串流的 Transcribe Live 1，右邊是錄音檔用的 Transcribe 1，下方共用一張最多 1,000 個詞的生字表。",
+        "caption": "一個聽即時電話，一個處理長錄音，兩者都能先拿到生字表。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 3
+    },
+    {
+      "id": "zed-industries/gpui",
+      "name": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "language": "Rust",
+      "starsToday": 948,
+      "stars": 4523,
+      "summary": "GPUI 是用 Rust 程式語言寫的使用者介面框架，由 Zed 編輯器的團隊開發。框架就像蓋房子的鷹架，先搭好骨架，開發者再往上放視窗、按鈕與文字。它直接用顯示卡畫圖，可在 macOS、Windows、Linux 執行，也能透過 WebAssembly 在瀏覽器裡跑，iOS 支援仍在實驗階段。說明文件寫，開發者改動資料後呼叫一個通知函式，GPUI 就畫出下一個畫面，版面排法則參考網頁常用的 Flexbox。專案目前還沒到 1.0 版，新版本可能更改應用程式介面，授權是 Apache 2.0。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 4
+    },
+    {
+      "id": 50843521,
+      "title": "Attention really is all you need",
+      "titleZh": "專注力才是你真正需要的",
+      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "hnUrl": "https://news.ycombinator.com/item?id=50843521",
+      "score": 278,
+      "comments": 116,
+      "summary": "這是作者 Nick Alexander 的評論文章，標題借用一篇人工智慧論文的名稱，談的是人的專注力。作者寫，美國人的手機平均一天震動 80 次，並引用一項分析說，知識工作者在 8 小時工作日中，平均只有約 2 小時 48 分鐘專心工作；原文未說明這項分析的出處。作者以歐威爾《一九八四》的電幕與赫胥黎《美麗新世界》作比較，認為手機同時扮演監視與娛樂兩種角色。文章也以美國制憲會議前麥迪遜花一整個冬天讀書做筆記為例，主張重大決定需要長時間、不被打斷的思考。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 4
+    }
+  ],
+  "humor": [
+    {
+      "src": "data/humor/2026-12-11/one-checkout.svg",
+      "alt": "一個收銀台前排著寫有重繪、回收、Lisp 的方塊，店員流著汗，隊伍裡有人問還要排多久。",
+      "caption": "只有一個收銀台的時候，每件事都得排隊。",
+      "relatedItemId": "50823234"
+    }
+  ]
+}
