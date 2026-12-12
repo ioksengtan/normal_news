@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-12",
+  "issueNumber": 68,
+  "timezone": "Asia/Taipei",
+  "publishedAt": "2026-12-12T07:00:00+08:00",
+  "fetchedAt": "2026-12-12T00:31:49.941Z",
+  "sources": {
+    "github": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "hackernews": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "producthunt": {
+      "status": "failed",
+      "fallback": false,
+      "error": "沒有環境變數 PRODUCT_HUNT_TOKEN"
+    }
+  },
+  "items": [
+    {
+      "id": "cloudflare/security-audit-skill",
+      "name": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "language": "JavaScript",
+      "starsToday": 462,
+      "stars": 85212,
+      "summary": "security-audit 是 Cloudflare 公開的一份「代理技能」，讓寫程式的人工智慧代理程式替程式碼做資安檢查。代理技能就像交給助手的工作手冊，寫好每一步該怎麼做。它可以檢查整個程式庫、在持續整合流程裡逐一審查每次修改，也能用六個階段、彼此隔離的代理程式，在沙盒裡重現找到的問題。報告列出每個缺陷的攻擊路徑、影響、修法。說明文件寫，中型程式庫以 medium 設定做一次完整檢查約需 1 到 2.5 小時、17 到 51 美元，結果是讀程式碼得到的線索，不是證明，需要再確認。支援 OpenCode、Claude Code、Codex 與 Pi。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-12/cloudflare/security-audit-skill.svg",
+        "alt": "程式庫被切成幾個單元，各由一個審查代理程式讀過，找到的問題再交給第二個獨立檢查，最後寫成報告。",
+        "caption": "每個單元各有審查者，問題經第二次獨立檢查後才寫進報告。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 0
+    },
+    {
+      "id": 50857431,
+      "title": "GPT-6.3 Astra",
+      "titleZh": "OpenAI 發表新模型 GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50857431",
+      "score": 1023,
+      "comments": 570,
+      "summary": "OpenAI 發表新一代語言模型 GPT-6.3，系列名稱是 Astra。語言模型就像讀過大量文字、能接著寫下去的自動接話機。OpenAI 表示，在 Terminal-Bench 4.1 程式代理測試中，它得分 67.3%，高於 Gemini 4 Neon 與 Claude Fable 5.2，每項任務成本約 4.40 美元。新模型可以直接把聲音當作輸入處理，也能分析影片。它還有「持續模式」，讓模型對單一要求工作好幾個小時；該公司說，給每題最多 24 小時時，一組數學研究題得分由 67.3% 升到 78.5%。應用程式介面價格與上一版相同：每百萬詞元輸入 8 美元、輸出 40 美元。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-12/50857431.svg",
+        "alt": "長條圖比較 OpenAI 公布的 Terminal-Bench 4.1 得分：GPT-6.3 Astra 67.3%，Claude Fable 5.2 與 Claude Opus 5.5 各 65.8%，Gemini 4 Neon 61.2%。",
+        "caption": "Terminal-Bench 4.1 得分，數字由 OpenAI 公布。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 0
+    },
+    {
+      "id": "koala73/worldmonitor",
+      "name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "language": "TypeScript",
+      "starsToday": 675,
+      "stars": 92924,
+      "summary": "World Monitor 是一個開源的即時全球資訊儀表板。儀表板就像汽車的儀表板，把很多數字集中在一個畫面上。說明文件寫，它整理全球與各地區的新聞來源，並用人工智慧整理成簡報，畫面上有 3D 地球與平面地圖，顯示地緣政治、衝突、航運要道、市場與各國風險等資料。除了網頁版，也有 Windows、macOS 與 Linux 桌面程式、終端機儀表板、命令列工具、多種語言的開發套件，以及模型情境協定（Model Context Protocol，MCP）伺服器。可以用 Docker 一行指令自己架設，也能改用 Ollama 跑本機模型，不需要應用程式介面金鑰。授權是 AGPL v3。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 1
+    },
+    {
+      "id": 50859578,
+      "title": "Portable Markdown – A PDF Alternative",
+      "titleZh": "Portable Markdown：想取代 PDF 的純文字文件格式",
+      "url": "https://portablemarkdown.com",
+      "hnUrl": "https://news.ycombinator.com/item?id=50859578",
+      "score": 151,
+      "comments": 71,
+      "summary": "Portable Markdown 是一種新的文件格式，副檔名是 .pmd，目標是一份檔案既能當文字讀，也能排成固定的頁面。Markdown 是一種用簡單符號標示標題、清單的寫法，就像在筆記裡用星號畫重點。網站說，.pmd 檔把內文、一小部分 CSS 樣式、字型和圖片都放在同一個檔案裡，不從外部載入任何東西；排版規則寫進格式本身，所以在每台電腦上斷行、分頁都相同。表單答案與註解各放在獨立區段，填寫或加註不會移動頁面。它也能輸出成 PDF。網站寫明這還是 0.1 版草稿，電子簽章尚未定義；規格與參考實作採 MIT 授權。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 1
+    },
+    {
+      "id": "KKKKhazix/khazix-skills",
+      "name": "KKKKhazix/khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "language": "Python",
+      "starsToday": 178,
+      "stars": 23455,
+      "summary": "khazix-skills 是作者「數字生命卡茲克」公開的一組人工智慧代理技能，共 7 個。代理技能就像給助手看的工作手冊。說明文件列出：agent-cast 讓正在用的助手找電腦上其他人工智慧一起出方案或審查修改；leader 把模糊的想法整理成清楚目標；storage-analyzer 掃描整台電腦的磁碟；aihot 查詢 aihot.news 的每日人工智慧動態；neat-freak 在工作後整理專案文件與代理記憶；hv-analysis 產出研究報告；khazix-writer 用作者的口吻寫長文。它遵循 Agent Skills 開放標準，授權是 MIT。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 2
+    },
+    {
+      "id": 50860580,
+      "title": "Cosmopolitan v5.0",
+      "titleZh": "Cosmopolitan 發布 5.0 版",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "hnUrl": "https://news.ycombinator.com/item?id=50860580",
+      "score": 58,
+      "comments": 11,
+      "summary": "Cosmopolitan 是一套 C 語言的程式庫，這次發布 5.0 版。程式庫就像一盒大家都能拿來組東西的工具零件。原文是 GitHub 上的版本說明，本站這次無法讀取該網站的 robots.txt 檔案，所以沒有直接讀原文，本則只依 Hacker News 的討論整理。留言者提到，用它編譯出的程式可以在不同作業系統上直接執行。一名留言者提醒，版本說明裡的 TLS 指的是「執行緒區域儲存」，不是網路加密協定。其他留言者說，他們用它做了 SSH 連線工具、一個能到處執行的 Haskell 直譯器，以及讀 nginx 設定檔的簡易網頁伺服器；也有人希望它能支援 Rust。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 2
+    },
+    {
+      "id": "MiniMax-AI/minimax-code",
+      "name": "MiniMax-AI/minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "language": "TypeScript",
+      "starsToday": 413,
+      "stars": 3329,
+      "summary": "MiniMax Code（指令 mcode）是 MiniMax 公開的開源程式設計代理工具，可以在終端機裡請人工智慧讀寫程式碼。終端機就像只用文字跟電腦對話的視窗。說明文件寫，它有互動畫面、可放進持續整合流程的無人值守模式，以及 TypeScript 與 Python 開發套件。它預設讓代理程式寫一小段在沙盒裡執行的 JavaScript，一次批次呼叫多個工具，再把整理過的結果放回對話。該公司在技術報告中表示，230 項任務的測試裡，它與 Claude Code 品質相當，用的詞元少 57%。授權是 MIT。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-12/MiniMax-AI/minimax-code.svg",
+        "alt": "上方是一次只呼叫一個工具、來回多次的做法；下方是代理程式寫一段程式，在沙盒裡一次呼叫多個工具，只把整理後的結果送回。",
+        "caption": "一段小程式批次呼叫工具，只把整理過的結果放回對話。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 3
+    },
+    {
+      "id": 50838363,
+      "title": "Show HN: I built a retro game console for my kids",
+      "titleZh": "一位父親為孩子自製的懷舊遊戲機",
+      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50838363",
+      "score": 55,
+      "comments": 11,
+      "summary": "作者 Simon Edwardsson 在部落格介紹他為孩子做的遊戲機 Skiva。每個遊戲是一張 3D 列印的迷你黑膠唱片，裡面藏著近場通訊（NFC）標籤；NFC 就像悠遊卡，靠近讀卡機就能被認出。孩子先放上自己的角色代幣登入，再把唱片放上轉盤開始遊戲，拿起唱片就自動存檔。每個孩子有自己的存檔和每天的遊玩分鐘數，時間到了會自動存檔並停止，轉盤周圍的燈會逐漸熄滅來倒數。主機是 Raspberry Pi 5，程式用 Rust 寫，透過 libretro 模擬 SNES、N64、GBA 與 PlayStation。外殼是作者第一次用 3D 列印做的。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-12/50838363.svg",
+        "alt": "角色代幣放進插槽登入，唱片放上轉盤開始遊戲，拿起唱片就存檔，周圍的燈隨剩餘時間減少。",
+        "caption": "放代幣登入，放唱片開始，拿起唱片就存檔。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 3
+    },
+    {
+      "id": "MervinPraison/PraisonAI",
+      "name": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "language": "Python",
+      "starsToday": 24,
+      "stars": 10043,
+      "summary": "PraisonAI 是一套開源的 Python 人工智慧代理框架，可以在自己的電腦上執行，也能完全離線。框架就像蓋房子先搭好的鷹架，開發者在上面接自己的功能。說明文件把它分成幾個部分：Agents 用來組合多個代理、工作流程、記憶與工具；Bot 把代理接到 Telegram、Discord、Slack 與 WhatsApp；Code 是在終端機讀寫程式碼的代理；MCP 讓代理出現在 Cursor、Claude Desktop 等工具；Train 用自己的顯示卡微調開放模型。可以接雲端模型，也能透過 Ollama 用本機的 Llama 3.2。授權是 MIT。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 4
+    },
+    {
+      "id": 50860362,
+      "title": "PostHog got attacked and what we're doing about it",
+      "titleZh": "PostHog 說明本月遭入侵的經過與處理",
+      "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "hnUrl": "https://news.ycombinator.com/item?id=50860362",
+      "score": 57,
+      "comments": 30,
+      "summary": "產品分析服務 PostHog 的資安團隊說明，12 月 6 日到 8 日之間，攻擊者串連多個程式漏洞進入公司內部系統。漏洞就像門鎖上的缺口，攻擊者一個接一個利用，從模型情境協定伺服器、一個舊的內部端點，到提升帳號權限。PostHog 表示，攻擊者取走 329 把客戶以純文字送進系統的人工智慧服務金鑰，並看到 321 位客戶的姓名與電子郵件；受影響的組織少於 0.5%，沒有證據顯示分析事件或操作錄影被下載。公司說已修補所有已知漏洞、讓所有人登出、撤銷連線權杖，並與各家服務商撤銷外洩金鑰，之後會在儲存前自動刪除資料裡的金鑰與密碼。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 4
+    }
+  ],
+  "humor": [
+    {
+      "src": "data/humor/2026-12-12/lift-to-save.svg",
+      "alt": "一個圓頭小人把唱片從轉盤上拿起來，旁邊的對話框寫著「存好了」。",
+      "caption": "拿起唱片，就自動存檔。",
+      "relatedItemId": "50838363"
+    }
+  ]
+}
