@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400">
+  <rect width="360" height="400" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .dash { fill: none; stroke: #5e584e; stroke-width: 2; stroke-dasharray: 6 4; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+    .bar { fill: #1c1915; }
+    .bar2 { fill: #5e584e; }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <text x="180" y="30" text-anchor="middle">Skiva 怎麼玩</text>
+  <rect class="box" x="20" y="54" width="100" height="60" rx="6"/>
+  <circle cx="70" cy="76" r="10" class="box"/>
+  <text x="70" y="106" text-anchor="middle" class="sub">角色代幣</text>
+  <text x="140" y="90">1 放進插槽登入</text>
+  <circle cx="70" cy="190" r="44" class="box"/>
+  <circle cx="70" cy="190" r="30" class="plain"/>
+  <circle cx="70" cy="190" r="8" class="bar"/>
+  <text x="140" y="196">2 唱片放上轉盤</text>
+  <text x="140" y="218" class="sub">開始遊戲</text>
+  <line class="ln" x1="70" y1="290" x2="70" y2="258"/>
+  <rect class="box" x="30" y="290" width="80" height="12" rx="3"/>
+  <text x="140" y="292">3 拿起唱片</text>
+  <text x="140" y="314" class="sub">自動存檔</text>
+  <circle cx="40" cy="360" r="7" class="bar"/>
+  <circle cx="62" cy="360" r="7" class="bar"/>
+  <circle cx="84" cy="360" r="7" class="box"/>
+  <circle cx="106" cy="360" r="7" class="box"/>
+  <text x="140" y="366">燈越少，時間越少</text>
+</svg>
