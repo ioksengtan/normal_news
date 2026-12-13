@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360">
+  <rect width="360" height="360" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .dash { fill: none; stroke: #5e584e; stroke-width: 2; stroke-dasharray: 6 4; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+    .bar { fill: #1c1915; }
+    .bar2 { fill: #5e584e; }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <rect class="box" x="100" y="16" width="160" height="44" rx="6"/>
+  <text x="180" y="44" text-anchor="middle">同一份位元組碼</text>
+  <line class="ln" x1="150" y1="60" x2="95" y2="96"/>
+  <line class="ln" x1="210" y1="60" x2="265" y2="96"/>
+  <rect class="box" x="20" y="100" width="150" height="60" rx="6"/>
+  <text x="95" y="126" text-anchor="middle">官方直譯器</text>
+  <text x="95" y="148" text-anchor="middle" class="sub">印出每步狀態</text>
+  <rect class="box" x="190" y="100" width="150" height="60" rx="6"/>
+  <text x="265" y="126" text-anchor="middle">ZINC 處理器</text>
+  <text x="265" y="148" text-anchor="middle" class="sub">FPGA 上執行</text>
+  <line class="ln" x1="95" y1="160" x2="160" y2="206"/>
+  <line class="ln" x1="265" y1="160" x2="200" y2="206"/>
+  <circle cx="180" cy="232" r="28" class="box"/>
+  <text x="180" y="238" text-anchor="middle">比對</text>
+  <text x="180" y="290" text-anchor="middle" class="sub">程式位置、指令、暫存值、堆疊</text>
+  <text x="180" y="322" text-anchor="middle">每一步都要相同</text>
+</svg>
