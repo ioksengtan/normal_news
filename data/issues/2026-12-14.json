@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-14",
+  "issueNumber": 70,
+  "timezone": "Asia/Taipei",
+  "publishedAt": "2026-12-14T07:00:00+08:00",
+  "fetchedAt": "2026-12-14T00:31:57.252Z",
+  "sources": {
+    "github": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "hackernews": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "producthunt": {
+      "status": "failed",
+      "fallback": false,
+      "error": "沒有環境變數 PRODUCT_HUNT_TOKEN"
+    }
+  },
+  "items": [
+    {
+      "id": "mksglu/context-mode",
+      "name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "language": "JavaScript",
+      "starsToday": 1059,
+      "stars": 39044,
+      "summary": "context-mode 是一個裝在程式設計代理程式旁邊的免費外掛。代理程式讀檔、跑指令、抓網頁時，每個結果都會塞進它的「上下文視窗」；上下文視窗就像一張大小有限的書桌，東西放太多，桌面就滿了。說明文件寫，這個外掛把這些工作放進本機的沙盒（隔離的小房間）執行，完整輸出存進電腦上的 SQLite 資料庫索引，代理程式要哪一段才拿哪一段。作者表示，在 36 筆原始輸出達 10 KB 以上的測試中，回給代理程式的內容中位數比原始輸出小 99.4%，測試在 macOS arm64 上、每筆跑 5 次。它支援 Claude Code、Codex、Gemini CLI 等 11 種代理程式，資料留在本機，不回傳使用紀錄。外掛採 ELv2 原始碼公開授權；另有付費的雲端服務 Context Mode Gateway，與外掛分開。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-14/mksglu/context-mode.svg",
+        "alt": "代理程式的工具輸出先進入本機沙盒並存進 SQLite 索引，只有搜尋到的一小段回到上下文視窗。",
+        "caption": "完整輸出留在本機索引，代理程式只拿它要的那一段。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 0
+    },
+    {
+      "id": 50880229,
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "titleZh": "Gravity Linux 推出支援 M4 Mac 的測試版，顯示卡驅動支援 Vulkan 1.4",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50880229",
+      "score": 305,
+      "comments": 142,
+      "summary": "Gravity Linux 團隊在 12 月 13 日的進度報告說，他們推出可在 Apple M4 系列 Mac 與 MacBook Neo 上安裝的 Alpha 測試版，可選 KDE、GNOME 或 Sway 桌面。團隊寫，顯示卡驅動加入 Vulkan 1.4 與 D3D12 支援；在他們的測試中，Elden Ring 在 M4 Mac mini 上以 1080p 執行約每秒 40 到 45 格。Windows 遊戲要經過好幾層翻譯：Wine 翻譯作業系統，DXVK 與 vkd3d-proton 翻譯繪圖指令，FEX 把 x86 指令翻成 ARM64，就像一句話先後經過幾位翻譯員才到聽眾耳裡，每一層都會多花時間。已知限制包括指紋辨識還不能用、高動態範圍顯示不穩、耗電比 macOS 略高；核心團隊沒測過的機型要在安裝程式開啟開發者模式才能裝。團隊表示 M5 的逆向工程已完成，13 吋 M5 MacBook Air 的測試版預計在 macOS 27.3 推出後提供。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-14/50880229.svg",
+        "alt": "Windows 遊戲依序經過 Wine、DXVK 與 vkd3d-proton、FEX、P3S 四層翻譯，才在 Apple 晶片上的 Gravity Linux 執行。",
+        "caption": "Windows 遊戲要經過四層翻譯，才能在 Apple 晶片上的 Linux 執行。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 0
+    },
+    {
+      "id": "KeygraphHQ/shannon",
+      "name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "language": "TypeScript",
+      "starsToday": 83,
+      "stars": 53393,
+      "summary": "Shannon 是 Keygraph 公司開源的自動化滲透測試代理程式，對象是網頁應用程式與應用程式介面（API）。滲透測試就像受屋主委託的鎖匠，在同意下試著開門，找出門鎖的弱點。說明文件寫，它先讀程式原始碼，找出可能的攻擊路徑，再用瀏覽器自動化和命令列工具對執行中的程式實際嘗試攻擊；只有能重現的漏洞才會寫進報告。測試範圍包括注入攻擊、跨站腳本（XSS）、伺服器端請求偽造（SSRF）與身分驗證問題。它可接 Anthropic、OpenAI 等模型服務，也能用本機模型，並可放進 GitHub Actions 等持續整合流程。文件提醒，它會真的建立使用者、送出表單、改動資料，只能用在自己擁有或已獲授權的測試環境，報告仍需人工檢查。完整執行約 1 到 1.5 小時。授權是 AGPL-3.0。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 1
+    },
+    {
+      "id": 50880426,
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "titleZh": "問 Hacker News：大家最近在做什麼？（2026 年 12 月）",
+      "url": null,
+      "hnUrl": "https://news.ycombinator.com/item?id=50880426",
+      "score": 132,
+      "comments": 473,
+      "summary": "這是 Hacker News 每月一次的「問 Hacker News」貼文，沒有外部連結，原文只問大家最近在做什麼、對什麼感到好奇。截至抓取時有 132 分、473 則留言。前幾則留言裡，有人在做把 YouTube 直播攝影機放到世界地圖上的網站，每支攝影機都標好位置，影片直接在地圖上播放；有人做倫敦讀書會的媒合網站，讓讀同一本書的人在線上聊天、再約在實體見面；有一位開發者說右手食指兩天前被壓傷，預計要六個月才恢復，正在為 Linux 做一套用單手加語音操作電腦的工具，例如在終端機裡說話就轉成可執行的指令；也有人把 360 度相機裝在車上，拍下附近住家的聖誕燈飾並標在地圖上，目前拍了超過 1 萬 2 千戶。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 1
+    },
+    {
+      "id": "AlexsJones/llmfit",
+      "name": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "language": "Rust",
+      "starsToday": 202,
+      "stars": 40181,
+      "summary": "llmfit 是一個用 Rust 寫的終端機工具，幫你找出自己電腦跑得動哪些開源大型語言模型。大型語言模型就像一本很厚的字典，電腦的記憶體是書架，書架不夠大就放不下。說明文件寫，它會偵測處理器核心數、系統記憶體、顯示卡與顯示記憶體，再依模型的參數量、上下文長度與量化格式（把模型壓小的做法），估算需要多少記憶體、每秒能產生多少字詞，並從品質、速度、是否放得下等面向打分數。它有互動式終端介面、網頁儀表板與 HTTP 應用程式介面，支援 macOS、Linux 與 Windows，也能接 Ollama、llama.cpp、LM Studio 等本機執行工具。新版加入叢集模式，可依 Kubernetes 叢集裡空著的顯示卡規劃部署；使用者也可在自己電腦實測速度，再把結果提交回專案。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 2
+    },
+    {
+      "id": 50882876,
+      "title": "Why I Am Leaving Canonical",
+      "titleZh": "Daniele Procida：我為什麼要離開 Canonical",
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50882876",
+      "score": 27,
+      "comments": 4,
+      "summary": "Daniele Procida 在個人網站寫，他在 Canonical 的最後一天是 2026 年 12 月 31 日。Canonical 是發行 Ubuntu 作業系統的公司。他在五年半前加入，擔任工程總監與文件部門主管。他寫，剛加入時公司 650 人裡有 4 人做文件，現在 1650 人裡有 40 人，文件團隊成長得比公司整體快，目前仍有技術寫作職缺。他說公司裡的工程師現在常親自參與撰寫文件。他也寫，他認為 Canonical 是少數仍把資源投入開源軟體的大公司之一，並提到 Canonical 執行長 Mark Shuttleworth 面試他時說，這份工作的任務是為整個產業的文件立下標準。Procida 表示，2027 年他打算在納米比亞投入開源軟體的推廣；過去十年他曾十次前往納米比亞，參與當地開源社群活動。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 2
+    },
+    {
+      "id": "shiyu-coder/Kronos",
+      "name": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "language": "Python",
+      "starsToday": 67,
+      "stars": 49060,
+      "summary": "Kronos 是一組專門讀金融市場 K 線資料的開源基礎模型。K 線是一根根記錄開盤價、最高價、最低價、收盤價與成交量的小柱子；基礎模型就像先讀過大量資料的學生，之後再針對不同題目練習。說明文件寫，它用兩個步驟處理資料：先用專門的分詞器把連續的 K 線數字切成分層的離散符號，再用自迴歸的 Transformer 模型學習這些符號的順序。訓練資料來自全球 45 個以上的交易所。專案在 Hugging Face 公開 mini、small、base 三種大小，參數量從 410 萬到 1 億 230 萬；最大的 large 版沒有公開。作者表示論文已被 AAAI 2026 接受，也提供微調腳本，以及一個預測比特幣兌 USDT 未來 24 小時走勢的展示網頁。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-14/shiyu-coder/Kronos.svg",
+        "alt": "K 線資料先經分詞器變成一格格符號，再交給 Transformer 模型學習順序並產生預測。",
+        "caption": "兩步驟：先把 K 線數字切成符號，再讓模型學符號的順序。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 3
+    },
+    {
+      "id": 50851402,
+      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+      "titleZh": "古代 DNA 研究：歐洲現代狗品種要到中世紀才出現",
+      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50851402",
+      "score": 63,
+      "comments": 14,
+      "summary": "這則連到 Ars Technica 的科學報導。該網站的 robots.txt 禁止人工智慧代理程式抓取，所以本站沒有讀原文，以下依 Hacker News 標題、網址與討論整理。標題說，古代 DNA 的分析顯示，在中世紀以前看不到現代狗品種的跡象；網址寫的是歐洲的狗品種可以追溯到中世紀。DNA 就像每個生物身上的說明書，比對古代骨頭裡的說明書，可以看出當時的狗和現在有多像。討論中一位留言者附上期刊論文連結，說狗的外型差異很快變多，除了人為選育，也和基因組中的「轉位子」有關；轉位子是會在基因組裡搬動位置的 DNA 片段。另有留言者提到，狗被人類馴養的時間早於農業與文字出現。研究的作者、樣本數量與方法，討論中沒有說明。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 3
+    },
+    {
+      "id": "abhinavxd/libredesk",
+      "name": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "language": "Go",
+      "starsToday": 134,
+      "stars": 4195,
+      "summary": "LibreDesk 是一套開源、可以自己架設的客服軟體，整套程式打包成單一執行檔。說明文件寫，它把電子郵件、網站即時聊天與 WhatsApp 的對話集中到同一個共用收件匣，就像把三個信箱的信都倒進同一張桌子，由客服團隊分工處理。它可以依規則自動貼標籤、分派對話，設定回覆時限並在快逾時時提醒，也能收集顧客評分、統計回覆時間與解決率。另有可搜尋的多語言說明中心，以及依說明中心內容回答即時聊天問題、需要時轉給真人客服的人工智慧助理。管理者可設定角色權限，用 Google、Microsoft 或其他 OIDC 服務登入，並透過應用程式介面與網路掛鉤接到其他系統。安裝可用 Docker、直接下載執行檔，或在 Railway 一鍵部署，需要 Postgres 與 Redis。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 4
+    },
+    {
+      "id": 50881180,
+      "title": "Native macOS on OnePlus Pad 2 Pro",
+      "titleZh": "在 OnePlus Pad 2 Pro 平板上直接執行 macOS",
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "hnUrl": "https://news.ycombinator.com/item?id=50881180",
+      "score": 82,
+      "comments": 34,
+      "summary": "這個開源專案讓 OnePlus Pad 2 Pro 平板直接執行 macOS，目前是 v0.9.1 預覽版。說明文件寫，系統由 macOS 的 XNU 核心直接控制硬體，中間沒有虛擬機；虛擬機就像在電腦裡再模擬一台電腦，這裡則是讓 macOS 直接住進平板。平板使用 Snapdragon 8 Elite 處理器，作者表示它的處理器效能介於 Apple M2 和 M3 之間，原文未說明測試條件。支援項目包括 8 個處理器核心、Adreno 830 顯示卡加速、120 Hz 觸控螢幕、感壓觸控筆、磁吸鍵盤與觸控板、5 GHz Wi-Fi 與 6 個喇叭。同一台平板可以裝 Android、Ubuntu 和 macOS，開機時選擇。目前只支援 256 GB 與 512 GB 的 OPD2413 機型；安裝會清除平板上所有資料，作者提醒先備份。核心修改、驅動程式與工具都以原始碼公開。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 4
+    }
+  ],
+  "humor": [
+    {
+      "src": "data/humor/2026-12-14/bookshelf.svg",
+      "alt": "一個圓頭小人捧著一本很厚的大書，看著一個小書架；旁邊的電腦螢幕指向一本薄一點、放得下的書。",
+      "caption": "書架放不下厚字典？llmfit 先量書架，再推薦放得下的那本。",
+      "relatedItemId": "AlexsJones/llmfit"
+    }
+  ]
+}
