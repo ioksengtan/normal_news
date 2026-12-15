@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 460">
+  <rect width="360" height="460" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .dash { fill: none; stroke: #5e584e; stroke-width: 2; stroke-dasharray: 6 4; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <rect class="box" x="60" y="16" width="240" height="70" rx="6"/>
+  <text x="180" y="44" text-anchor="middle">HTML 影片劇本</text>
+  <text x="180" y="68" text-anchor="middle" class="sub">每段素材標好開始秒數與長度</text>
+  <line class="ln" x1="180" y1="86" x2="180" y2="116"/>
+  <rect class="box" x="60" y="120" width="240" height="70" rx="6"/>
+  <text x="180" y="148" text-anchor="middle">看不見畫面的 Chrome</text>
+  <text x="180" y="172" text-anchor="middle" class="sub">一格一格擷取畫面</text>
+  <rect class="plain" x="96" y="204" width="34" height="26"/>
+  <rect class="plain" x="146" y="204" width="34" height="26"/>
+  <rect class="plain" x="196" y="204" width="34" height="26"/>
+  <text x="252" y="222" class="sub">……</text>
+  <line class="ln" x1="180" y1="236" x2="180" y2="266"/>
+  <rect class="box" x="60" y="270" width="240" height="70" rx="6"/>
+  <text x="180" y="298" text-anchor="middle">FFmpeg</text>
+  <text x="180" y="322" text-anchor="middle" class="sub">把畫面編碼成影片</text>
+  <line class="ln" x1="180" y1="340" x2="180" y2="370"/>
+  <rect class="box" x="110" y="374" width="140" height="44" rx="6"/>
+  <text x="180" y="402" text-anchor="middle">MP4 影片</text>
+  <text x="180" y="446" text-anchor="middle" class="sub">同樣的劇本，得到同樣的影片</text>
+</svg>

@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-15",
+  "issueNumber": 71,
+  "timezone": "Asia/Taipei",
+  "publishedAt": "2026-12-15T07:00:00+08:00",
+  "fetchedAt": "2026-12-15T00:31:46.829Z",
+  "sources": {
+    "github": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "hackernews": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "producthunt": {
+      "status": "failed",
+      "fallback": false,
+      "error": "沒有環境變數 PRODUCT_HUNT_TOKEN"
+    }
+  },
+  "items": [
+    {
+      "id": "heygen-com/hyperframes",
+      "name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "language": "TypeScript",
+      "starsToday": 1514,
+      "stars": 104139,
+      "summary": "HyperFrames 是影音公司 HeyGen 開源的影片編輯工具，用寫網頁的方式做影片。說明文件寫，使用者用網頁語言 HTML、CSS 與 JavaScript 排好畫面、字幕和動畫，再用標記寫明每段素材從第幾秒開始、播多久，就像寫一份每個鏡頭都標好時間的劇本。轉成影片時，程式在看不見畫面的 Chrome 瀏覽器裡一格一格擷取畫面，再交給 FFmpeg 編碼成 MP4，同樣的輸入會得到同樣的影片。它有瀏覽器版與桌面版的 Studio，可以用打字修改影片；也能裝成 Claude Code、Codex、Cursor 等程式設計代理程式的「技能」，技能就像交給助手的工作守則卡，讓代理程式照步驟做影片。框架採 Apache 2.0 授權；Studio 有免費方案，Pro 方案每月 25 美元。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-15/heygen-com/hyperframes.svg",
+        "alt": "HTML 影片劇本交給看不見畫面的 Chrome 一格一格擷取，再由 FFmpeg 編碼成 MP4 影片。",
+        "caption": "用 HTML 寫好劇本，Chrome 逐格擷取，FFmpeg 編成 MP4。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 0
+    },
+    {
+      "id": 50895017,
+      "title": "Skydive",
+      "titleZh": "OpenAI 推出 Skydive，用說話或打字讓人工智慧操作 Mac 電腦",
+      "url": "https://openai.com/index/meet-skydive/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50895017",
+      "score": 956,
+      "comments": 907,
+      "summary": "OpenAI 在 12 月 14 日發表 Skydive，這是 ChatGPT Mac 桌面版裡的新功能：使用者用說的或打字下指令，它會看螢幕、點滑鼠、打字，操作電腦上的應用程式。OpenAI 說明，以前的做法像一張一張拍照：先截圖給模型看，做完動作再截一張；Skydive 改成把整個桌面當作即時影片傳給模型，使用者的聲音也直接送進模型。OpenAI 表示，在 OSWorld 2.1 測試中，正確率與現有的電腦操作功能相近，每項任務約 2 分鐘，以前約 11 分鐘。公司說不會保存螢幕畫面與麥克風錄音，傳送訊息或永久刪除檔案前會暫停讓使用者確認。目前開放給歐洲經濟區、英國、瑞士以外的 Pro 用戶，以及全球的 Business Premium 用戶。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-15/50895017.svg",
+        "alt": "上半是以前截圖、模型看、動作再截圖的循環，約 11 分鐘；下半是 Skydive 把桌面即時影片和聲音送進模型，約 2 分鐘。",
+        "caption": "以前一張一張截圖，Skydive 改送即時影片；數字是 OpenAI 的測試結果。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 0
+    },
+    {
+      "id": "horizon-rust/horizon",
+      "name": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "language": "Rust",
+      "starsToday": 85,
+      "stars": 12883,
+      "summary": "Horizon 是用 Rust 程式語言從頭重寫的《Minecraft》26.3 版遊戲程式，可以開啟原本的存檔，也能連上原版與 Horizon 的伺服器。重寫就像照著同一份食譜，換一套廚具重新做同一道菜。說明文件寫，玩家必須自己購買 Minecraft: Java Edition；Horizon 不附任何 Minecraft 檔案，而是用玩家買的遊戲產生需要的檔案。團隊表示，在 Ryzen 7 9800X3D 處理器與 RTX 5080 顯示卡的電腦上，和裝了 Sodium 等效能模組的 Java 版相比，啟動快 3.5 倍、每秒畫面數多 38%。模組就像替遊戲加裝的配件。Horizon 有自己的模組系統與專用伺服器程式，支援 Windows、macOS 與 Linux。專案聲明它不是官方產品，與 Mojang、Microsoft 無關，採 LGPL 3.0 以上授權。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 1
+    },
+    {
+      "id": 50889013,
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "titleZh": "DeepSeek 更新 V4.1 Flash 模型，加強自動操作電腦",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50889013",
+      "score": 1825,
+      "comments": 792,
+      "summary": "DeepSeek 在 12 月 14 日的更新日誌寫，DeepSeek-V4.1-Flash 已更新為 1214 版，官方網頁、App 與應用程式介面（Application Programming Interface，API）同步換成新模型，呼叫方式和價格不變，仍用 deepseek-flash 這個名稱。應用程式介面就像餐廳的點餐窗口，程式照固定格式點菜，就能拿到結果。日誌寫，模型用英偉達 GPU 與昇騰 950DT 晶片共同訓練。該公司列出的測試成績包括 Terminal Bench 4.1 得 61.1 分、OSWorld V2.1 得 83.3 分；後者是在不能上網的 82 題子集上測得，程式設計代理程式的分數是用 Claude Code 框架測試。新版加強自動操作電腦：使用者給權限和指令後，模型可在背景讀取螢幕並完成一連串操作。日誌也寫，新模型會同時呼叫多個工具，減少等待的時間。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 1
+    },
+    {
+      "id": "openai/skills",
+      "name": "openai/skills",
+      "url": "https://github.com/openai/skills",
+      "language": "Python",
+      "starsToday": 95,
+      "stars": 29850,
+      "summary": "openai/skills 是 OpenAI 為程式設計代理程式 Codex 整理的「技能」目錄。技能是一個資料夾，裡面放說明、腳本和資源，就像交給助手的一張工作守則卡，助手遇到特定工作時照著做。說明文件寫，系統資料夾裡的技能會自動裝進最新版 Codex；精選與實驗性的技能，可以在 Codex 裡用 skill-installer 依名稱或 GitHub 網址安裝，裝好後要重新啟動 Codex。說明文件開頭也註明，這個儲存庫（存放程式碼的共用資料夾）已經停止維護，新的技能與外掛範例改放在 OpenAI 的 plugins 儲存庫。每個技能的授權條款，寫在各自資料夾裡的 LICENSE.txt 檔案。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 2
+    },
+    {
+      "id": 50866993,
+      "title": "Why the Vulnerability Flood Is 40 Years of Willful Technical Debt",
+      "titleZh": "IEEE 期刊文章：大量資安漏洞是累積 40 年、刻意拖延的技術債",
+      "url": "https://ieeexplore.ieee.org/document/11839121",
+      "hnUrl": "https://news.ycombinator.com/item?id=50866993",
+      "score": 46,
+      "comments": 16,
+      "summary": "這則連到 IEEE 網站，本站抓取時只拿到機器人驗證頁，因此改依作者公開的修訂版預印本與 Hacker News 討論整理。文章刊在《IEEE Security & Privacy》，作者是普渡大學的 Eugene H. Spafford。他主張，近來大量公布的資安漏洞不是人工智慧造成的危機，而是一場「查帳」：人工智慧工具找出的，是軟體業多年來已經出貨、卻一直延後修理的缺陷。技術債就像屋頂漏水先拿桶子接著、不修屋頂，拖得越久，修起來越費工。文中引用的數字包括：微軟在 2026 年 7 月一次修補至少 570 個漏洞；cvedetails.com 的資料顯示，2026 年到 8 月中公布的漏洞編號已超過 5 萬 1 千個，多於 2025 年全年。作者認為解方是工程紀律，以及用人工智慧協助重寫程式，而不是繼續打補丁。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 2
+    },
+    {
+      "id": "Alishahryar1/free-claude-code",
+      "name": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "language": "Python",
+      "starsToday": 496,
+      "stars": 80007,
+      "summary": "free-claude-code（簡稱 FCC）是裝在自己電腦上的轉接程式，讓 Claude Code、Codex、OpenCode 等 12 種程式設計工具改用其他服務的語言模型。它像萬用插頭轉接器：工具照原本的方式送出請求，FCC 在中間把請求換成另一家服務看得懂的格式。說明文件寫，它支援 61 家模型服務，包括免費、付費、訂閱制與在自己電腦上執行的模型，並列出每月合計超過 13 億個免費詞元（token，模型計算文字的單位）；免費額度由各家服務決定，可能改變。它也能從 Discord、Telegram 用手機操作，並有自動重試、改用備用模型等功能。專案聲明與 Anthropic 無關，採 AGPL-3.0 授權。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-15/Alishahryar1/free-claude-code.svg",
+        "alt": "Claude Code、Codex、OpenCode 的請求先進入 FCC 轉接程式，再分送到免費服務、付費服務或本機模型。",
+        "caption": "FCC 像萬用插頭轉接器，把工具的請求轉給其他模型服務。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 3
+    },
+    {
+      "id": 50897197,
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "titleZh": "法國經濟財政部：財政總署資訊系統遭未經授權存取",
+      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50897197",
+      "score": 101,
+      "comments": 16,
+      "summary": "法國經濟財政部在 12 月 11 日發布新聞稿說，財政總署（direction générale du Trésor）的資訊系統正遭受網路攻擊。新聞稿寫，12 月 9 日晚間到 10 日凌晨，一名惡意人士利用微軟一款應用程式最近公開的嚴重漏洞，進入該署的資訊系統。漏洞就像門鎖上的缺口，有人找到後就能不經允許開門進屋。新聞稿說，該署負責資訊系統的團隊正在查明事件經過，並盡快恢復所有資訊服務；已採取必要的防禦措施，部分服務在調查期間先行下線。調查與部會及跨部會的資訊安全單位合作進行。新聞稿沒有說明受影響的資料或人數，也沒有寫出攻擊者身分與漏洞的具體名稱。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 3
+    },
+    {
+      "id": "NousResearch/hermes-agent",
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "language": "Python",
+      "starsToday": 671,
+      "stars": 272290,
+      "summary": "Hermes Agent 是 Nous Research 開源的人工智慧代理程式。代理程式就像能自己動手辦事的助理，不只回答問題，還會執行指令、讀寫檔案。說明文件寫，它完成較複雜的工作後，會把做法整理成「技能」留到下次用，並在使用中修改；也會搜尋自己過去的對話，記下使用者的習慣。使用者可以在終端機（打字下指令的視窗）裡和它對話，也能透過 Telegram、Discord、Slack、WhatsApp 等通訊軟體找它，還能用一般句子設定排程，例如每天產生報告。它可以接 Nous Portal、OpenRouter、OpenAI 等多家模型服務，用 hermes model 指令切換，能在本機、Docker 或遠端主機上執行。專案採 MIT 授權。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 4
+    },
+    {
+      "id": 50895419,
+      "title": "Technical Review at Oxide",
+      "titleZh": "Oxide 公司公開內部技術審查的做法",
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "hnUrl": "https://news.ycombinator.com/item?id=50895419",
+      "score": 137,
+      "comments": 40,
+      "summary": "Oxide Computer 公司公開編號 801 的設計文件（Request for Discussion，RFD），說明公司內部如何審查彼此的工作，包括程式碼、電路圖與架構圖。審查就像交作業前請同學幫忙看一遍，找出自己沒注意到的地方。文件寫，審查出於對客戶的責任、團隊合作、嚴謹與同理心，其中最重要的是作者自己的自我審查。文件也寫下使用大型語言模型（Large Language Model，LLM）的規則：可以用它協助自我審查，但送審的程式碼一定要有人親自看過；審查者不能把模型產生的意見直接當成自己的意見，要先確認，再用自己的話改寫；程式碼註解與回覆審查意見也不應由模型代寫。文件指出，有模型參與時，自我審查更要把不必要的複雜程式精簡。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 4
+    }
+  ],
+  "humor": [
+    {
+      "src": "data/humor/2026-12-15/old-ledgers.svg",
+      "alt": "一個圓頭小人拿著放大鏡，站在一疊標著「40 年的帳」「延後修理」的舊帳本旁邊。",
+      "caption": "人工智慧工具像查帳員，翻出多年延後修理的缺陷。",
+      "relatedItemId": "50866993"
+    }
+  ]
+}
