@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 440">
+  <rect width="360" height="440" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .dash { fill: none; stroke: #5e584e; stroke-width: 2; stroke-dasharray: 6 4; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <text x="20" y="32">生成式模型：像寫申論題</text>
+  <rect class="box" x="20" y="48" width="96" height="48" rx="6"/>
+  <text x="68" y="78" text-anchor="middle">輸入</text>
+  <line class="ln" x1="116" y1="72" x2="140" y2="72"/>
+  <rect class="box" x="144" y="48" width="196" height="48" rx="6"/>
+  <text x="242" y="78" text-anchor="middle">一字、一字、一字……</text>
+  <line class="plain" x1="20" y1="130" x2="340" y2="130" stroke-dasharray="4 4"/>
+  <text x="20" y="166">決策模型：像劃答案卡</text>
+  <rect class="box" x="20" y="184" width="130" height="80" rx="6"/>
+  <text x="85" y="214" text-anchor="middle">輸入</text>
+  <text x="85" y="238" text-anchor="middle" class="sub">文字、圖、聲音、</text>
+  <text x="85" y="256" text-anchor="middle" class="sub">影片、PDF</text>
+  <rect class="box" x="20" y="280" width="130" height="64" rx="6"/>
+  <text x="85" y="308" text-anchor="middle">題目</text>
+  <text x="85" y="330" text-anchor="middle" class="sub">是非、選擇、評分</text>
+  <line class="ln" x1="150" y1="224" x2="196" y2="262"/>
+  <line class="ln" x1="150" y1="312" x2="196" y2="276"/>
+  <rect class="box" x="200" y="216" width="140" height="110" rx="6"/>
+  <text x="270" y="244" text-anchor="middle">一步回傳</text>
+  <text x="270" y="270" text-anchor="middle" class="sub">選項甲 0.82</text>
+  <text x="270" y="290" text-anchor="middle" class="sub">選項乙 0.15</text>
+  <text x="270" y="310" text-anchor="middle" class="sub">選項丙 0.03</text>
+  <text x="180" y="384" text-anchor="middle">Google 表示回應時間 120 到 170 毫秒</text>
+  <text x="180" y="410" text-anchor="middle" class="sub">機率數字只是示意</text>
+</svg>

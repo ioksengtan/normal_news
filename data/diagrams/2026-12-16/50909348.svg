@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400">
+  <rect width="360" height="400" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .dash { fill: none; stroke: #5e584e; stroke-width: 2; stroke-dasharray: 6 4; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <rect class="box" x="50" y="20" width="260" height="64" rx="6"/>
+  <text x="180" y="48" text-anchor="middle">人類駕駛影片</text>
+  <text x="180" y="72" text-anchor="middle" class="sub">1,000 萬分鐘</text>
+  <line class="ln" x1="180" y1="84" x2="180" y2="120"/>
+  <text x="192" y="108" class="sub">看人怎麼開</text>
+  <rect class="box" x="90" y="124" width="180" height="64" rx="6"/>
+  <text x="180" y="152" text-anchor="middle">一個駕駛模型</text>
+  <text x="180" y="176" text-anchor="middle" class="sub">openpilot 1.0</text>
+  <line class="ln" x1="140" y1="188" x2="68" y2="250"/>
+  <line class="ln" x1="180" y1="188" x2="180" y2="250"/>
+  <line class="ln" x1="220" y1="188" x2="292" y2="250"/>
+  <rect class="box" x="16" y="254" width="104" height="48" rx="6"/>
+  <text x="68" y="284" text-anchor="middle">方向盤</text>
+  <rect class="box" x="128" y="254" width="104" height="48" rx="6"/>
+  <text x="180" y="284" text-anchor="middle">油門</text>
+  <rect class="box" x="240" y="254" width="104" height="48" rx="6"/>
+  <text x="292" y="284" text-anchor="middle">煞車</text>
+  <rect class="dash" x="40" y="330" width="280" height="50" rx="8"/>
+  <text x="180" y="360" text-anchor="middle">駕駛仍要看著路</text>
+</svg>
