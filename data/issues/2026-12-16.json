@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-16",
+  "issueNumber": 72,
+  "timezone": "Asia/Taipei",
+  "publishedAt": "2026-12-16T07:00:00+08:00",
+  "fetchedAt": "2026-12-16T00:31:47.276Z",
+  "sources": {
+    "github": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "hackernews": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "producthunt": {
+      "status": "failed",
+      "fallback": false,
+      "error": "沒有環境變數 PRODUCT_HUNT_TOKEN"
+    }
+  },
+  "items": [
+    {
+      "id": "BitterSecurity/Decepticon",
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "language": "Python",
+      "starsToday": 1685,
+      "stars": 16022,
+      "summary": "Decepticon 是 BitterSecurity 開源的「紅隊」人工智慧代理程式。紅隊就像公司請來、拿到許可後專門試著撬開自家門鎖的人，目的是在真正的壞人之前找出漏洞。說明文件寫，每次演練都要先由操作者核准攻擊目標與交戰規則，再由 16 個分工的代理程式依序做偵察、入侵、提升權限等步驟；所有指令都在獨立網路上的 Kali Linux 沙箱裡執行，沙箱就像隔離的實驗室。團隊表示，它在 XBOW 驗證測試的 104 題中通過 102 題。它用 Docker 在自己的電腦上安裝，也能接上 Claude Code 或 Codex。團隊正把專案改寫成 Rust，並製作桌面版。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-16/BitterSecurity/Decepticon.svg",
+        "alt": "操作者先核准目標與規則，再交給分工的代理程式，在隔離的 Kali Linux 沙箱裡依序偵察、入侵、提升權限。",
+        "caption": "先核准目標與規則，代理程式只在隔離的沙箱裡動手。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 0
+    },
+    {
+      "id": 50906571,
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "titleZh": "研究者稱向 Apple 回報五個月未獲處理，公開 iOS 未修補漏洞",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "hnUrl": "https://news.ycombinator.com/item?id=50906571",
+      "score": 1698,
+      "comments": 859,
+      "summary": "GitHub 帳號 lostfnm 公開了名為 hotd0g 的 iOS 漏洞說明與程式。作者寫，這是「沙箱逃脫」：每個 App 平常被關在自己的房間（沙箱）裡，這個漏洞讓 App 走出房間，讀寫 iOS 15.0 到 27.3（候選版）手機上行動使用者的容器、媒體與資料庫資料夾，但不含鑰匙圈密碼、隱私權限設定與即時健康資料。作者說明，問題出在負責「捷徑」功能的 siriactionsd 程式，其中一個處理檔案書籤的方法少了其他方法都有的權限檢查，再串上相片檔案服務的另一個錯誤。作者表示 7 月 24 日已向 Apple 回報，五個月沒有進展，並說至少另有兩人也掌握這個漏洞。作者寫明公開時漏洞尚未修補，原文沒有 Apple 的回應。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 0
+    },
+    {
+      "id": "obra/superpowers",
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "language": "Shell",
+      "starsToday": 588,
+      "stars": 338505,
+      "summary": "Superpowers 是給程式設計代理程式用的一套開發方法，由許多可以組合的「技能」構成。技能就像交給助手的工作守則卡，遇到對應的情況會自動拿出來用。說明文件寫，代理程式一開始不會直接寫程式，而是先問使用者真正想做什麼，把規格分成短段落給人確認；接著寫出實作計畫，再派出子代理程式逐項完成並互相檢查。計畫強調先寫會失敗的測試、再讓它通過的「紅綠」測試驅動開發。它支援 Claude Code、Codex、Cursor、Gemini CLI、GitHub Copilot CLI 等多種工具，每種工具要分別安裝。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 1
+    },
+    {
+      "id": 50910525,
+      "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+      "titleZh": "CVS 旗下健康紀錄 App 的隱私政策引發討論",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "hnUrl": "https://news.ycombinator.com/item?id=50910525",
+      "score": 291,
+      "comments": 90,
+      "summary": "這則討論連到 Health100 的個人健康紀錄隱私政策，標題寫這是 CVS 藥局強制使用的處方 App，會用健康資料訓練人工智慧並投放廣告。本站抓不到原文內容（頁面文字要靠程式載入），以下依 Hacker News 討論整理。留言者指出 Health100 是 CVS 的子公司；有人引用政策原文，寫明除非使用者同意，公司不會出售、分享個人資料或做目標式廣告。有留言者讀到政策提到用去除身分的資料訓練人工智慧模型，並懷疑能否真正去除身分。多位留言者表示，在 CVS 領藥不必使用這個 App，與標題說法不同。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 1
+    },
+    {
+      "id": "mattpocock/skills",
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "language": "Shell",
+      "starsToday": 953,
+      "stars": 348272,
+      "summary": "這是程式教學作者 Matt Pocock 公開的代理程式技能集，他說是自己每天寫程式時用的。技能就像交給助手的工作守則卡。說明文件寫，這些技能刻意做得小、容易改，也能彼此組合，適用於任何模型。例如 /grill-me 讓代理程式在動手前詳細問使用者問題，先對齊要做什麼；/grill-with-docs 另外整理一份專案用語表，讓人和代理程式用同一套名詞；/tdd 引導先寫失敗的測試再修好；/diagnosing-bugs 把除錯分成一關一關的步驟。它可以裝在 Claude Code、Codex、GitHub Copilot 與 Gemini CLI 等工具上。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 2
+    },
+    {
+      "id": 50909348,
+      "title": "OpenPilot 1.0",
+      "titleZh": "comma.ai 推出 openpilot 1.0 駕駛輔助系統",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50909348",
+      "score": 526,
+      "comments": 194,
+      "summary": "comma.ai 在 openpilot 0.1 推出十年後發表 1.0 版。openpilot 是開源的駕駛輔助程式，裝在既有的車上，就像 CarPlay 替車子換上新的地圖與音樂，openpilot 換掉的是定速巡航。公司說明，1.0 版的方向盤、油門與煞車第一次都由同一個駕駛模型控制，這個模型看了 1,000 萬分鐘的人類駕駛影片學會開車。它支援 26 個品牌、335 款車，用 comma four 裝置約 5 分鐘接上車。駕駛仍要看著路，系統用攝影機監看駕駛；新版即使沒啟用也會偵測駕駛打瞌睡。公司表示，在 NVIDIA 的駕駛測試中成績高於 NVIDIA Alpamayo 與 Qwen-Drive 等開源模型，原文未說明測試條件。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-16/50909348.svg",
+        "alt": "1,000 萬分鐘人類駕駛影片訓練出一個駕駛模型，同時控制方向盤、油門與煞車。",
+        "caption": "看人類開車學會開車，一個模型同時管方向盤、油門和煞車。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 2
+    },
+    {
+      "id": "danieldaeschle/rusty-teams",
+      "name": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "language": "Rust",
+      "starsToday": 621,
+      "stars": 1858,
+      "summary": "Rusty Teams 是用 Rust 程式語言寫的 Microsoft Teams 桌面程式，可在 Windows、Linux 與 macOS 上執行。說明文件註明它不是官方產品，與 Microsoft 無關，用的是 Teams 網頁版同一套網路介面，這些介面隨時可能改變。使用者用公司帳號登入即可，程式不會看到密碼。它支援聊天、頻道、一對一與群組通話、加入會議、視訊、分享螢幕與 Outlook 行事曆。另有一個預設關閉的本機 MCP 伺服器，就像一個轉接插座，讓人工智慧代理程式讀取使用者允許的聊天並提出回覆建議，但訊息只能由使用者自己送出。專案採 MIT 授權。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 3
+    },
+    {
+      "id": 50911482,
+      "title": "Gemini Decision 2",
+      "titleZh": "Google 推出 Gemini Decision 2，直接回傳選項機率的「決策模型」",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50911482",
+      "score": 117,
+      "comments": 47,
+      "summary": "Google DeepMind 在 12 月 15 日發表 Gemini Decision 模型的第 2 版。一般生成式模型像寫申論題，一個字一個字寫出答案；決策模型像劃答案卡，收到文字、圖片、聲音、影片或 PDF，加上事先寫好的是非、選擇或評分題，一步就回傳每個選項的機率。Google 表示，它在 Artificial Analysis 決策指標得分 79、並列第一，比上一版高 13 分；應用程式介面（API）的回應時間降到 120 到 170 毫秒。價格維持每 100 萬個輸入詞元 0.1 美元，輸出不收費；詞元是模型切文字的小單位。單次可處理 25.6 萬個詞元。Google 說，上個月推出以來已處理超過 300 億次判斷。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-16/50911482.svg",
+        "alt": "左邊生成式模型一個字一個字寫出答案，右邊決策模型收到輸入和題目後一步回傳每個選項的機率。",
+        "caption": "生成式模型像寫申論題，決策模型像劃答案卡。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 3
+    },
+    {
+      "id": "openai/plugins",
+      "name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "language": "JavaScript",
+      "starsToday": 106,
+      "stars": 9192,
+      "summary": "這是 OpenAI 整理的 Codex 外掛範例集。Codex 是 OpenAI 的程式設計代理程式，外掛就像替它加裝的工具包。說明文件寫，每個外掛放在 plugins 資料夾底下的一個子資料夾，必須有一份 plugin.json 說明檔，另外可以附上技能、MCP 連接設定、指令與掛鉤等檔案。儲存庫裡有預設的外掛目錄，用 API 金鑰登入的使用者另有一份。範例包括 Figma 的設計工具外掛、Notion 的筆記與規劃外掛、製作 iOS 與 macOS 應用程式的外掛、Expo 行動應用程式外掛，以及 Netlify、Remotion、Google Slides 等外掛。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 4
+    },
+    {
+      "id": 50905886,
+      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+      "titleZh": "展示 Hacker News：Dedalus Machines，閒置時睡著、用到時立刻醒來的雲端電腦",
+      "url": null,
+      "hnUrl": "https://news.ycombinator.com/item?id=50905886",
+      "score": 81,
+      "comments": 39,
+      "summary": "這是一則作者自己介紹產品的貼文。作者說，AWS Lambda 只在使用時收費，但沒有管理者權限、最多跑 15 分鐘；EC2 是真正的虛擬電腦，卻大小固定，開機要約兩分鐘。他的團隊因此做了 Dedalus Machine：閒置時睡著、不占用處理器與記憶體，被呼叫時以毫秒醒來，檔案都還在；處理器、記憶體與硬碟可以在執行中調整大小，不必重開機。作者說明，做法是把運算和儲存分開，就像把書包放進固定的置物櫃，換哪張桌子都拿得到。寫入的資料先記在本機日誌，再存到 S3 物件儲存；主機故障時，機器會在新主機上回到最後存好的狀態。它是有自己核心的虛擬機，可以跑 Docker。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-16/50905886.svg",
+        "alt": "運算的虛擬機和 S3 物件儲存分開，資料先寫進本機日誌再存到 S3；虛擬機可以睡著、醒來或換到新主機。",
+        "caption": "運算和儲存分開，像把書包放進固定的置物櫃。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 4
+    }
+  ],
+  "humor": [
+    {
+      "src": "data/humor/2026-12-16/sleepy-machine.svg",
+      "alt": "一台畫著閉眼和 Z 字的方形電腦被戳了一下，旁邊寫「毫秒後」，它睜眼說「檔案都還在」。",
+      "caption": "Dedalus Machine 閒置時睡著，被呼叫時毫秒醒來，檔案還在。",
+      "relatedItemId": "50905886"
+    }
+  ]
+}

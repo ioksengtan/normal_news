@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 450">
+  <rect width="360" height="450" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .dash { fill: none; stroke: #5e584e; stroke-width: 2; stroke-dasharray: 6 4; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <rect class="box" x="70" y="20" width="220" height="64" rx="6"/>
+  <text x="180" y="48" text-anchor="middle">操作者核准</text>
+  <text x="180" y="72" text-anchor="middle" class="sub">攻擊目標＋交戰規則</text>
+  <line class="ln" x1="180" y1="84" x2="180" y2="116"/>
+  <rect class="box" x="70" y="120" width="220" height="64" rx="6"/>
+  <text x="180" y="148" text-anchor="middle">16 個分工的代理程式</text>
+  <text x="180" y="172" text-anchor="middle" class="sub">各自負責一個階段</text>
+  <line class="ln" x1="180" y1="184" x2="180" y2="218"/>
+  <rect class="dash" x="16" y="222" width="328" height="190" rx="10"/>
+  <text x="180" y="250" text-anchor="middle">Kali Linux 沙箱</text>
+  <text x="180" y="270" text-anchor="middle" class="sub">獨立網路上的隔離實驗室</text>
+  <rect class="box" x="30" y="296" width="90" height="48" rx="6"/>
+  <text x="75" y="326" text-anchor="middle">偵察</text>
+  <rect class="box" x="135" y="296" width="90" height="48" rx="6"/>
+  <text x="180" y="326" text-anchor="middle">入侵</text>
+  <rect class="box" x="240" y="296" width="90" height="48" rx="6"/>
+  <text x="285" y="326" text-anchor="middle">提升權限</text>
+  <line class="ln" x1="120" y1="320" x2="131" y2="320"/>
+  <line class="ln" x1="225" y1="320" x2="236" y2="320"/>
+  <text x="180" y="384" text-anchor="middle" class="sub">所有指令都在這裡執行</text>
+  <text x="180" y="438" text-anchor="middle" class="sub">依 Decepticon 說明文件繪製</text>
+</svg>
