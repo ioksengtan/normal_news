@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420">
+  <rect width="360" height="420" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .dash { fill: none; stroke: #5e584e; stroke-width: 2; stroke-dasharray: 6 4; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <text x="180" y="34" text-anchor="middle">範例：/weather-orchestrator</text>
+  <circle cx="180" cy="72" r="16" class="box"/>
+  <rect class="box" x="166" y="90" width="28" height="22" rx="4"/>
+  <text x="210" y="96" class="sub">使用者輸入</text>
+  <line class="ln" x1="180" y1="116" x2="180" y2="140"/>
+  <rect class="box" x="60" y="144" width="240" height="60" rx="6"/>
+  <text x="180" y="172" text-anchor="middle">指令（Command）</text>
+  <text x="180" y="194" text-anchor="middle" class="sub">接下工作、分派下去</text>
+  <line class="ln" x1="180" y1="204" x2="180" y2="230"/>
+  <rect class="box" x="60" y="234" width="240" height="60" rx="6"/>
+  <text x="180" y="262" text-anchor="middle">代理程式（Agent）</text>
+  <text x="180" y="284" text-anchor="middle" class="sub">會自己動手做事的助手</text>
+  <line class="ln" x1="180" y1="294" x2="180" y2="320"/>
+  <rect class="box" x="60" y="324" width="240" height="60" rx="6"/>
+  <text x="180" y="352" text-anchor="middle">技能（Skill）</text>
+  <text x="180" y="374" text-anchor="middle" class="sub">做事時拿出來用</text>
+  <text x="180" y="410" text-anchor="middle" class="sub">可照著改成自己的工作流程</text>
+</svg>
