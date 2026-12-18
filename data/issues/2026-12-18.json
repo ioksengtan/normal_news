@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-18",
+  "issueNumber": 74,
+  "timezone": "Asia/Taipei",
+  "publishedAt": "2026-12-18T07:00:00+08:00",
+  "fetchedAt": "2026-12-18T00:31:49.654Z",
+  "sources": {
+    "github": {
+      "status": "ok",
+      "fallback": true,
+      "error": null
+    },
+    "hackernews": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "producthunt": {
+      "status": "failed",
+      "fallback": false,
+      "error": "沒有環境變數 PRODUCT_HUNT_TOKEN"
+    }
+  },
+  "items": [
+    {
+      "id": "walidboulanouar/freefall",
+      "name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "language": "Python",
+      "starsToday": null,
+      "stars": 25830,
+      "summary": "Freefall 是一個用聲音和畫面操作電腦的開源代理程式，以 MIT 授權公開，作者把它當成 OpenAI Skydive 的替代品。代理程式就像會自己動手做事的助手：你用說的，它看著螢幕替你點按。說明文件寫，0.3.0 版在 2026 年 12 月 17 日推出，macOS 14 以上的 Apple 晶片電腦可以用，Windows 與 Linux 還是預覽版。它可以接 OpenAI、Anthropic、Google Gemini、OpenRouter，或在自己電腦上執行的模型。它把螢幕畫面和聲音持續傳給負責規劃的大模型，再把「這句是對我說的嗎」「這一步做完了嗎」這類短問題交給較快的決策模型；每個動作都要先通過安全檢查。連按兩次 Esc 會全部停止，碰滑鼠或鍵盤會暫停。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-18/walidboulanouar/freefall.svg",
+        "alt": "螢幕畫面和聲音送進規劃模型，決策模型回答短問題，動作通過安全檢查後才在電腦上點按。",
+        "caption": "大模型規劃步驟，決策模型回答短問題，每個動作先過安全檢查。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 0
+    },
+    {
+      "id": 50940325,
+      "title": "Mistral 5 Nano and Flash",
+      "titleZh": "Mistral 發表 Mistral 5 Nano 與 Flash 兩款開放權重模型預覽版",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50940325",
+      "score": 882,
+      "comments": 241,
+      "summary": "Mistral AI 在 12 月 17 日發表 Mistral 5 系列預覽版，包括 Nano 與 Flash 兩個模型，與 NVIDIA 合作開發。開放權重模型就像公開食譜的料理，任何人都能下載回去自己做。Mistral 表示，Nano 有 950 億個參數，每次只用其中 70 億個，可以在一張 NVIDIA Hopper 顯示卡上執行；Flash 有 4220 億個參數，每次用 240 億個，在 Artificial Analysis 綜合智慧指數拿到 40.4 分。Mistral 也說，用自家程式碼庫 200 個已合併的修改做成測試，Flash 解出 77%。預覽期間，Flash 每百萬個輸入詞元收 0.21 美元、輸出收 0.60 美元，Nano 都是一半；詞元是模型計算文字的小單位。兩個模型採用修改過的 MIT 授權，Mistral 表示除了模型託管業者和大公司，大致可免費使用。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 0
+    },
+    {
+      "id": "saadkamal/opensky",
+      "name": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "language": "JavaScript",
+      "starsToday": null,
+      "stars": 4807,
+      "summary": "Opensky 是一個免費的開源桌面代理程式，可用於 macOS、Windows 與 Linux，以 MIT 授權公開，作者把它當成 OpenAI Skydive 的替代品。代理程式就像會自己動手做事的助手。使用者用說的或打字下指令，它就能開啟應用程式、指出按鈕、點按、捲動和輸入文字。說明文件列出三種接上人工智慧的方式：登入 ChatGPT 帳號，用量算在原本的方案裡；貼上 OpenAI、Google、OpenRouter 等公司的應用程式介面（Application Programming Interface，API）金鑰，費用付給該公司；或下載約 1.9 GB 的模型，在 Mac 或 Windows 電腦上執行，說的話和畫面都不離開電腦。目前版本是 0.9.1，Mac 與 Windows 的安裝檔有簽章。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 1
+    },
+    {
+      "id": 50942394,
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "titleZh": "Keycloak 登入流程漏洞可讓人冒充任何本機使用者",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "hnUrl": "https://news.ycombinator.com/item?id=50942394",
+      "score": 248,
+      "comments": 55,
+      "summary": "Keycloak 是開源的身分驗證軟體，像大樓的門禁櫃台，替各種網站確認來的人是誰。美國國家標準暨技術研究院的國家漏洞資料庫（National Vulnerability Database，NVD）在 12 月 15 日收錄編號 CVE-2026-127227 的漏洞。紀錄寫，使用者透過外部身分提供者登入時，Keycloak 只記下流程已完成，沒有記下是誰完成的。已有有效外部帳號的遠端攻擊者，可以藉此改掉登入工作階段裡的使用者，不需要對方密碼或多重要素驗證，就以任何本機使用者的身分登入，包括管理員。紅帽給這個漏洞的嚴重程度評分是 9.6 分（滿分 10 分）。紀錄的參考資料列出 Keycloak 26.8.3 版的發布公告，以及紅帽的修補公告。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-18/50942394.svg",
+        "alt": "攻擊者透過外部帳號登入，Keycloak 只記下流程完成而沒記是誰，攻擊者換掉使用者後以管理員身分登入。",
+        "caption": "Keycloak 只記「流程完成」，沒記「誰完成」，使用者因此可被換掉。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 1
+    },
+    {
+      "id": "anomalyco/blood",
+      "name": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "language": null,
+      "starsToday": null,
+      "stars": 2388,
+      "summary": "Blood 是一種系統程式語言，也就是用來寫命令列工具這類底層軟體的語言。說明文件寫，它的編譯器、標準函式庫和工具都只用安全寫法，沒有任何 unsafe 區塊。編譯器就像翻譯員，把人寫的程式翻成電腦能執行的指令；Blood 的編譯器是用 Blood 自己寫成的。它讓每個函式寫明需要哪些服務（例如檔案系統、網路）以及可能出哪些錯，也不使用垃圾回收。作者表示，完整編譯器與標準函式庫的原始碼下週公開；目前先釋出 bgrep、bfd、bdu、bjq、bawk 五個命令列工具，分別對應 ripgrep、fd、du、jq、awk 等既有工具，可以用 Homebrew 安裝。作者列出與這些工具的速度比較，原文未說明測試條件。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 2
+    },
+    {
+      "id": 50936183,
+      "title": "Bill C-22's passage is a generational mistake",
+      "titleZh": "加拿大眾議院通過 C-22 合法存取法案，倡議團體 OpenMedia 提出批評",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "hnUrl": "https://news.ycombinator.com/item?id=50936183",
+      "score": 1217,
+      "comments": 345,
+      "summary": "這是加拿大數位權利團體 OpenMedia 在 12 月 9 日發出的新聞稿。稿中寫，加拿大眾議院當天通過 C-22 法案（合法存取法），否決了參議院加入的幾項隱私保護修正，法案將送回參議院。該團體寫，法案讓公共安全部長可以對網路服務業者下達可續期、永久保密的命令，要求在系統裡建立監控能力，業者不能告訴用戶；也能要求業者把每位用戶的詮釋資料保存最多六個月。詮釋資料就像信封上的寄件人、收件人和郵戳，不含信的內容，但看得出人在哪裡、跟誰聯絡。被否決的修正包括明文禁止削弱加密的命令。OpenMedia 執行長 Matt Hatfield 批評這項決定，該團體表示會支持依《加拿大權利與自由憲章》提出的訴訟。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 2
+    },
+    {
+      "id": "lymvista/DeskDive",
+      "name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "language": "Rust",
+      "starsToday": null,
+      "stars": 2265,
+      "summary": "DeskDive 是用 Rust 語言寫成的開源桌面代理程式，可用於 Linux、Windows 與 macOS，以 MIT 或 Apache-2.0 授權公開，作者把它當成 OpenAI Skydive 的替代品。代理程式就像會自己動手做事的助手。它編譯成一個約 17 MB 的執行檔，不包 Electron 或 Chromium 瀏覽器外殼。使用者用聲音或文字下指令，它就看畫面、點按、填表，可以接 DeepSeek、Gemini Live、Ollama 或其他相容 OpenAI 的模型服務。它也提供模型情境協定（Model Context Protocol，MCP）伺服器；MCP 像萬用插座，讓 Claude Code、Codex、Cursor 等寫程式的代理程式也能操作桌面。作者表示，1080p 畫面擷取的中位數是 5.74 毫秒；在 X11 桌面的示範中，按下停止後 10.74 毫秒得到回應。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 3
+    },
+    {
+      "id": 50936753,
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "titleZh": "OpenCode 2.6.0 桌面版改用 Rune，不再使用 Electron",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "hnUrl": "https://news.ycombinator.com/item?id=50936753",
+      "score": 788,
+      "comments": 451,
+      "summary": "OpenCode 是讓人工智慧幫忙寫程式的工具。它在 12 月 17 日發布 2.6.0 版，桌面版和內建的網頁介面從 Electron 改成以 Rust 寫成的 Rune。Electron 就像把一整個瀏覽器裝進應用程式裡來顯示畫面。OpenCode 表示，新版速度最多快 100 倍，在 Windows 工作管理員中，處理器端最低約 40 MB、圖形處理器端約 90 MB，安裝檔最多小 40%；原文未說明測試條件。這一版也讓子代理程式預設可以再交辦給下一層子代理程式，並調整長對話自動壓縮的時機。舊的圖形介面外掛要改到名為 Psychoscript 的新執行環境，需要更新才能使用。桌面版需要 macOS 13.0、Windows 10 1803，或 glibc 2.31 以上的 Linux。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 3
+    },
+    {
+      "id": "azakhary/humanoit",
+      "name": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "language": "JavaScript",
+      "starsToday": null,
+      "stars": 1607,
+      "summary": "Humanoit 是在瀏覽器裡使用的開源 3D 角色編輯器，程式碼以 MIT 授權公開。說明文件寫，它把三件事放進同一個工具：調整身體與臉部形狀、一束一束梳理和修剪頭髮，以及先畫平面版型、再把布片縫起來，模擬衣服垂下的樣子。改了角色身材之後，可以直接再檢查衣服合不合身，不必在不同軟體之間搬檔案。編輯器要在桌面版 Chrome 或 Edge 執行，還必須另外啟動 Humanoit Companion 這個小程式；它在使用者電腦上準備角色檔案，並執行布料模擬等選用工具。第一次設定最多下載約 186 MB，不需要人工智慧帳號，成品可以匯出成 GLB 與 OBJ 格式。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 4
+    },
+    {
+      "id": 50939439,
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "titleZh": "研究人員：1Password 自動填入選單會向網頁洩漏姓名、電子郵件與部分卡號",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "hnUrl": "https://news.ycombinator.com/item?id=50939439",
+      "score": 290,
+      "comments": 147,
+      "summary": "這是資安公司 Terra Security 研究員 Oren Yomtov 在 12 月 17 日發表的文章。他寫，保險庫解鎖時，任何網頁都能讀出 1Password 瀏覽器擴充功能裡存的姓名、電子郵件，以及每張卡片卡號的前四碼和後四碼。網頁看不到選單內容，但量得出選單高度：選單會依輸入的文字過濾，網頁就在自己的欄位一個字一個字試，選單還在就代表猜對，像玩猜謎時只聽對方說「有」或「沒有」。作者表示，在他們的保險庫上，約 15 秒就取得 3 張卡的前後四碼。1Password 已在 8.12.48.25 版修正卡號、在 8.12.50.20 版修正姓名，但預設設定下電子郵件仍會洩漏。作者建議更新擴充功能，並關閉在自動填入建議中顯示電子郵件與使用者名稱的選項。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-18/50939439.svg",
+        "alt": "網頁寫入猜測，看 1Password 選單是否還在，在就再加一個字，不在就丟掉猜測，一再重複。",
+        "caption": "網頁看不到選單內容，只看選單還在不在，一字一字猜出資料。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 4
+    }
+  ],
+  "humor": [
+    {
+      "src": "data/humor/2026-12-18/moving-day.svg",
+      "alt": "一個圓頭方身的小人抱著箱子，從標著 Electron 的方框走向標著 Rune 的方框，說「搬家囉！」",
+      "caption": "OpenCode 桌面版搬家：從 Electron 換到 Rune。",
+      "relatedItemId": "50936753"
+    }
+  ]
+}
