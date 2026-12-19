@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-19",
+  "issueNumber": 75,
+  "timezone": "Asia/Taipei",
+  "publishedAt": "2026-12-19T07:00:00+08:00",
+  "fetchedAt": "2026-12-19T00:31:50.583Z",
+  "sources": {
+    "github": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "hackernews": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "producthunt": {
+      "status": "failed",
+      "fallback": false,
+      "error": "沒有環境變數 PRODUCT_HUNT_TOKEN"
+    }
+  },
+  "items": [
+    {
+      "id": "Leonxlnx/cinetic",
+      "name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "language": "TypeScript",
+      "starsToday": 677,
+      "stars": 4010,
+      "summary": "Cinetic 是一套給程式寫作代理程式用的動態設計技能，以 MIT 授權公開。程式寫作代理程式就像會聽指令寫程式的助手，技能則像交給它的一本做事手冊。你給代理程式一段簡報，例如新產品發表、功能示範或說明影片，Cinetic Studio 會幫它寫腳本、做動畫、配合音樂剪接，最後檢查輸出的檔案。成品是影片，加上能修改這部影片的程式碼。說明文件寫，預設畫面是 1920 × 1080、每秒 60 格；可以裝在 Codex CLI 或 Claude Code，在自己電腦上算圖要用 Python 3.10 以上和 FFmpeg。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-19/Leonxlnx/cinetic.svg",
+        "alt": "簡報交給代理程式，依序寫腳本、做動畫、配合音樂剪接、檢查輸出，最後得到影片和程式碼。",
+        "caption": "代理程式照 Cinetic Studio 的手冊做片，交出影片和能修改它的程式碼。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 0
+    },
+    {
+      "id": 50958822,
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "titleZh": "開發者指出 Anthropic 經形式驗證的 Rattle 剖析器有三個錯誤",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50958822",
+      "score": 119,
+      "comments": 14,
+      "summary": "一位開發者在部落格寫，他在 Rattle 的語法裡找到三個錯誤。Rattle 是 Anthropic 前一天以研究預覽版發表、類似 Rust 的程式語言，它的剖析器經過形式驗證。剖析器就像先把一行字拆成句子的讀者；形式驗證則是用數學證明它完全照規格做事。作者表示，證明本身成立，但規格寫的和原本的意思有出入：例如在字元字面值前加上 #[allow(...)] 提示，或把父特徵取名為 spec，程式就會被拒絕。他用數學家抓獅子的老笑話比喻：把自己關進小籠子，再定義籠外才是「裡面」。作者的結論是，形式驗證能證明剖析器符合規格，不能證明規格符合本意。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-19/50958822.svg",
+        "alt": "從作者本意到規格這一步沒有證明，從規格到剖析器這一步有數學證明，結果正常程式被拒絕。",
+        "caption": "證明保證剖析器照規格做，卻管不到規格是否寫對本意。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 0
+    },
+    {
+      "id": "php/php-src",
+      "name": "php/php-src",
+      "url": "https://github.com/php/php-src",
+      "language": "C",
+      "starsToday": 24,
+      "stars": 41982,
+      "summary": "php-src 是 PHP 直譯器的原始碼，以修改版 BSD 授權公開。直譯器就像一位口譯員，把人寫的程式一句一句翻給電腦聽。說明文件寫，PHP 是一種通用的腳本語言，特別適合用來做網站。Windows 使用者可以到 windows.php.net 下載已經編好的程式；想自己從原始碼建置，需要 autoconf、bison 和 re2c 等工具，再依序執行 buildconf、configure 和 make。建置完成後可以用 make test 跑內建的測試，預設最多同時用 10 個邏輯處理器。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 1
+    },
+    {
+      "id": 50955002,
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "titleZh": "ATor：Anna's Archive 種子群健康狀況儀表板",
+      "url": "https://project-elyx.github.io/ATor/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50955002",
+      "score": 831,
+      "comments": 265,
+      "summary": "ATor 是一個網頁儀表板，顯示 Anna's Archive 種子群的健康狀況。種子是一種接力傳檔的方式：每個下載的人也同時把檔案分給別人，留著繼續分享的人叫做做種者。頁面依做種人數把種子分成四級：0 人為已失效、1 到 2 人為危急、3 到 5 人為瀕危、超過 5 人為健康。使用者填入願意提供的硬碟空間，頁面會挑出合適的種子，再把磁力連結貼進 qBittorrent 等程式。資料來自 Anna's Archive 的種子目錄，以 2026 年 12 月 10 日為基準持續更新，程式放在 GitHub。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 1
+    },
+    {
+      "id": "google-gemini/gemini-skills",
+      "name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "language": "Python",
+      "starsToday": 718,
+      "stars": 6576,
+      "summary": "gemini-skills 是 Google 為 Gemini 應用程式介面（API）整理的一組技能。說明文件寫，大型語言模型的知識停在訓練的那一天，不一定知道後來新出的程式庫或寫法；技能就像塞給助手的一張最新備忘單。主題包括文字生成、即時語音串流、檢索與影片生成，可以裝在 Claude Code、Cursor、Codex 等工具。Google 表示，在它的評估中，加上技能後，代理程式寫出正確 API 程式碼的比例用 Gemini 3 Flash 達到 87%，用 Gemini 3.1 Pro 達到 96%；說明文件未說明測試條件，並註明這不是 Google 正式支援的產品。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 2
+    },
+    {
+      "id": 50957517,
+      "title": "Muse Glimmer 1.5",
+      "titleZh": "Meta 發表可在個人電腦執行的開放權重模型 Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "hnUrl": "https://news.ycombinator.com/item?id=50957517",
+      "score": 249,
+      "comments": 88,
+      "summary": "Meta 在模型頁面發表 Muse Glimmer 系列的 1.5 版，這是一個 300 億參數的多模態語言模型，權重以 Apache 2.0 授權開放下載。開放權重就像公開的食譜，任何人都能拿回家照著做、自己改。多模態是指它除了文字，也能看螢幕畫面和文件。Meta 表示，它可以在一張消費級顯示卡或相容的 Mac 上執行，用來跑長時間工作的代理程式。Meta 公布的測試表中，它在 DeepSWE v1.1 得 74.1 分，1.0 版是 4.4 分；在 OSWorld v2.1 得 32.1 分，表中 Qwen 3.8-27B 是 22.4 分。頁面未說明完整的測試條件。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 2
+    },
+    {
+      "id": "commaai/openpilot",
+      "name": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "language": "Python",
+      "starsToday": 719,
+      "stars": 65839,
+      "summary": "openpilot 是 comma 公司開發的開源機器人作業系統，以 MIT 授權公開，目前用來升級汽車的駕駛輔助系統。駕駛輔助系統就像坐在旁邊幫忙看路、扶方向盤的幫手。說明文件寫，它支援 325 款以上的車；使用者需要 comma four 裝置和車用線組，並在設定裝置時輸入 openpilot.comma.ai 安裝軟體。它預設會把行車資料上傳到 comma 的伺服器，用來訓練模型，使用者可以關掉；朝向駕駛的鏡頭和麥克風，只有使用者在設定裡同意才會記錄。說明文件註明，這是研究用的 alpha 版軟體，不是產品。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 3
+    },
+    {
+      "id": 50957204,
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "titleZh": "Redis 證實工程師 GitHub 帳號遭盜用，更換套件簽章金鑰",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "hnUrl": "https://news.ycombinator.com/item?id=50957204",
+      "score": 148,
+      "comments": 53,
+      "summary": "KnoxCall 公司的部落格整理，Redis 在 12 月 16 日證實遭到入侵。攻擊者 13 日先進入 Redis 用來管理測試結果的第三方服務，讀到存在那裡的憑證；14 日再用兩名工程師的 GitHub 帳號，在至少九個公開儲存庫推送會印出所有機密的自動化流程。持續整合（CI）就像工廠裡自動組裝和檢查的生產線，這些流程就藏在生產線裡。Redis 表示，26 個入門級客戶資料庫共 8.4MB 備份資料被複製走；15 日它停用 208 個儲存庫的 GitHub Actions，16 日更換套件簽章金鑰，目前沒發現被竄改的套件。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-19/50957204.svg",
+        "alt": "時間線：13 日進入第三方服務，14 日用工程師帳號推送流程，15 日停用流程，16 日證實並更換金鑰。",
+        "caption": "依 KnoxCall 部落格整理的 Redis 入侵時間線。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 3
+    },
+    {
+      "id": "unitycatalog/unitycatalog",
+      "name": "unitycatalog/unitycatalog",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "language": "Java",
+      "starsToday": 68,
+      "stars": 4012,
+      "summary": "Unity Catalog 是一套開源的資料與人工智慧目錄，以 Apache 2.0 授權公開，目前是 Linux 基金會旗下 LF AI & Data 的沙盒專案。資料目錄就像圖書館的索引卡，記下每份資料放在哪裡、誰可以借。它可以管理表格、檔案、函式、人工智慧模型與代理程式，支援 Delta Lake、Apache Iceberg、Parquet、CSV 等格式。說明文件寫，1.0 版預計加入 Unity Ontology，讓代理程式透過模型脈絡協定（MCP）查詢業務名詞的定義，原型放在 ontology 分支。試用需要 JDK 17 以上。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 4
+    },
+    {
+      "id": 50957123,
+      "title": "New versions of CockroachDB are going to be closed source",
+      "titleZh": "CockroachDB 新版本將不再公開原始碼",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50957123",
+      "score": 182,
+      "comments": 118,
+      "summary": "Cockroach Labs 在部落格宣布，CockroachDB 資料庫新版本的原始碼不再發布到公開儲存庫，儲存引擎 Pebble 也改成私下開發。原始碼就像菜餚的食譜，以前大家都能翻閱，往後只在廚房內部使用。公司表示，授權條款、價格和既有客戶權利不變；現有的公開儲存庫保留原狀但不再更新，也不再接受外部的程式碼貢獻，回報錯誤與資安漏洞的管道會保留。公司說明的原因是，人工智慧讓公開的程式碼更快被分析、找出弱點和重製，著作權的保護也變得不確定。它也表示會繼續維護 errors、apd 等開源 Go 程式庫。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 4
+    }
+  ],
+  "humor": [
+    {
+      "src": "data/humor/2026-12-19/lion-cage.svg",
+      "alt": "一個圓頭方身的小人站在小籠子裡說「我定義：籠子外面才是『裡面』」，籠外的獅子一臉疑問。",
+      "caption": "數學家抓獅子的老笑話：把自己關進籠子，再定義籠外才是裡面。",
+      "relatedItemId": "50958822"
+    }
+  ]
+}
