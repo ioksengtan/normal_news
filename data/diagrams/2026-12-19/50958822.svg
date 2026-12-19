@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 430">
+  <rect width="360" height="430" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .dash { fill: none; stroke: #5e584e; stroke-width: 2; stroke-dasharray: 6 4; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <rect class="dash" x="70" y="14" width="220" height="48" rx="6"/>
+  <text x="180" y="44" text-anchor="middle">作者心裡的本意</text>
+  <line class="ln" x1="180" y1="62" x2="180" y2="100"/>
+  <text x="192" y="86" class="sub">這一步沒被證明</text>
+  <rect class="box" x="70" y="104" width="220" height="48" rx="6"/>
+  <text x="180" y="134" text-anchor="middle">規格（文法）</text>
+  <line class="ln" x1="180" y1="152" x2="180" y2="190"/>
+  <text x="192" y="176" class="sub">這一步有數學證明</text>
+  <rect class="box" x="70" y="194" width="220" height="48" rx="6"/>
+  <text x="180" y="224" text-anchor="middle">剖析器</text>
+  <line class="ln" x1="180" y1="242" x2="180" y2="276"/>
+  <rect class="box" x="14" y="280" width="332" height="96" rx="6"/>
+  <text x="180" y="306" text-anchor="middle">被拒絕的正常程式</text>
+  <text x="180" y="332" text-anchor="middle" class="sub">字元字面值前的 #[allow(...)] 提示</text>
+  <text x="180" y="354" text-anchor="middle" class="sub">名為 spec 的父特徵</text>
+  <text x="180" y="408" text-anchor="middle" class="sub">證明成立，但規格和本意有出入</text>
+</svg>
