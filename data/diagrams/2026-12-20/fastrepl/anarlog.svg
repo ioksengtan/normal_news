@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 440">
+  <rect width="360" height="440" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .dash { fill: none; stroke: #5e584e; stroke-width: 2; stroke-dasharray: 6 4; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <rect class="box" x="40" y="14" width="280" height="70" rx="6"/>
+  <text x="180" y="38" text-anchor="middle">視訊會議</text>
+  <circle cx="110" cy="62" r="9" fill="none" stroke="#1c1915" stroke-width="2"/>
+  <circle cx="150" cy="62" r="9" fill="none" stroke="#1c1915" stroke-width="2"/>
+  <circle cx="190" cy="62" r="9" fill="none" stroke="#1c1915" stroke-width="2"/>
+  <text x="238" y="68" class="sub">沒有機器人</text>
+  <line class="ln" x1="180" y1="84" x2="180" y2="114"/>
+  <rect class="dash" x="14" y="118" width="332" height="300" rx="8"/>
+  <text x="30" y="142" class="sub">自己的電腦</text>
+  <rect class="box" x="70" y="154" width="220" height="48" rx="6"/>
+  <text x="180" y="184" text-anchor="middle">收錄電腦上的聲音</text>
+  <line class="ln" x1="180" y1="202" x2="180" y2="232"/>
+  <rect class="box" x="70" y="236" width="220" height="48" rx="6"/>
+  <text x="180" y="266" text-anchor="middle">在本機轉成逐字稿</text>
+  <line class="ln" x1="180" y1="284" x2="180" y2="314"/>
+  <rect class="box" x="70" y="318" width="220" height="64" rx="6"/>
+  <text x="180" y="344" text-anchor="middle">SQLite 資料庫</text>
+  <text x="180" y="368" text-anchor="middle" class="sub">筆記和逐字稿的小檔案櫃</text>
+</svg>

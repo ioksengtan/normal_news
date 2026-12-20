@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-20",
+  "issueNumber": 76,
+  "timezone": "Asia/Taipei",
+  "publishedAt": "2026-12-20T07:00:00+08:00",
+  "fetchedAt": "2026-12-20T00:31:52.897Z",
+  "sources": {
+    "github": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "hackernews": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "producthunt": {
+      "status": "failed",
+      "fallback": false,
+      "error": "沒有環境變數 PRODUCT_HUNT_TOKEN"
+    }
+  },
+  "items": [
+    {
+      "id": "google/GNM",
+      "name": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "language": "Python",
+      "starsToday": 351,
+      "stars": 2944,
+      "summary": "GNM 是 Google 公開的一套人體三維模型工具，名稱念法同英文的「基因體」（genome）。參數化模型就像一個可以轉旋鈕的捏臉娃娃：調整一組數字，就能改變臉型、表情和頭的角度。目前開放兩個部分：GNM Head 是人頭與臉部的三維統計模型，裡面還有眼球、牙齒和舌頭；GNM Prediction 能把一般彩色照片，或單一鏡頭拍的影片，轉成 GNM Head 的三維網格。網格就像用許多小三角形拼出來的立體表面。說明文件寫，它支援 NumPy、JAX、PyTorch 與 TensorFlow，需要 Python 3.12 以上，以 Apache 2.0 授權公開，可用於商業與非商業用途。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-20/google/GNM.svg",
+        "alt": "照片或影片交給 GNM Prediction，轉成 GNM Head 的三維網格；GNM Head 用臉型、表情、頭的角度三個旋鈕調整。",
+        "caption": "GNM Prediction 把照片或影片轉成三維頭部網格，再用參數調整臉型、表情和角度。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 0
+    },
+    {
+      "id": 50971112,
+      "title": "Don't Pay Claude API Rates",
+      "titleZh": "部落客主張別付 Claude 應用程式介面的費率",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "hnUrl": "https://news.ycombinator.com/item?id=50971112",
+      "score": 272,
+      "comments": 130,
+      "summary": "作者在部落格寫，自己花錢做一個小型基準測試，因為 Anthropic 的應用程式介面（API）太貴，最後把 Claude 從分析拿掉。基準測試就像讓選手寫同一份考卷。作者引用 Artificial Analysis 的 Intelligence Index：在成本對分數的圖上，只有 Claude Fable 5.2 位在「同樣花費下分數最高」的邊界線上。作者表示，OpenAI 與 Anthropic 目前每百萬詞元的單價相同，差別在 Claude 模型完成同樣工作用了更多詞元，所以每項任務成本較高。詞元就像模型計算字數的小單位。作者也寫，換一份指標（例如 Vals Index）結論可能不同。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 0
+    },
+    {
+      "id": "sickn33/agentic-awesome-skills",
+      "name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "language": "Python",
+      "starsToday": 91,
+      "stars": 52148,
+      "summary": "Agentic Awesome Skills（簡稱 AAS，舊名 Antigravity Awesome Skills）是一個收集人工智慧程式寫作代理程式「技能」的開源專案。代理程式就像會聽指令寫程式的助手，技能則是一份 SKILL.md 文件，教它用固定步驟完成某件事，例如審查程式碼變更。說明文件寫，目前有 3,873 個以上的技能，可用在 Claude Code、Codex、Cursor、Gemini CLI 等工具。專案另外提供 AAS Core，能在自己電腦上瀏覽技能目錄、讓代理程式挑選技能並預覽安裝計畫；套用與復原功能仍屬實驗性質。程式碼以 MIT 授權。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 1
+    },
+    {
+      "id": 50968353,
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "titleZh": "使用者說 Opus 5.5 拒絕處理與生物相關的程式碼",
+      "url": null,
+      "hnUrl": "https://news.ycombinator.com/item?id=50968353",
+      "score": 992,
+      "comments": 343,
+      "summary": "這是一則「告訴 Hacker News」貼文，沒有外部連結，以下摘要貼文本身。發文者說自己是生物醫學領域的博士後研究員，團隊用深度學習分析健康捐血者的血球資料。深度學習就像讓電腦看大量例子，自己找出規律。發文者說，研究所透過 Claude for Science 方案訂閱，前兩個月使用正常；幾天前開始，Opus 5.5 不再處理這些程式碼，只回覆對話被安全防護機制標記，細節欄寫著「[bio]」。發文者表示，替一般生物資訊工具申請運算資源的計畫書也遇到同樣情況，而 Fable 5.2 目前仍可使用。本站抓取時，這則貼文有 992 分、343 則留言。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 1
+    },
+    {
+      "id": "HiveForensics-AI/knolo-core",
+      "name": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "language": "JavaScript",
+      "starsToday": 21,
+      "stars": 454,
+      "summary": "Knolo 是一套讓人工智慧代理程式彼此分享知識的開源框架。框架就像蓋房子前先搭好的骨架，開發者照著往上加東西。做法是：一個代理程式把知識打包成一個「知識映像檔」，另一個代理程式把檔案掛載到自己的電腦上，再用檔案的摘要值（digest）確認拿到的是同一份。摘要值就像檔案的指紋，內容改一個字，指紋就不同。每次查詢會產生收據編號，收據檔留在執行查詢的機器上。說明文件寫明，這只是完整性檢查，不代表內容為真；Knolo 不呼叫模型，也不執行代理程式。它在本機運作，不需要向量資料庫，可以透過模型上下文協定（MCP）掛載。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 2
+    },
+    {
+      "id": 50965110,
+      "title": "What code looks like when you're blind",
+      "titleZh": "全盲程式設計師談程式碼在腦中的樣子",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "hnUrl": "https://news.ycombinator.com/item?id=50965110",
+      "score": 171,
+      "comments": 25,
+      "summary": "作者是全盲的軟體開發者，寫下自己怎麼「讀」程式碼。螢幕報讀軟體就像替你把畫面上的字念出來的助理；作者在 Windows 用 NVDA，語速約每分鐘 910 個字。作者只讓它念部分標點，另外特別設定念出大括號。每一行縮排多深，NVDA 就同時播放對應高低的音調，縮排越深音越高。作者說，腦中想像程式碼時看到的是點字。點字就像用六個凸點的排列組合代表字母和符號。數字和運算符號用數學點字 Nemeth，括號則用統一英文點字（UEB）的寫法。作者寫程式用 Notepad2，不用自動完成，找程式碼用 ripgrep。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-20/50965110.svg",
+        "alt": "一段 Rust 程式每一行依縮排深度排成階梯，旁邊的音符越往內縮越高，收尾的大括號再一路降回來。",
+        "caption": "NVDA 依縮排深度播放音調：越往內縮音越高，收尾時再一路降回來。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 2
+    },
+    {
+      "id": "mattpocock/skills",
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "language": "Shell",
+      "starsToday": 1170,
+      "stars": 353057,
+      "summary": "這是 Matt Pocock 公開、自己每天寫程式時使用的代理程式技能集。技能就像交給程式寫作助手的做事手冊。作者說，GSD、BMAD、Spec-Kit 這類方法會接管整個流程，出錯時不容易修正；這些技能則刻意做得小、容易修改、可以組合。內容分成工程與生產力兩類，例如 tdd 用「先寫會失敗的測試、再改到通過、再整理」的循環開發；diagnosing-bugs 先建立能重現錯誤的回饋迴圈再動手修。可以裝在 Claude Code、Codex、GitHub Copilot、Gemini CLI 等工具，裝好後在每個專案執行一次 /setup-matt-pocock-skills。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 3
+    },
+    {
+      "id": 50955613,
+      "title": "City Wikis could make the internet kinda fun again",
+      "titleZh": "部落客提議在紐約建立城市維基",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "hnUrl": "https://news.ycombinator.com/item?id=50955613",
+      "score": 139,
+      "comments": 39,
+      "summary": "Weird Gloop 的 Jonathan Lee 在部落格提議做「城市維基」，也就是專門收集一座城市大小事的維基網站。維基就像大家都能動手補充的共用筆記本。作者舉加州戴維斯的 DavisWiki 為例：2004 年由大學生創立，作者寫道，高峰時約 70% 的居民經常造訪，約 2.5 萬人參與編輯，累積約 1.5 萬頁，內容從公共藝術、坑洞到地方傳說都有。作者比較，維基百科的編輯參與率約 2%，作者經營的 RuneScape 維基約 3%。作者計畫 2027 年全年在紐約市推動城市維基，希望下個月開放所有人編輯。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 3
+    },
+    {
+      "id": "fastrepl/anarlog",
+      "name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "language": "Rust",
+      "starsToday": 595,
+      "stars": 11086,
+      "summary": "anarlog 是開源的會議筆記應用程式，說明文件寫它是 Granola 的開源替代品。它不派機器人加入視訊會議，而是直接收錄你電腦上的聲音。逐字稿可以在自己電腦上產生：支援的 Apple 晶片 Mac 能即時轉寫，Whisper 模型則在 Apple 晶片、Windows 與 Linux 上分批轉寫。筆記和逐字稿存在本機的 SQLite 資料庫，SQLite 就像放在自己電腦裡的小型檔案櫃。搭配 Ollama 或 LM Studio 等本機模型伺服器，摘要與對話也能在自己電腦上完成。macOS 版可用 Homebrew 安裝，Windows 與 Linux 版仍是測試版，以 MIT 授權。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-20/fastrepl/anarlog.svg",
+        "alt": "視訊會議的聲音從自己的電腦收錄，在本機轉成逐字稿，存進本機的 SQLite 資料庫；會議裡沒有機器人帳號。",
+        "caption": "anarlog 直接收錄電腦上的聲音，在本機轉寫並存檔，不派機器人進會議。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 4
+    },
+    {
+      "id": 50961166,
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "titleZh": "一名女性三十多年來每到冬天進入類似冬眠的狀態",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "hnUrl": "https://news.ycombinator.com/item?id=50961166",
+      "score": 161,
+      "comments": 82,
+      "summary": "本站沒有抓原文：《衛報》（The Guardian）網站的 robots.txt 回傳 403，依本站規則視為禁止抓取。以下依 Hacker News 討論整理。標題說，一名女性超過 30 年，每到冬天就進入類似冬眠的狀態。冬眠就像動物在冬天把身體調成省電模式。留言者引用的報導段落提到，她 57 歲時死於肺炎，報導寫明與這個冬眠症候群無關；研究人員希望了解如何讓人進入冬眠，幫助重症病人撐到接受治療。一位留言者附上相關論文在 Wiley 線上圖書館的連結。也有留言者指出，報導沒有記錄她睡了多久、吃了多少。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 4
+    }
+  ],
+  "humor": [
+    {
+      "src": "data/humor/2026-12-20/receipt.svg",
+      "alt": "一個圓頭方身的小人拿著長長的收據，對另一個小人說「這張只證明是同一份」，對方問「那它說得對嗎？」。",
+      "caption": "Knolo 的收據是完整性檢查，不代表內容為真。",
+      "relatedItemId": "HiveForensics-AI/knolo-core"
+    }
+  ]
+}
