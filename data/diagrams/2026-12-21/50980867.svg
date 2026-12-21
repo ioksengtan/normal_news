@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400">
+  <rect width="360" height="400" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .dash { fill: none; stroke: #5e584e; stroke-width: 2; stroke-dasharray: 6 4; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <text x="90" y="30" text-anchor="middle" class="sub">修正前</text>
+  <text x="270" y="30" text-anchor="middle" class="sub">修正後</text>
+  <line class="plain" x1="180" y1="18" x2="180" y2="360" stroke-dasharray="3 4"/>
+  <rect class="box" x="20" y="48" width="140" height="44"/><text x="90" y="76" text-anchor="middle">未登入瀏覽器</text>
+  <rect class="box" x="200" y="48" width="140" height="44"/><text x="270" y="76" text-anchor="middle">未登入瀏覽器</text>
+  <path class="ln" d="M90,92 L90,136"/><text x="98" y="120" class="sub">登記訂閱</text>
+  <path class="ln" d="M270,92 L270,136"/><text x="278" y="120" class="sub">登記訂閱</text>
+  <rect class="box" x="30" y="138" width="120" height="44"/><text x="90" y="166" text-anchor="middle">Punctual</text>
+  <rect class="box" x="210" y="138" width="120" height="44"/><text x="270" y="166" text-anchor="middle">Punctual</text>
+  <path class="ln" d="M90,182 L90,218"/>
+  <rect class="box" x="20" y="220" width="140" height="36"/><text x="90" y="244" text-anchor="middle">帳號甲的標題</text>
+  <rect class="box" x="20" y="264" width="140" height="36"/><text x="90" y="288" text-anchor="middle">帳號乙的標題</text>
+  <rect class="box" x="20" y="308" width="140" height="36"/><text x="90" y="332" text-anchor="middle">帳號丙的標題</text>
+  <path class="dash" d="M270,182 L270,230"/>
+  <text x="270" y="262" text-anchor="middle">沒有事件</text>
+  <text x="180" y="386" text-anchor="middle" class="sub">事件不含完整提問或回答</text>
+</svg>

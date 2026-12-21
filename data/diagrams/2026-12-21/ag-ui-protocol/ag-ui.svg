@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400">
+  <rect width="360" height="400" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .dash { fill: none; stroke: #5e584e; stroke-width: 2; stroke-dasharray: 6 4; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <text x="60" y="34" text-anchor="middle" class="sub">代理程式</text>
+  <text x="300" y="34" text-anchor="middle" class="sub">用戶端</text>
+  <rect class="box" x="10" y="60" width="100" height="44"/><text x="60" y="88" text-anchor="middle">框架甲</text>
+  <rect class="box" x="10" y="178" width="100" height="44"/><text x="60" y="206" text-anchor="middle">框架乙</text>
+  <rect class="box" x="10" y="296" width="100" height="44"/><text x="60" y="324" text-anchor="middle">框架丙</text>
+  <rect class="box" x="140" y="60" width="80" height="280"/>
+  <text x="180" y="190" text-anchor="middle">AG-UI</text>
+  <text x="180" y="214" text-anchor="middle" class="sub">事件串流</text>
+  <path class="ln" d="M110,76 L138,76"/><path class="ln" d="M140,92 L112,92"/>
+  <path class="ln" d="M110,194 L138,194"/><path class="ln" d="M140,210 L112,210"/>
+  <path class="ln" d="M110,312 L138,312"/><path class="ln" d="M140,328 L112,328"/>
+  <rect class="box" x="250" y="60" width="100" height="40"/><text x="300" y="86" text-anchor="middle">網頁</text>
+  <rect class="box" x="250" y="135" width="100" height="40"/><text x="300" y="161" text-anchor="middle">手機</text>
+  <rect class="box" x="250" y="210" width="100" height="40"/><text x="300" y="236" text-anchor="middle">終端機</text>
+  <rect class="box" x="250" y="285" width="100" height="40"/><text x="300" y="311" text-anchor="middle">Slack</text>
+  <path class="ln" d="M220,76 L248,76"/><path class="ln" d="M250,86 L222,86"/>
+  <path class="ln" d="M220,150 L248,150"/><path class="ln" d="M250,160 L222,160"/>
+  <path class="ln" d="M220,225 L248,225"/><path class="ln" d="M250,235 L222,235"/>
+  <path class="ln" d="M220,300 L248,300"/><path class="ln" d="M250,310 L222,310"/>
+  <text x="180" y="372" text-anchor="middle" class="sub">同一條雙向串流，送出有型別的事件</text>
+</svg>

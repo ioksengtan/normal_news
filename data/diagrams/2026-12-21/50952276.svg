@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400">
+  <rect width="360" height="400" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 13px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .dash { fill: none; stroke: #5e584e; stroke-width: 2; stroke-dasharray: 6 4; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs>
+    <marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/>
+    </marker>
+  </defs>
+  <text x="180" y="30" text-anchor="middle" class="sub">Mistral 5 Nano 的 40 個區塊</text>
+  <rect class="box" x="24" y="50" width="32" height="34"/>
+  <rect class="box" x="64" y="50" width="32" height="34"/>
+  <rect class="box" x="104" y="50" width="32" height="34"/>
+  <rect class="box" x="144" y="50" width="32" height="34"/>
+  <rect class="box" x="184" y="50" width="32" height="34"/>
+  <rect class="box" x="224" y="50" width="32" height="34"/>
+  <rect class="box" x="264" y="50" width="32" height="34"/>
+  <rect x="304" y="50" width="32" height="34" fill="#1c1915"/>
+  <rect class="box" x="24" y="94" width="32" height="34"/>
+  <rect class="box" x="64" y="94" width="32" height="34"/>
+  <rect class="box" x="104" y="94" width="32" height="34"/>
+  <rect class="box" x="144" y="94" width="32" height="34"/>
+  <rect class="box" x="184" y="94" width="32" height="34"/>
+  <rect class="box" x="224" y="94" width="32" height="34"/>
+  <rect class="box" x="264" y="94" width="32" height="34"/>
+  <rect x="304" y="94" width="32" height="34" fill="#1c1915"/>
+  <rect class="box" x="24" y="138" width="32" height="34"/>
+  <rect class="box" x="64" y="138" width="32" height="34"/>
+  <rect class="box" x="104" y="138" width="32" height="34"/>
+  <rect class="box" x="144" y="138" width="32" height="34"/>
+  <rect class="box" x="184" y="138" width="32" height="34"/>
+  <rect class="box" x="224" y="138" width="32" height="34"/>
+  <rect class="box" x="264" y="138" width="32" height="34"/>
+  <rect x="304" y="138" width="32" height="34" fill="#1c1915"/>
+  <rect class="box" x="24" y="182" width="32" height="34"/>
+  <rect class="box" x="64" y="182" width="32" height="34"/>
+  <rect class="box" x="104" y="182" width="32" height="34"/>
+  <rect class="box" x="144" y="182" width="32" height="34"/>
+  <rect class="box" x="184" y="182" width="32" height="34"/>
+  <rect class="box" x="224" y="182" width="32" height="34"/>
+  <rect class="box" x="264" y="182" width="32" height="34"/>
+  <rect x="304" y="182" width="32" height="34" fill="#1c1915"/>
+  <rect class="box" x="24" y="226" width="32" height="34"/>
+  <rect class="box" x="64" y="226" width="32" height="34"/>
+  <rect class="box" x="104" y="226" width="32" height="34"/>
+  <rect class="box" x="144" y="226" width="32" height="34"/>
+  <rect class="box" x="184" y="226" width="32" height="34"/>
+  <rect class="box" x="224" y="226" width="32" height="34"/>
+  <rect class="box" x="264" y="226" width="32" height="34"/>
+  <rect x="304" y="226" width="32" height="34" fill="#1c1915"/>
+  <rect x="24" y="290" width="26" height="26" fill="#1c1915"/>
+  <text x="62" y="310">一般注意力：8 個</text>
+  <text x="62" y="332" class="sub">每次最多看 2,048 個位置</text>
+  <rect class="box" x="24" y="350" width="26" height="26"/>
+  <text x="62" y="370">線性注意力：32 個</text>
+  <text x="62" y="392" class="sub">Gated DeltaProduct</text>
+</svg>
