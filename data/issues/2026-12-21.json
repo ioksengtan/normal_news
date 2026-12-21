@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-21",
+  "issueNumber": 77,
+  "timezone": "Asia/Taipei",
+  "publishedAt": "2026-12-21T07:00:00+08:00",
+  "fetchedAt": "2026-12-21T00:31:42.425Z",
+  "sources": {
+    "github": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "hackernews": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "producthunt": {
+      "status": "failed",
+      "fallback": false,
+      "error": "沒有環境變數 PRODUCT_HUNT_TOKEN"
+    }
+  },
+  "items": [
+    {
+      "id": "ag-ui-protocol/ag-ui",
+      "name": "ag-ui-protocol/ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "language": "TypeScript",
+      "starsToday": 57,
+      "stars": 23339,
+      "summary": "AG-UI 全名是「代理程式與使用者互動協定」（Agent-User Interaction Protocol），是一套開源的通訊規則，讓人工智慧代理程式接上使用者看得到的應用程式。協定就像大家約好的交通號誌，不同車廠的車都看得懂。說明文件寫，代理程式會一邊吐出文字、一邊呼叫工具，還會停下來等人確認，各家框架做法不同；AG-UI 改成一條雙向的事件串流，代理程式送出有型別的事件，任何用戶端都能照著畫面呈現。專案表示 1.0 版規格已固定，TypeScript、Python 與 .NET 的開發套件由規格產生，並與 0.x 版雙向相容。以 MIT 授權公開。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-21/ag-ui-protocol/ag-ui.svg",
+        "alt": "左邊是不同框架做的代理程式，中間是一條 AG-UI 雙向事件串流，右邊是網頁、手機、終端機與 Slack 四種用戶端。",
+        "caption": "代理程式送出有型別的事件，經過 AG-UI 這條雙向串流，網頁、手機、終端機或 Slack 都能呈現。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 0
+    },
+    {
+      "id": 50980867,
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "titleZh": "研究者未登入就收到別人的 Gemini 對話標題串流",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "hnUrl": "https://news.ycombinator.com/item?id=50980867",
+      "score": 366,
+      "comments": 114,
+      "summary": "資安研究者 Paul Koeck 寫，他在 Google 的人工智慧聊天服務 Gemini 網頁版測試存取控制時，發現負責推送任務更新的服務 Punctual 有一類訂閱沒有限定使用者。訂閱就像向郵局登記「有新信就通知我」。他拿掉自己帳號的篩選條件，甚至在未登入、沒有任何憑證的情況下，仍收到其他帳號的對話標題與編號；事件不含完整提問或回答。他表示只用程式計算事件數量，沒有閱讀別人的標題。依文章時間表，他在 2026 年 9 月 7 日回報，Google 於 11 月 19 日標示已修正，他在 11 月 28 日重測確認，獲得 31,337 美元獎金。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-21/50980867.svg",
+        "alt": "修正前，未登入的瀏覽器向 Punctual 登記訂閱後收到多個帳號的對話標題；修正後同樣的訂閱被接受但收不到事件。",
+        "caption": "修正前，未登入也能收到別人的對話標題；修正後，同樣的訂閱不再收到事件。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 0
+    },
+    {
+      "id": "1jehuang/jcode",
+      "name": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "language": "Rust",
+      "starsToday": 180,
+      "stars": 23052,
+      "summary": "jcode 是用 Rust 寫的程式寫作代理程式外殼（harness），讓多個代理程式在同一個背景程序底下平行工作。外殼就像給人工智慧模型準備的工作桌，放好工具、記憶和指令。說明文件寫，同一個程式庫裡開兩個以上的代理程式時，伺服器會統一管理；代理程式 A 改了代理程式 B 讀過的檔案，伺服器會通知 B。代理程式也能自己開出一群隊友分工。專案在 2026 年 12 月 20 日的腳本測試中表示，十個無介面工作階段合計使用 62.02 MiB 記憶體，每多一個工作階段的中位數是 0.67 MiB；數據為該專案自行在 Linux 上量測。支援 macOS、Linux 與 Windows。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 1
+    },
+    {
+      "id": 50982994,
+      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "titleZh": "作者整理十年公開數據：2026 年資安事件增加，大型斷線代價升高",
+      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "hnUrl": "https://news.ycombinator.com/item?id=50982994",
+      "score": 38,
+      "comments": 28,
+      "summary": "作者 Peter Vijeh 註明文章由人工智慧協助撰寫，數字取自公開報告。依身分盜竊資源中心（ITRC）的統計，美國資料外洩事件從 2016 年的 1,099 起增加到 2025 年的 3,322 起，2026 年前九個月已有 3,064 起。CVE.org 公開的漏洞編號（CVE，像漏洞的身分證號）從 2016 年的 6,457 個增加到 2025 年的 48,149 個，到 2026 年 12 月為 122,172 個；作者寫，這部分反映計算方式改變，例如更多單位可以發編號。依 Uptime Institute 報告，回報重大斷線的機房業者比例從 2020 年的 78% 降到 50%。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 1
+    },
+    {
+      "id": "antirez/ds4",
+      "name": "antirez/ds4",
+      "url": "https://github.com/antirez/ds4",
+      "language": "C",
+      "starsToday": 202,
+      "stars": 25045,
+      "summary": "DwarfStar（專案名稱 ds4）是一個在個人電腦上執行大型語言模型的推論引擎。推論引擎就像播放器，模型檔是唱片。說明文件寫，它先針對 DeepSeek V4 Flash 與 V4.1 Flash 最佳化，也支援 Mistral 5、GLM 5.x 與 Qwen 系列的部分模型，必須使用專案自己產生的 GGUF 模型檔。主要平台是 Apple 的 Metal，另支援 NVIDIA CUDA 與 AMD ROCm；記憶體不夠的機器可以從固態硬碟串流讀取模型。專案表示，在八張 L40S 顯示卡上跑 Flash 模型、16 個工作階段時，合計生成速度約每秒 126 個詞元。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 2
+    },
+    {
+      "id": 50952276,
+      "title": "Mistral 5 Architecture Notes",
+      "titleZh": "Mistral 5 模型架構筆記",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "hnUrl": "https://news.ycombinator.com/item?id=50952276",
+      "score": 314,
+      "comments": 42,
+      "summary": "Sebastian Raschka 整理 Mistral 新推出的兩個模型：Mistral 5 Flash 總共 4,220 億個參數，每個詞元約用到 240 億個；Mistral 5 Nano 是 950 億個中用到約 70 億個。這種「混合專家」設計就像一間有很多專科醫師的醫院，每位病人只看其中幾位。作者寫，40 個區塊中只有 8 個用一般注意力，而且每個新詞元最多只看 2,048 個位置，其餘 32 個用線性注意力 Gated DeltaProduct。作者引用 Artificial Analysis 的指數，Flash 得 40.38 分，Nano 得 35.64 分。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-21/50952276.svg",
+        "alt": "Mistral 5 Nano 的 40 個區塊中，8 個是只看部分位置的注意力，32 個是 Gated DeltaProduct 線性注意力。",
+        "caption": "Nano 的 40 個區塊：8 個一般注意力（每次最多看 2,048 個位置），32 個線性注意力。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 2
+    },
+    {
+      "id": "google-research/harness2",
+      "name": "google-research/harness2",
+      "url": "https://github.com/google-research/harness2",
+      "language": "Python",
+      "starsToday": 352,
+      "stars": 30899,
+      "summary": "Harness² 是 Google Research 公開的研究框架，用來在不改模型權重的情況下，反覆調整代理程式的「外殼」。外殼指模型周圍的提示、工具、記憶與流程，就像廚師身邊的食譜和工具架。說明文件寫，它分兩層：一層在單一任務裡提出修改、試跑比較、再組合成更好的外殼；另一層把每次學到的經驗存起來，給之後的任務參考。研究團隊表示，在三個專業基準測試上，一輪調整讓 GLM-5 與 Gemini 3.5 Flash 比原本的外殼進步，WorkBuddy-Bench 最多高 11.5 分。論文發表在 arXiv，程式碼以 Apache 2.0 授權。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-21/google-research/harness2.svg",
+        "alt": "內圈是提出修改、試跑比較、組合外殼三步驟的循環；外圈把經驗存進改進用的外殼，再交給下一個任務。",
+        "caption": "任務內：提出、試跑、組合。任務之間：把經驗存起來給下一個任務。模型權重不變。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 3
+    },
+    {
+      "id": 50977627,
+      "title": "Ask HN: What are your predictions for 2027?",
+      "titleZh": "問 Hacker News：你對 2027 年有什麼預測？",
+      "url": null,
+      "hnUrl": "https://news.ycombinator.com/item?id=50977627",
+      "score": 347,
+      "comments": 830,
+      "summary": "這是一則「問 Hacker News」貼文，沒有連到外部文章，請大家寫下對 2027 年的預測。貼文要求用條列代替長段落，每一條只寫一個預測。貼文也列出往年同類討論的連結，從 2010 年一路到 2026 年，其中 2013 年與 2017 年標示為找不到。本站抓取時，這則討論有 347 分、830 則留言。本站只摘要貼文本身，不整理留言中的個別預測。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 3
+    },
+    {
+      "id": "SnailSploit/Claude-Red",
+      "name": "SnailSploit/Claude-Red",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "language": "Python",
+      "starsToday": 188,
+      "stars": 12954,
+      "summary": "claude-red 是一套給 Claude 技能系統使用的資安攻擊面技能集。技能是一份 SKILL.md 文件，就像交給助手的工作手冊，教它某一類工作的步驟。說明文件寫，目前收錄 78 個技能、分 23 類，涵蓋 SQL 注入、殼層程式碼、端點偵測規避與 Active Directory 憑證服務等主題，對話中提到相關主題時才載入對應技能。專案列出的用途是經授權的紅隊演練、漏洞賞金計畫的分析、資安研究、奪旗賽（CTF）練習與人員訓練。紅隊演練就像受委託的模擬入侵，用來找出防守漏洞。以 MIT 授權公開。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 4
+    },
+    {
+      "id": 50935846,
+      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "titleZh": "澳洲發明 Load Choker，用來加快綁緊貨物",
+      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+      "hnUrl": "https://news.ycombinator.com/item?id=50935846",
+      "score": 117,
+      "comments": 36,
+      "summary": "依 Hacker News 討論整理，原網站的 robots.txt 不允許人工智慧代理程式抓取，本站未讀原文，細節請以原文為準。標題來自設計網站 Core77，介紹一項澳洲發明，標題說它讓綁緊貨物更快也更安全。討論中，有留言者表示找不到公開的安全統計；他提到這個裝置會改變綁帶的角度，可能降低最大張力。也有人說用 D 型環或棘輪綁帶也能做到類似效果，這種方法已經存在很久。這些是留言者的說法，本站未查證。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 4
+    }
+  ],
+  "humor": [
+    {
+      "src": "data/humor/2026-12-21/one-per-line.svg",
+      "alt": "一個圓頭方身的人拿著長長的清單，每一行只寫一個預測，旁邊的人說：一行一個就好。",
+      "caption": "貼文規定：條列寫，一行只放一個預測。",
+      "relatedItemId": "50977627"
+    }
+  ]
+}
