@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 370">
+  <rect width="360" height="370" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 14px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .dash { fill: none; stroke: #5e584e; stroke-width: 2; stroke-dasharray: 6 4; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs><marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/></marker></defs>
+  <text x="94" y="30" text-anchor="middle">原始碼掃描</text>
+  <text x="266" y="30" text-anchor="middle">滲透測試</text>
+  <path class="dash" d="M180,16 L180,322"/>
+  <rect class="box" x="20" y="48" width="148" height="46"/><text x="94.0" y="77.0" text-anchor="middle">畫出程式地圖</text>
+  <rect class="box" x="192" y="48" width="148" height="46"/><text x="266.0" y="77.0" text-anchor="middle">授權的網站</text>
+  <path class="ln" d="M94,94 L94,116"/>
+  <path class="ln" d="M266,94 L266,116"/>
+  <rect class="box" x="20" y="118" width="148" height="46"/><text x="94.0" y="147.0" text-anchor="middle">分派審查</text>
+  <rect class="box" x="192" y="118" width="148" height="46"/><text x="266.0" y="147.0" text-anchor="middle">隔離環境測試</text>
+  <path class="ln" d="M94,164 L94,186"/>
+  <path class="ln" d="M266,164 L266,186"/>
+  <rect class="box" x="20" y="188" width="148" height="46"/><text x="94.0" y="217.0" text-anchor="middle">質疑可疑之處</text>
+  <rect class="box" x="192" y="188" width="148" height="46"/><text x="266.0" y="217.0" text-anchor="middle">另一代理重現</text>
+  <path class="ln" d="M94,234 L94,256"/>
+  <rect class="box" x="20" y="258" width="148" height="46"/><text x="94.0" y="287.0" text-anchor="middle">判斷證據</text>
+  <text x="180" y="350" text-anchor="middle" class="sub">掃描紀錄存在自己的電腦</text>
+</svg>
