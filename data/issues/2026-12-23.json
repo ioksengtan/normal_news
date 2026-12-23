@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-23",
+  "issueNumber": 79,
+  "timezone": "Asia/Taipei",
+  "publishedAt": "2026-12-23T07:00:00+08:00",
+  "fetchedAt": "2026-12-23T00:31:52.528Z",
+  "sources": {
+    "github": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "hackernews": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "producthunt": {
+      "status": "failed",
+      "fallback": false,
+      "error": "沒有環境變數 PRODUCT_HUNT_TOKEN"
+    }
+  },
+  "items": [
+    {
+      "id": "NVIDIA/NOCA",
+      "name": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "language": "Python",
+      "starsToday": 2518,
+      "stars": 8726,
+      "summary": "NOCA 是 NVIDIA 公開的實驗性工具，給研究人員研究人工智慧代理程式如何安全地操作電腦。代理程式就像代辦員，接到目標後自己分步驟去做。它在隔離的沙盒裡執行，像在圍起來的練習場活動，再透過網路服務操作另一台目標電腦的桌面、瀏覽器與終端機。規劃者提出步驟，執行者動手操作，評估者檢查結果；研究人員可以設定哪些工具要先經過核准，並查看每一步的紀錄。專案公布，搭配 Claude Opus 5.5 時，在 OSWorld 2.1 的 108 項任務中完整完成 44.4%。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-23/NVIDIA/NOCA.svg",
+        "alt": "研究人員下指令給隔離沙盒裡的代理程式，代理程式再透過網路服務操作另一台目標電腦的桌面、瀏覽器與終端機。",
+        "caption": "代理程式留在沙盒裡，被操作的是另一台電腦。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 0
+    },
+    {
+      "id": 51012156,
+      "title": "Starship Caught",
+      "titleZh": "SpaceX 星艦第 16 次試飛，發射塔接住返回的太空船",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "hnUrl": "https://news.ycombinator.com/item?id=51012156",
+      "score": 902,
+      "comments": 502,
+      "summary": "根據 Space.com 報導，SpaceX 星艦（Starship）第 16 次試飛的太空船在美國時間 12 月 22 日返回德州 Starbase，由發射塔的兩支金屬臂接住，像用筷子夾住落下的東西。前一天發射後不久，第一節的超重型助推器也由同一座塔接住。Space.com 寫，這是軌道火箭第一次完整回收。這趟任務約 22.5 小時，並放出 24 顆 Starlink V3 網路衛星。SpaceX 執行長 Elon Musk 表示，太空船與助推器狀況良好，之後會再次飛行。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-23/51012156.svg",
+        "alt": "12 月 21 日發射後，塔臂接住助推器，太空船進入軌道並放出 24 顆衛星；12 月 22 日太空船返回，也由塔臂接住。",
+        "caption": "助推器與太空船分兩天返回，由同一座塔接住。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 0
+    },
+    {
+      "id": "deepseek-ai/3FS",
+      "name": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "language": "C++",
+      "starsToday": 568,
+      "stars": 12123,
+      "summary": "3FS 全名是 Fire-Flyer File System，是 DeepSeek 公開的分散式檔案系統，給訓練與執行人工智慧模型的團隊使用。分散式檔案系統把資料放在許多台機器上，用起來像同一個書櫃。它結合固態硬碟與高速網路，用來整理資料、讀取訓練樣本、儲存訓練進度，也能存放模型回答時可重複使用的計算結果，像把算過的草稿留著，不必重算。專案表示，自家一套 240 個節點的正式系統，一天內總讀取頻寬平均每秒 0.96 TiB，最高 4.67 TiB。以 MIT 授權公開。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 1
+    },
+    {
+      "id": 51012951,
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "titleZh": "OpenRouter 推出「已驗證零資料保留」等級",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "hnUrl": "https://news.ycombinator.com/item?id=51012951",
+      "score": 320,
+      "comments": 135,
+      "summary": "OpenRouter 在 2026 年 12 月 21 日推出「已驗證零資料保留」（Verified ZDR）。零資料保留（Zero Data Retention）是指供應商處理完請求後不留下內容，像看完紙條就還給你、不影印。開啟後，請求只會送往符合較高要求的供應商，首日涵蓋 127 個模型。供應商可以每季接受獨立稽核，由稽核者查看原始碼與實際設定；大型雲端平台與模型公司也可以改走 Stripe 的供應商安全評估。公司表示，首家通過稽核的是 Modal，稽核費由供應商直接付給稽核者。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 1
+    },
+    {
+      "id": "kalil0321/reverse-api-engineer",
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "language": "Python",
+      "starsToday": 324,
+      "stars": 7801,
+      "summary": "Reverse API Engineer 是給開發者用的命令列工具，能依網站實際使用的連線端點，產生連接程式。應用程式介面（API）就像餐廳的點餐窗口，讓程式照固定格式要資料。使用者先給網站和目標，例如取得某公司的所有職缺；接著由使用者或人工智慧代理程式操作瀏覽器，工具記下網路往來內容，再由模型寫成程式。輸出支援 Python、JavaScript、Go、Java 等十種語言，也能從 Claude Code、Codex、Cursor 等程式寫作代理程式中使用。以 MIT 授權公開。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-23/kalil0321/reverse-api-engineer.svg",
+        "alt": "四個步驟由上到下：給網站和想做的事、瀏覽器操作網站、記下網路往來內容、模型寫出連接程式。",
+        "caption": "先記下瀏覽器與網站的往來，再由模型寫成程式。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 2
+    },
+    {
+      "id": 51008586,
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "titleZh": "Mistral 成立科學研究團隊 Mistral Discovery",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "hnUrl": "https://news.ycombinator.com/item?id=51008586",
+      "score": 1259,
+      "comments": 256,
+      "summary": "Mistral AI 在 2026 年 12 月 22 日宣布成立研究團隊 Mistral Discovery，結合科學家、人工智慧研究者與工程師。團隊目前約有十二名科學家，已運作數個月，要做兩件事：進行基礎研究，並用困難的科學問題改進開放模型。其中一個方向是模擬原子、分子與材料，像先在電腦裡做實驗。該公司表示，會公開方法、資料集與模型的思考紀錄，讓其他人重做與延伸；也正與法國的 CNRS、INRIA 及各地數學家建立開放的數學資料集。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 2
+    },
+    {
+      "id": "google/skills",
+      "name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "language": "Python",
+      "starsToday": 117,
+      "stars": 26720,
+      "summary": "這是 Google 公開的一組代理程式技能，內容涵蓋 Google Cloud 等自家產品與技術，給使用人工智慧代理程式開發軟體的人安裝。技能就像工作手冊，告訴代理程式某類工作該怎麼做。清單包括登入與授權、建立與部署代理程式、用 BigQuery 做機器學習，以及把人工智慧工作搬到 Google 的雲端平台等。使用者可以只挑需要的技能，並選擇裝在單一專案或整台電腦。儲存庫也提供給 Claude Code、Codex 與 Antigravity 命令列工具的外掛。以 Apache 2.0 授權公開。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 3
+    },
+    {
+      "id": 51008888,
+      "title": "Tell HN: Upvote interesting stories on /newest",
+      "titleZh": "Hacker News 使用者提醒：到最新貼文頁推薦有興趣的內容",
+      "url": null,
+      "hnUrl": "https://news.ycombinator.com/item?id=51008888",
+      "score": 382,
+      "comments": 45,
+      "summary": "這是一則寫給 Hacker News 使用者的提醒，沒有連到外部文章。發文者寫，讀者可以影響首頁出現哪些內容：按下貼文旁邊的三角形「推薦」按鈕，就能替它加分，像在公布欄上替想讓更多人看到的海報貼一張貼紙。發文者認為，最新貼文頁（/newest）是及早看到新內容的地方。貼文沒有「倒讚」按鈕，但讀者可以推薦自己喜歡的內容。如果最新貼文頁沒有感興趣的東西，發文者建議自己到投稿頁（/submit）分享幾則。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 3
+    },
+    {
+      "id": "alibaba/open-code-review",
+      "name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "language": "Go",
+      "starsToday": 63,
+      "stars": 59985,
+      "summary": "Open Code Review 是阿里巴巴公開的命令列工具，用人工智慧檢查程式碼，給開發團隊使用。它讀取 Git 記下的修改差異，交給使用者設定的大型語言模型審查，再把意見標到特定行數，像老師在作文的某一行旁邊寫評語。選擇檔案、把相關檔案分組與套用規則，由固定程式負責；需要判斷和查找前後文時，才交給代理程式。它也能掃描整份檔案，不限於剛修改的部分。專案表示，這套工具源自集團內部的審查助手，過去兩年有數萬名開發者使用。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 4
+    },
+    {
+      "id": 51011848,
+      "title": "I do not consent to be governed by AI corporations",
+      "titleZh": "部落格作者表態：不同意由人工智慧公司治理",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "hnUrl": "https://news.ycombinator.com/item?id=51011848",
+      "score": 337,
+      "comments": 124,
+      "summary": "Human Paradox 部落格的作者寫，民主政府的權力來自人民同意，因此他們以個人立場聲明，不同意由人工智慧公司治理。作者認為，Anthropic、Google 與 OpenAI 正在集中權力，並懷疑這些公司以安全為由集中資源；文中沒有附上這些公司的回應。作者也寫，大型語言模型是人類的重要成就，應該用來解決實際問題。文中提出的構想包括在美國主要圖書館放置電腦，讓民眾像借書一樣使用在當地執行的模型，以及成立支持開放人工智慧的組織。以上是作者個人看法。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 4
+    }
+  ],
+  "humor": [
+    {
+      "src": "data/humor/2026-12-23/no-downvote.svg",
+      "alt": "一個人問倒讚按鈕在哪，另一個人回答沒有，只有往上；中間的貼文清單每則旁邊都有一個向上的三角形。",
+      "caption": "發文者提醒：貼文沒有「倒讚」按鈕，只能推薦。",
+      "relatedItemId": "51008888"
+    }
+  ]
+}

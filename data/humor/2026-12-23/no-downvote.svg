@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 326">
+  <rect width="360" height="326" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 14px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .dash { fill: none; stroke: #5e584e; stroke-width: 2; stroke-dasharray: 6 4; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs><marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/></marker></defs>
+  <rect class="box" x="16" y="18" width="150" height="56" rx="10"/>
+  <text x="91" y="52" text-anchor="middle">倒讚按鈕在哪？</text>
+  <path class="plain" d="M76,74 L72,112"/>
+  <rect class="box" x="186" y="42" width="158" height="56" rx="10"/>
+  <text x="265" y="76" text-anchor="middle">沒有，只有往上</text>
+  <path class="plain" d="M284,98 L288,128"/>
+  <circle cx="72" cy="144" r="30" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/>
+  <circle cx="63" cy="141" r="3" fill="#1c1915"/><circle cx="81" cy="141" r="3" fill="#1c1915"/>
+  <path class="plain" d="M63,153 Q72,161 81,153"/>
+  <rect class="box" x="46" y="174" width="52" height="96"/><text x="72" y="228" text-anchor="middle"></text>
+  <circle cx="288" cy="158" r="28" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/>
+  <circle cx="279" cy="155" r="3" fill="#1c1915"/><circle cx="297" cy="155" r="3" fill="#1c1915"/>
+  <path class="plain" d="M279,167 Q288,175 297,167"/>
+  <rect class="box" x="262" y="186" width="52" height="84"/><text x="288" y="234" text-anchor="middle"></text>
+  <rect class="box" x="122" y="150" width="116" height="100"/>
+  <path d="M134,179 L142,165 L150,179 Z" fill="#1c1915"/>
+  <path class="plain" d="M162,172 L226,172"/>
+  <path d="M134,205 L142,191 L150,205 Z" fill="#1c1915"/>
+  <path class="plain" d="M162,198 L226,198"/>
+  <path d="M134,231 L142,217 L150,231 Z" fill="#1c1915"/>
+  <path class="plain" d="M162,224 L226,224"/>
+  <path class="plain" d="M20,270 L340,270"/>
+  <text x="180" y="304" text-anchor="middle" class="sub">貼文旁邊的三角形是「推薦」</text>
+</svg>
