@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 352">
+  <rect width="360" height="352" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 14px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .dash { fill: none; stroke: #5e584e; stroke-width: 2; stroke-dasharray: 6 4; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs><marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/></marker></defs>
+  <rect class="box" x="70" y="18" width="220" height="46"/><text x="180" y="47" text-anchor="middle">人工智慧應用程式</text>
+  <path class="ln" d="M180,64 L180,98"/>
+  <rect class="dash" x="16" y="100" width="328" height="196"/>
+  <text x="180" y="124" text-anchor="middle" class="sub">MLflow</text>
+  <rect class="box" x="30" y="138" width="144" height="64"/><text x="102" y="165" text-anchor="middle">追蹤</text><text x="102" y="188" text-anchor="middle" class="sub">記下每一步</text>
+  <rect class="box" x="186" y="138" width="144" height="64"/><text x="258" y="165" text-anchor="middle">評估</text><text x="258" y="188" text-anchor="middle" class="sub">檢查回答品質</text>
+  <rect class="box" x="30" y="216" width="144" height="64"/><text x="102" y="243" text-anchor="middle">提示詞管理</text><text x="102" y="266" text-anchor="middle" class="sub">保存各個版本</text>
+  <rect class="box" x="186" y="216" width="144" height="64"/><text x="258" y="243" text-anchor="middle">閘道</text><text x="258" y="266" text-anchor="middle" class="sub">管理模型與費用</text>
+  <text x="180" y="328" text-anchor="middle" class="sub">可以架在團隊自己的機器上</text>
+</svg>

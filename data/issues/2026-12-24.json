@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-24",
+  "issueNumber": 80,
+  "timezone": "Asia/Taipei",
+  "publishedAt": "2026-12-24T07:00:00+08:00",
+  "fetchedAt": "2026-12-24T00:31:52.035Z",
+  "sources": {
+    "github": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "hackernews": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "producthunt": {
+      "status": "failed",
+      "fallback": false,
+      "error": "沒有環境變數 PRODUCT_HUNT_TOKEN"
+    }
+  },
+  "items": [
+    {
+      "id": "mlflow/mlflow",
+      "name": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "language": "Python",
+      "starsToday": 14,
+      "stars": 29430,
+      "summary": "MLflow 是開源的人工智慧開發平台，給製作代理程式、大型語言模型應用與機器學習模型的團隊使用。開源就像公開的食譜，大家都能查看並拿來用。它能追蹤應用程式的每一步，像行車紀錄器一樣留下過程；也能評估回答品質、保存提示詞的各個版本，並用一個閘道統一管理模型的使用與費用。訓練模型的團隊還能用它記錄實驗、管理與部署模型。整個平台可以架在自己的機器或雲端上。專案表示，每月下載次數超過 6000 萬次。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-24/mlflow/mlflow.svg",
+        "alt": "人工智慧應用程式連到 MLflow，裡面有追蹤、評估、提示詞管理與閘道四個部分。",
+        "caption": "追蹤、評估、提示詞管理與閘道，放在同一個平台。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 0
+    },
+    {
+      "id": 50999769,
+      "title": "We are entering the software singularity",
+      "titleZh": "Boris Cherny 撰文：軟體的製作速度正在快過規劃速度",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "hnUrl": "https://news.ycombinator.com/item?id=50999769",
+      "score": 317,
+      "comments": 421,
+      "summary": "Boris Cherny 在個人部落格提出「軟體奇點」的說法，指軟體做出來比規劃還快的時間點。他在 Anthropic 開創 Claude Code 團隊，這項工具讓人用文字指示模型寫程式，像把需求講給代工師傅聽。他寫，Anthropic 合併的程式碼現在接近 100% 由 Claude 撰寫，一名產品工程師的產出相當於幾年前的 10 至 100 名；文中未說明這項產出如何計算。他也列出例外：大型基礎設施與跨團隊協調仍需數月，有時還要花不少人力引導模型。以上是作者個人看法。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 0
+    },
+    {
+      "id": "pydantic/pydantic",
+      "name": "pydantic/pydantic",
+      "url": "https://github.com/pydantic/pydantic",
+      "language": "Python",
+      "starsToday": 34,
+      "stars": 30124,
+      "summary": "Pydantic 是給 Python 開發者用的程式庫，用來檢查資料是否符合規定。開發者先用 Python 的型別提示寫好每個欄位該是什麼，例如編號是整數、姓名是文字；型別提示就像表格欄位旁的「請填數字」。資料進來時，它會逐欄核對，也能轉換格式，例如把文字「123」變成數字 123，把日期文字變成日期資料。目前的第 2 版是從頭重寫，與第 1 版有些不相容；套件裡仍附上第 1 版，讓舊專案可以分批升級。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 1
+    },
+    {
+      "id": 51025885,
+      "title": "Shellvetica",
+      "titleZh": "Shellvetica：裝在字型檔裡的類 Unix 作業系統",
+      "url": "https://eieio.games/shellvetica/",
+      "hnUrl": "https://news.ycombinator.com/item?id=51025885",
+      "score": 896,
+      "comments": 128,
+      "summary": "Shellvetica 是 eieio 製作的作品，把一套類似 Unix 的作業系統放進字型檔。字型檔平常像一盒印章，決定每個字長什麼樣子；這個作品利用 TrueType 字型的排字規則，依打出的內容改變顯示的字形。使用者安裝字型後，在文字編輯器輸入 $ 加上指令，就能處理簡單資料或編輯文字。要送出時不能按 Enter 鍵，而是打一個空格加反斜線。作者說明，網頁上沒有使用 JavaScript；操作超過 20 行可能用完記憶體，部分功能在 Windows 上可能無法使用。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-24/51025885.svg",
+        "alt": "在文字編輯器輸入指令，Shellvetica 字型依內容改變字形，畫面顯示執行結果。",
+        "caption": "輸入的是文字，畫面上的結果由字型顯示。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 1
+    },
+    {
+      "id": "apache/kafka",
+      "name": "apache/kafka",
+      "url": "https://github.com/apache/kafka",
+      "language": "Java",
+      "starsToday": 17,
+      "stars": 34441,
+      "summary": "Apache Kafka 是開源的分散式事件串流平台，給需要持續傳送與處理資料的團隊使用。事件串流就像工廠的輸送帶，一筆一筆的新資料不斷送上來，由需要的程式取用；分散式是指工作由多台機器一起分擔。它的用途包括在系統之間搬運資料、分析不斷進來的資料、整合不同來源，以及支援不能中斷的重要應用程式。專案表示，有數千家公司使用。要自行建置的人需先安裝 Java，專案目前以 Java 17 與 25 版建置和測試。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 2
+    },
+    {
+      "id": 51026332,
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "titleZh": "開發者統計 Hacker News 留言對人工智慧公司的正負評價",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "hnUrl": "https://news.ycombinator.com/item?id=51026332",
+      "score": 325,
+      "comments": 158,
+      "summary": "Adrian Krebs 用分類程式整理 Hacker News 留言，統計使用者對人工智慧公司與模型的評價。淨分是正面留言的百分比減去負面的，像把贊成票減去反對票。2026 年 12 月尚未結束，目前 OpenAI 為負 33、Anthropic 為負 34、Google 為負 14、DeepSeek 為正 4。公司與模型分開計分，多數模型的淨分是正的，多數公司則是負的。作者寫，自己另外人工標記約 100 則留言，分類程式有 92% 與人工判斷相同；公司分數每月最多抽樣 1500 則。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 2
+    },
+    {
+      "id": "solidjs/solid",
+      "name": "solidjs/solid",
+      "url": "https://github.com/solidjs/solid",
+      "language": "TypeScript",
+      "starsToday": 1,
+      "stars": 37180,
+      "summary": "Solid 是用來製作網頁操作畫面的 JavaScript 程式庫，給網頁開發者使用。開發者先寫明畫面要顯示哪些資料；資料改變時，只有用到它的地方會更新，像教室只換掉燒壞的那顆燈泡，不必整排重裝。它不使用「虛擬 DOM」，也就是不另做一份畫面草稿來比對，而是先把範本編譯成真正的網頁元素。每個元件的函式只執行一次。目前的說明文件以 2.0 版為主，附有從 1.x 版搬過來的指南；1.x 版仍在另一個分支維護。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-24/solidjs/solid.svg",
+        "alt": "數字改變後，網頁畫面裡只有顯示數字的方塊更新，標題、圖片與其他文字不變。",
+        "caption": "資料改變時，只有用到它的地方更新。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 3
+    },
+    {
+      "id": 51030851,
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "titleZh": "Cognition 比較 Gemini 4 Neon 與 Opus 5.5 在 Devin 裡的表現",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "hnUrl": "https://news.ycombinator.com/item?id=51030851",
+      "score": 22,
+      "comments": 10,
+      "summary": "Cognition 公布旗下程式代理工具 Devin 的測試，把部分非企業用戶的工作改由 Google 的 Gemini 4 Neon 處理，與 Anthropic 的 Opus 5.5 比較。該公司表示，改用 Neon 後，抱怨「做了沒要求的事」減少 22.1%，完成率增加 4.8%；修改申請送出後被接受的比例則相同。這像兩位同事能力相近，做事習慣不同。公司也寫，Opus 執行本機測試的次數多 28%，在網頁畫面設計上仍較好。部分指標由另一個語言模型評分，Neon 分到的比例也在測試中逐步提高。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 3
+    },
+    {
+      "id": "sveltejs/svelte",
+      "name": "sveltejs/svelte",
+      "url": "https://github.com/sveltejs/svelte",
+      "language": "JavaScript",
+      "starsToday": 24,
+      "stars": 90223,
+      "summary": "Svelte 是製作網頁應用程式的開源工具，給網頁開發者使用。它是一個編譯器，像翻譯員一樣，把開發者寫的元件先轉換成 JavaScript 程式。元件就像積木，每一塊負責畫面的一部分，例如按鈕或選單。開發者只要描述畫面該是什麼樣子，轉換後的程式會在資料改變時，只修改網頁上需要變動的部分。專案由志工持續開發，以 MIT 授權公開，並透過 Open Collective 接受捐款，用來支付主機等開發相關費用。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 4
+    },
+    {
+      "id": 51029028,
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "titleZh": "美國緝毒局規則：遠距看診可長期開立管制藥品",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "hnUrl": "https://news.ycombinator.com/item?id=51029028",
+      "score": 72,
+      "comments": 30,
+      "summary": "原文刊於醫學期刊 JAMA，本站無法取得，以下依標題與 Hacker News 討論整理。標題寫，美國緝毒局（DEA）的規則永久允許醫師透過遠距看診開立管制藥品。遠距看診就像用視訊跟醫師見面；管制藥品是開立與領取都有特別限制的藥。有留言者說明，疫情期間曾暫時放寬，沒見過病人本人也能開藥，後來有業者被指浮濫開藥，新規則則加上執照等限制。另有留言者表示，每次只能開 30 天且不能續領的規定沒有改變。留言內容未經本站查證。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 4
+    }
+  ],
+  "humor": [
+    {
+      "src": "data/humor/2026-12-24/no-enter.svg",
+      "alt": "一個人問要不要按 Enter，另一個人回答不要，請打反斜線；中間的螢幕顯示 help 指令加反斜線。",
+      "caption": "在 Shellvetica 送出指令，要打空格加反斜線，不能按 Enter 鍵。",
+      "relatedItemId": "51025885"
+    }
+  ]
+}

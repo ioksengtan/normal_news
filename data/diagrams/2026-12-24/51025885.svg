@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 330">
+  <rect width="360" height="330" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 14px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .dash { fill: none; stroke: #5e584e; stroke-width: 2; stroke-dasharray: 6 4; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs><marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/></marker></defs>
+  <rect class="box" x="60" y="18" width="240" height="64"/><text x="180" y="45" text-anchor="middle">在文字編輯器打字</text><text x="180" y="68" text-anchor="middle" class="sub">$ 加上指令</text>
+  <path class="ln" d="M180,82 L180,122"/>
+  <rect class="box" x="60" y="124" width="240" height="64"/><text x="180" y="151" text-anchor="middle">Shellvetica 字型</text><text x="180" y="174" text-anchor="middle" class="sub">依打出的字換成要顯示的字形</text>
+  <path class="ln" d="M180,188 L180,228"/>
+  <rect class="box" x="60" y="230" width="240" height="46"/><text x="180" y="259" text-anchor="middle">畫面顯示執行結果</text>
+  <text x="180" y="308" text-anchor="middle" class="sub">整套系統都在字型檔裡</text>
+</svg>
