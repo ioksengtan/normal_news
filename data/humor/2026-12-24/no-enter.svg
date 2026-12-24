@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 322">
+  <rect width="360" height="322" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 14px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .dash { fill: none; stroke: #5e584e; stroke-width: 2; stroke-dasharray: 6 4; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs><marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/></marker></defs>
+  <rect class="box" x="16" y="20" width="140" height="56" rx="10"/><text x="86" y="54" text-anchor="middle">按 Enter 嗎？</text><path class="plain" d="M74,76 L72,118"/>
+  <rect class="box" x="176" y="20" width="168" height="56" rx="10"/><text x="260" y="54" text-anchor="middle">不要，請打反斜線</text><path class="plain" d="M282,76 L286,118"/>
+  <circle cx="72" cy="150" r="29" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/><circle cx="63" cy="147" r="3" fill="#1c1915"/><circle cx="81" cy="147" r="3" fill="#1c1915"/><path class="plain" d="M64,162 L80,162"/><rect class="box" x="46" y="179" width="52" height="86"/>
+  <circle cx="288" cy="150" r="29" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/><circle cx="279" cy="147" r="3" fill="#1c1915"/><circle cx="297" cy="147" r="3" fill="#1c1915"/><path class="plain" d="M279,159 Q288,167 297,159"/><rect class="box" x="262" y="179" width="52" height="86"/>
+  <rect class="box" x="130" y="170" width="100" height="66"/><text x="144" y="209">$ help \</text><path class="plain" d="M180,236 L180,264 M150,264 L210,264"/>
+  <path class="plain" d="M20,265 L340,265"/>
+  <text x="180" y="299" text-anchor="middle" class="sub">空格加反斜線，才會送出指令</text>
+</svg>
