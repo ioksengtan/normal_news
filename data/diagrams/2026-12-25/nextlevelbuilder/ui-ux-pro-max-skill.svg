@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 392">
+  <rect width="360" height="392" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 14px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .dash { fill: none; stroke: #5e584e; stroke-width: 2; stroke-dasharray: 6 4; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs><marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/></marker></defs>
+  <rect class="box" x="40" y="16" width="280" height="58"/><text x="180.0" y="42.0" text-anchor="middle">說出需求</text><text x="180.0" y="63.0" text-anchor="middle" class="sub">例：幫美容會館做介紹頁</text>
+  <path class="ln" d="M180,74 L180,102"/>
+  <rect class="dash" x="20" y="104" width="320" height="142"/>
+  <text x="180" y="127" text-anchor="middle" class="sub">同時查五類資料</text>
+  <rect class="box" x="34" y="140" width="92" height="40"/><text x="80.0" y="166.0" text-anchor="middle">產品類型</text>
+  <rect class="box" x="134" y="140" width="92" height="40"/><text x="180.0" y="166.0" text-anchor="middle">風格</text>
+  <rect class="box" x="234" y="140" width="92" height="40"/><text x="280.0" y="166.0" text-anchor="middle">配色</text>
+  <rect class="box" x="84" y="192" width="92" height="40"/><text x="130.0" y="218.0" text-anchor="middle">版面</text>
+  <rect class="box" x="184" y="192" width="92" height="40"/><text x="230.0" y="218.0" text-anchor="middle">字型</text>
+  <path class="ln" d="M180,246 L180,274"/>
+  <rect class="box" x="40" y="276" width="280" height="58"/><text x="180.0" y="302.0" text-anchor="middle">設計方案</text><text x="180.0" y="323.0" text-anchor="middle" class="sub">顏色、字型、應避免的做法</text>
+  <text x="180" y="366" text-anchor="middle" class="sub">最後附上交件前的檢查項目</text>
+</svg>

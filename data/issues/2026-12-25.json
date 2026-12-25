@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-25",
+  "issueNumber": 81,
+  "timezone": "Asia/Taipei",
+  "publishedAt": "2026-12-25T07:00:00+08:00",
+  "fetchedAt": "2026-12-25T00:31:54.238Z",
+  "sources": {
+    "github": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "hackernews": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "producthunt": {
+      "status": "failed",
+      "fallback": false,
+      "error": "沒有環境變數 PRODUCT_HUNT_TOKEN"
+    }
+  },
+  "items": [
+    {
+      "id": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "language": "Python",
+      "starsToday": 1251,
+      "stars": 170007,
+      "summary": "UI UX Pro Max 是給人工智慧助手用的「技能」，提供設計網頁與應用程式畫面的參考資料。技能就像交給助手的一本工作手冊，需要時才翻開。使用者說出需求，例如「幫美容會館做一個介紹頁」，它會同時查詢產品類型、畫面風格、配色、版面與字型五類資料，再依規則整理成一份設計方案，列出該用的顏色、字型、應避免的做法，以及交件前的檢查項目。專案列出 194 種產品類型與 194 組配色，支援 React、Flutter 等 22 種開發工具。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-25/nextlevelbuilder/ui-ux-pro-max-skill.svg",
+        "alt": "使用者說出需求後，工具查詢產品類型、風格、配色、版面、字型五類資料，再整理成設計方案。",
+        "caption": "先查五類資料，再依規則整理成一份設計方案。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 0
+    },
+    {
+      "id": 51027595,
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "titleZh": "Semafor 報導：開源人工智慧支持者準備到華府爭取政策",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "hnUrl": "https://news.ycombinator.com/item?id=51027595",
+      "score": 907,
+      "comments": 330,
+      "summary": "原文網站 Semafor 的 robots.txt 禁止人工智慧代理程式抓取，本站未採用原文，以下依標題與 Hacker News 討論整理。標題寫，開源人工智慧的支持者正在組織起來，準備投入華府的政策角力。這類模型可以公開下載，像公開的食譜，拿到的人能在自己的廚房照做。討論中，有留言者把這件事比作過去管制加密技術的爭論；有人認為許多開放模型來自中國，美國立法禁止的效果有限；也有人主張，只公開模型檔案還不夠，訓練資料也應公開。以上是留言者的個人看法，未經本站查證。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 0
+    },
+    {
+      "id": "google-gemini/demolab",
+      "name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "language": "JavaScript",
+      "starsToday": 560,
+      "stars": 9378,
+      "summary": "Gemini DemoLab 收集 Google Gemini 團隊製作的「技能」，給使用程式代理工具的人安裝。技能像一張工作說明卡，助手遇到對應的工作時才拿出來看。目前有四項：分頭查資料並寫成附出處的報告、設計網頁、製作隨捲動產生前後層次的網站，以及把查到的證據畫成圖表。團隊表示，在自家評估中，使用者有 67% 的時候較喜歡用了網頁設計技能的成果，勝過沒用技能的版本。它可裝進 Claude Code、Cursor 等工具。專案註明，這不是 Google 正式支援的產品。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 1
+    },
+    {
+      "id": 50991550,
+      "title": "Getting Started with Open Models",
+      "titleZh": "開發者整理入門指南：如何開始使用開放權重模型",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "hnUrl": "https://news.ycombinator.com/item?id=50991550",
+      "score": 611,
+      "comments": 83,
+      "summary": "開發者 abalashov 整理一份開放權重模型的入門指南。開放權重是指任何人都能下載模型檔案，但不代表家用電腦跑得動。他把工具分成兩部分：「模型」負責回答，「外殼程式」負責交派工作與使用工具，像引擎與車身，可以分開更換。想試大型模型，他建議透過 OpenRouter 使用別人的主機，先儲值 10 至 20 美元；想在自己的電腦執行較小的模型，可以用 LM Studio。外殼程式則建議從 OpenCode 開始。作者說明，這份指南帶有個人看法，寫於 2026 年 12 月，模型版本很快會過時。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-25/50991550.svg",
+        "alt": "外殼程式連到模型，模型可以放在別人的主機，也可以放在自己的電腦。",
+        "caption": "外殼程式與模型可以分開更換；大型模型用別人的主機，較小的模型可在自己的電腦執行。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 1
+    },
+    {
+      "id": "earendil-works/pi",
+      "name": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "language": "TypeScript",
+      "starsToday": 422,
+      "stars": 129392,
+      "summary": "Pi 是在終端機裡使用的程式代理工具，給想自己調整工作方式的開發者。終端機是用文字下指令的視窗；代理工具則像助手的工作台，把語言模型接上讀寫檔案等工具。Pi 只保留基本功能，沒有內建「子代理」與「計畫模式」，使用者可以加裝套件，或請 Pi 自己做出來。它能連接 OpenAI、Anthropic、Google 等多家的模型，也提供 TypeScript 開發套件。專案提醒，Pi 沒有內建權限管制，會以啟動者的權限執行；需要更嚴格的隔離時，應放進容器或沙盒裡使用。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 2
+    },
+    {
+      "id": 51041924,
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "titleZh": "Google 資安人員通報：Debian 的 anacron 套件被放入後門",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "hnUrl": "https://news.ycombinator.com/item?id=51041924",
+      "score": 254,
+      "comments": 51,
+      "summary": "Google 資安團隊的 Charlie Schaezlein 在公開郵件論壇通報，Debian 的 anacron 套件有後門，影響 2.3-46 至 2.3-53 版。anacron 負責執行定期工作，像會補響的鬧鐘；後門則像有人偷偷多配的一把鑰匙。通報寫，這段程式藏在一次錯誤修正裡，遇到內容符合特定指紋的檔案時，會以系統最高權限執行它。團隊已在自己的環境確認後門可以運作，但不知道攻擊者原本要執行什麼。團隊在 12 月 23 日通知 Debian 的資安窗口；通報沒有提到修補版本，也沒有列出受害者。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 2
+    },
+    {
+      "id": "stablyai/orca",
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "language": "TypeScript",
+      "starsToday": 3035,
+      "stars": 210755,
+      "summary": "Orca 是開源的開發工具，讓開發者在同一個地方指揮多個程式代理，例如 Claude Code、Codex 與 Grok，使用的是自己原有的訂閱帳號。它會替每件工作準備各自的資料夾，像讓幾位同事各用一張桌子，彼此不會弄亂對方的東西。使用者可以在 Slack、Linear 或 GitHub 請機器人修正錯誤，再回來檢查它送出的修改；也能在有改動的那一行留下意見，交給代理重做。除了桌面版，還有手機應用程式，代理需要人決定時會發出通知；工作也能放在遠端電腦上執行。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 3
+    },
+    {
+      "id": 51043148,
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "titleZh": "Calif 公布 AirDrop 攻擊研究：iPhone 不需點按就會打開檔案",
+      "url": "https://calif.io/research/airdrop",
+      "hnUrl": "https://news.ycombinator.com/item?id=51043148",
+      "score": 91,
+      "comments": 23,
+      "summary": "資安公司 Calif 公布 iPhone 傳檔功能 AirDrop 的攻擊研究。漏洞出在核對身分的步驟：攻擊者先遞出一張壞掉的證件，再附上機主的真證件，手機丟掉壞的，就把對方當成機主。該公司在 iOS 27.3 上示範，手機設為「僅限聯絡人」時，仍會自動收下並打開 PDF 檔；再配合其他漏洞，就能控制手機。Apple 已在 iOS 27.3.1 修正這個身分漏洞。Calif 建議更新帳號下的每台裝置，無法更新的就關閉 AirDrop 接收。該公司也說，若某台裝置的金鑰已被偷走，更新無法擋下另一種攻擊。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-25/51043148.svg",
+        "alt": "攻擊者的電腦依序送出壞掉的證件與機主的真證件，手機丟掉壞的、只看真的，於是把對方當成機主。",
+        "caption": "iOS 27.3 丟掉壞掉的證件後，把第二張當成對方的身分；27.3.1 已修正。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 3
+    },
+    {
+      "id": "f/prompts.chat",
+      "name": "f/prompts.chat",
+      "url": "https://github.com/f/prompts.chat",
+      "language": "MDX",
+      "starsToday": 127,
+      "stars": 181106,
+      "summary": "prompts.chat 是開源的提示詞收集庫，原名 Awesome ChatGPT Prompts，給使用人工智慧聊天工具的人查找與分享。提示詞就是交代助手做事的那段話，像點餐時寫在單子上的要求。內容最初為 ChatGPT 製作，也能用在 Claude、Gemini 等工具。網站另外收錄機器人與機器人團隊，並有一本免費的互動式提示詞教學書，以及給 8 到 14 歲孩子的遊戲。組織可以在自己的主機架設私人版本。提示詞內容以 CC0 釋出，屬於公眾領域；程式碼則採用 MIT 授權。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 4
+    },
+    {
+      "id": 51039008,
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "titleZh": "Jeff Geerling 在非 Apple 的 Arm 電腦上執行 macOS，並使用 AMD 顯示卡",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "hnUrl": "https://news.ycombinator.com/item?id=51039008",
+      "score": 393,
+      "comments": 189,
+      "summary": "Jeff Geerling 讓 macOS 27 直接在兩台非 Apple 的 Arm 電腦上執行：128 核心的 Thelio Astra 工作站，以及小型電腦 Raspberry Pi 5。他用人工智慧協助寫出名為 Windfall 的驅動程式，讓系統能使用 AMD 顯示卡；驅動程式像翻譯，讓系統與硬體聽懂彼此。他表示，自己的處理器測試用到 126 個核心，達到每秒 1.6 兆次運算。限制也不少：Apple 不支援這種做法，使用者須關閉一項系統保護，多數應用程式開啟較慢，圖示要跳好幾下，「訊息」與 Apple Music 目前也不能用。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 4
+    }
+  ],
+  "humor": [
+    {
+      "src": "data/humor/2026-12-25/slow-open.svg",
+      "alt": "一個人坐在小電腦前等應用程式打開，圖示在螢幕上跳動，旁邊的人問打開了嗎，他回答還在跳。",
+      "caption": "macOS 能在 Raspberry Pi 5 上執行，但多數應用程式開啟較慢。",
+      "relatedItemId": "51039008"
+    }
+  ]
+}

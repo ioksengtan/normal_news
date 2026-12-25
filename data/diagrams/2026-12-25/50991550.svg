@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 340">
+  <rect width="360" height="340" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 14px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .dash { fill: none; stroke: #5e584e; stroke-width: 2; stroke-dasharray: 6 4; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs><marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/></marker></defs>
+  <rect class="box" x="70" y="16" width="220" height="58"/><text x="180.0" y="42.0" text-anchor="middle">外殼程式</text><text x="180.0" y="63.0" text-anchor="middle" class="sub">交派工作、使用工具</text>
+  <path class="ln" d="M180,74 L180,110"/>
+  <rect class="box" x="70" y="112" width="220" height="58"/><text x="180.0" y="138.0" text-anchor="middle">模型</text><text x="180.0" y="159.0" text-anchor="middle" class="sub">負責回答</text>
+  <path class="ln" d="M130,170 L92,212"/>
+  <path class="ln" d="M230,170 L268,212"/>
+  <rect class="box" x="14" y="214" width="158" height="64"/><text x="93.0" y="243.0" text-anchor="middle">別人的主機</text><text x="93.0" y="264.0" text-anchor="middle" class="sub">大型模型</text>
+  <rect class="box" x="188" y="214" width="158" height="64"/><text x="267.0" y="243.0" text-anchor="middle">自己的電腦</text><text x="267.0" y="264.0" text-anchor="middle" class="sub">較小的模型</text>
+  <text x="180" y="314" text-anchor="middle" class="sub">兩部分可以分開更換</text>
+</svg>
