@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400">
+  <rect width="360" height="400" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 14px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .dash { fill: none; stroke: #5e584e; stroke-width: 2; stroke-dasharray: 6 4; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs><marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/></marker></defs>
+  <rect class="box" x="80" y="16" width="200" height="42"/><text x="180.0" y="43.0" text-anchor="middle">攻擊者的電腦</text>
+  <path class="ln" d="M130,58 L96,92"/>
+  <path class="ln" d="M230,58 L264,92"/>
+  <rect class="box" x="16" y="94" width="154" height="58"/><text x="93.0" y="120.0" text-anchor="middle">壞掉的證件</text><text x="93.0" y="141.0" text-anchor="middle" class="sub">第一張</text>
+  <rect class="box" x="190" y="94" width="154" height="58"/><text x="267.0" y="120.0" text-anchor="middle">機主的真證件</text><text x="267.0" y="141.0" text-anchor="middle" class="sub">第二張</text>
+  <path class="ln" d="M93,152 L93,192"/>
+  <path class="ln" d="M267,152 L267,192"/>
+  <rect class="dash" x="16" y="194" width="328" height="118"/>
+  <text x="180" y="218" text-anchor="middle" class="sub">iOS 27.3 的手機</text>
+  <rect class="box" x="30" y="232" width="126" height="58"/><text x="93.0" y="267.0" text-anchor="middle">丟掉</text>
+  <rect class="box" x="204" y="232" width="126" height="58"/><text x="267.0" y="267.0" text-anchor="middle">當成機主</text>
+  <path class="ln" d="M267,290 L267,336"/>
+  <rect class="box" x="150" y="338" width="194" height="44"/><text x="247.0" y="366.0" text-anchor="middle">自動打開 PDF 檔</text>
+</svg>
