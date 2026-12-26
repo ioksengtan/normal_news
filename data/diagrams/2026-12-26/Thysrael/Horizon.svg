@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 416">
+  <rect width="360" height="416" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 14px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .dash { fill: none; stroke: #5e584e; stroke-width: 2; stroke-dasharray: 6 4; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs><marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/></marker></defs>
+  <rect class="box" x="16" y="16" width="100" height="44"/><text x="66" y="44" text-anchor="middle">訂閱網站</text>
+  <rect class="box" x="130" y="16" width="100" height="44"/><text x="180" y="44" text-anchor="middle">論壇</text>
+  <rect class="box" x="244" y="16" width="100" height="44"/><text x="294" y="44" text-anchor="middle">社群貼文</text>
+  <path class="ln" d="M66,60 L130,94"/>
+  <path class="ln" d="M180,60 L180,94"/>
+  <path class="ln" d="M294,60 L230,94"/>
+  <rect class="box" x="50" y="96" width="260" height="58"/><text x="180" y="122" text-anchor="middle">依使用者的標準評分</text><text x="180" y="143" text-anchor="middle" class="sub">0 到 10 分</text>
+  <path class="ln" d="M180,154 L180,182"/>
+  <rect class="box" x="50" y="184" width="260" height="58"/><text x="180" y="210" text-anchor="middle">去掉低分與重複的內容</text><text x="180" y="231" text-anchor="middle" class="sub">像編輯挑稿</text>
+  <path class="ln" d="M180,242 L180,270"/>
+  <rect class="box" x="50" y="272" width="260" height="58"/><text x="180" y="298" text-anchor="middle">補上背景與討論</text><text x="180" y="319" text-anchor="middle" class="sub">整理成每日簡報</text>
+  <path class="ln" d="M180,330 L180,358"/>
+  <rect class="box" x="50" y="360" width="260" height="40"/><text x="180" y="386" text-anchor="middle">網頁、電子郵件或微信</text>
+</svg>

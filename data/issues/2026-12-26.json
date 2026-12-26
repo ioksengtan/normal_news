@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-26",
+  "issueNumber": 82,
+  "timezone": "Asia/Taipei",
+  "publishedAt": "2026-12-26T07:00:00+08:00",
+  "fetchedAt": "2026-12-26T00:31:50.811Z",
+  "sources": {
+    "github": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "hackernews": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "producthunt": {
+      "status": "failed",
+      "fallback": false,
+      "error": "沒有環境變數 PRODUCT_HUNT_TOKEN"
+    }
+  },
+  "items": [
+    {
+      "id": "Thysrael/Horizon",
+      "name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "language": "Python",
+      "starsToday": 950,
+      "stars": 18043,
+      "summary": "Horizon 是開源的新聞整理工具，給想把多個消息來源集中閱讀的人使用。它從訂閱網站、Hacker News、Reddit、Telegram、X 等處收集內容，請語言模型依使用者訂的標準打 0 到 10 分，去掉分數低與重複的內容，再補上背景與社群討論，像一位編輯先挑稿，再寫成每日簡報。不同類型的內容可以套用不同的評分標準與寫法。簡報能用多種語言產生，發布到網頁，或送到電子郵件與微信。使用者可以接上 Claude、GPT、Gemini 等模型，也能用 Ollama。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-26/Thysrael/Horizon.svg",
+        "alt": "訂閱網站、論壇與社群貼文先依使用者的標準評分，去掉低分與重複的內容，補上背景後整理成每日簡報送出。",
+        "caption": "先評分、再挑選，最後補上背景，整理成每日簡報。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 0
+    },
+    {
+      "id": 51052051,
+      "title": "Freenet 1.0",
+      "titleZh": "Freenet 發布 1.0 版：不需要伺服器的網路應用平台",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "hnUrl": "https://news.ycombinator.com/item?id=51052051",
+      "score": 646,
+      "comments": 206,
+      "summary": "創辦人 Ian Clarke 宣布 Freenet 推出 1.0 版。Freenet 想用去中心化的方式取代全球資訊網。一般網站放在某人擁有的伺服器上；Freenet 則由使用者的電腦各出一點網路、儲存空間與運算能力，像社區每戶輪流出力，一起維持公共空間。使用者可以透過瀏覽器進入，目前目錄列出超過 180 個應用，包括群組聊天、論壇與西洋棋。1.0 版承諾，已放上網路的應用在日後更新後仍能使用。Clarke 也說，這個網路已運作一年，許多方面仍屬實驗性質，應該還有未發現的錯誤。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-26/51052051.svg",
+        "alt": "上半是一般網站，使用者都連到一台伺服器；下半是 Freenet，使用者的電腦彼此相連。",
+        "caption": "一般網站靠伺服器；Freenet 由使用者的電腦一起維持。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 0
+    },
+    {
+      "id": "ccch1mneyyy/dsh-Go",
+      "name": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "language": "Dart",
+      "starsToday": 2375,
+      "stars": 77625,
+      "summary": "DSH Go 是社群製作的應用程式，讓開發者在手機或電腦上使用 DeepSeek Harness（簡稱 DSH）與其他程式代理工具。程式代理像一位聽文字指令做事的助手，能幫忙寫程式。使用者可以直接在手機上執行 DSH，也能像拿遙控器一樣，從手機連到遠端電腦；同一個畫面還能切換 Claude Code、Codex 等工具。它支援 Android、iOS、鴻蒙、Windows、macOS 與 Linux。手機自動操作是選用功能，專案表示，輸入密碼與付款等步驟預設會被擋下。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 1
+    },
+    {
+      "id": 51054657,
+      "title": "150 Years of the Telephone",
+      "titleZh": "電話 150 年：IEEE 推出兩個貝爾線上展覽",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "hnUrl": "https://news.ycombinator.com/item?id=51054657",
+      "score": 34,
+      "comments": 6,
+      "summary": "電機電子工程師學會（IEEE）以活動與線上展覽紀念電話 150 年。1876 年 3 月 7 日，貝爾（Alexander Graham Bell）取得美國專利；三天後，他用這項裝置和隔壁房間的助手華生說話。當時的電報用一開一關的電流傳送文字，像用手電筒閃燈打暗號；貝爾改用連續起伏的電流傳送人聲。IEEE 的 Daniel Jon Mitchell 說，這項發明起初被看成「會說話的電報」。兩個線上展覽分別介紹電話，以及貝爾在遺傳學、綿羊育種與航空方面的研究，任何人都能觀看。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 1
+    },
+    {
+      "id": "Gamer92000/echo-dot-assist",
+      "name": "Gamer92000/echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "language": "C",
+      "starsToday": 281,
+      "stars": 3760,
+      "summary": "echo-dot-assist 把舊款 Amazon Echo 喇叭改成 Home Assistant 的語音裝置，給自己架設智慧家庭系統的人使用。它保留原本的收音與喚醒詞功能，只把 Alexa 換成一個小程式，並用防火牆擋住與 Amazon 的連線；就像留下耳朵，換掉負責回話的人。目前列為可用的有 Echo Dot 第 2、3 代等 8 款，每款只在一台機器上試過。作者提醒，程式由人工智慧寫成，未經安全審查；安裝時要解除開機鎖定，可能讓喇叭無法再使用，部分機型還要拆殼或焊接。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 2
+    },
+    {
+      "id": 51053147,
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "titleZh": "問 Hacker News：2026 年你讀了哪些小說？",
+      "url": null,
+      "hnUrl": "https://news.ycombinator.com/item?id=51053147",
+      "score": 103,
+      "comments": 231,
+      "summary": "一位 Hacker News 使用者發文問大家今年讀了哪些小說，因為其他書單討論大多偏向非小說。發文者自己讀完狄更斯的《雙城記》與 Don Winslow 的三部犯罪小說，推薦斯湯達爾的《紅與黑》；喬伊斯的《尤利西斯》則試了第三次，決定承認這本書不適合自己。留言像一座大家輪流放書的書架，有人提到科幻小說《Children of Time》與《Murderbot Diaries》，也有人推薦西部小說《Lonesome Dove》，以及奇幻系列《Dungeon Crawler Carl》。以上都是個人的閱讀心得。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 2
+    },
+    {
+      "id": "ccch1mneyyy/dsh-TUI",
+      "name": "ccch1mneyyy/dsh-TUI",
+      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "language": "TypeScript",
+      "starsToday": 83,
+      "stars": 9662,
+      "summary": "dsh-TUI 替程式代理工具 DeepSeek Harness（簡稱 DSH）提供終端機操作畫面，給習慣用鍵盤工作的開發者。終端機是用文字下指令的視窗；這個工具像替它裝上儀表板，可以並排比較修改前後的程式碼，也能打開側邊欄看工作狀態。使用者能在 DSH、Claude 與 Codex 之間切換，並以唯讀方式匯入過去的對話紀錄。專案提醒，Windows 版預設給予完整存取權限，而且執行前不會詢問；電腦裡有敏感的登入資料，或要打開不信任的專案時，應先調緊設定。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 3
+    },
+    {
+      "id": 51050669,
+      "title": "Inference Cooperative",
+      "titleZh": "推論合作社：會員繳費並共同管理的人工智慧服務",
+      "url": "https://docs.inference.coop/",
+      "hnUrl": "https://news.ycombinator.com/item?id=51050669",
+      "score": 272,
+      "comments": 106,
+      "summary": "推論合作社是由會員共同管理的人工智慧服務。推論是指模型收到問題後算出答案的過程。會員繳會費，就能使用聊天工具與應用程式介面（API），也就是讓其他程式連進來的窗口；做法像社區合作社，大家一起採購，也一起決定規則。創辦人在 Hacker News 說，會費為 5 到 20 美元，每人得到的用量相同；目前模型都由外部業者執行，合作社希望日後自己架設設備。有留言者質疑，這比直接向模型業者購買貴；創辦人回應，合作社沒有另外加價。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 3
+    },
+    {
+      "id": "pydantic/monty",
+      "name": "pydantic/monty",
+      "url": "https://github.com/pydantic/monty",
+      "language": "Rust",
+      "starsToday": 294,
+      "stars": 10211,
+      "summary": "Monty 是用 Rust 寫成的 Python 沙盒，給需要執行人工智慧所寫程式碼的開發者。沙盒像有圍欄的遊戲場，程式在裡面跑，碰不到外面的檔案、環境變數與網路，只能使用開發者交進去的功能。說明文件的例子是計算一條 230 大卡的巧克力能讓 10 瓦燈泡亮多久，答案是 26.7 小時；查熱量的動作在外面完成，沙盒只收到結果。專案表示，從已啟動的備用區取得一個新沙盒不到 1 毫秒，沙盒服務則約 1500 毫秒。它只支援一部分 Python 語法。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-26/pydantic/monty.svg",
+        "alt": "人工智慧寫的程式碼在 Monty 沙盒裡執行，看不到檔案、環境變數與網路，只能向外面的電腦請求開發者交進去的功能，並收到結果。",
+        "caption": "程式碼留在沙盒裡，只能使用開發者交進去的功能。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 4
+    },
+    {
+      "id": 51052363,
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "titleZh": "《華盛頓郵報》報導：太空人在平安夜出艙維修國際太空站",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "hnUrl": "https://news.ycombinator.com/item?id=51052363",
+      "score": 102,
+      "comments": 3,
+      "summary": "原文刊在《華盛頓郵報》，本站抓取時網站回傳錯誤，未能取得內文，以下依標題與 Hacker News 討論整理。標題寫，太空人在平安夜進行太空漫步，維修國際太空站。太空漫步是指太空人穿著太空衣，到太空船或太空站外面工作，像維修人員走到屋外修理房子。討論只有 3 則留言，談的是華盛頓的報紙為什麼報導太空新聞；有人認為，大城市的報紙本來就會報導全國與國際大事。標題與討論都沒有說明維修的是哪個部分、由誰執行，細節請以原文為準。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 4
+    }
+  ],
+  "humor": [
+    {
+      "src": "data/humor/2026-12-26/chocolate-bulb.svg",
+      "alt": "一個人問巧克力能讓燈泡亮多久，接著燈泡電線的巧克力回答 26.7 小時。",
+      "caption": "Monty 說明文件的例題：一條 230 大卡的巧克力，換算後能讓 10 瓦燈泡亮 26.7 小時。",
+      "relatedItemId": "pydantic/monty"
+    }
+  ]
+}

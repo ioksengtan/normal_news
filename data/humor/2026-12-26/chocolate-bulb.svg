@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 322">
+  <rect width="360" height="322" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; }
+    .sub { fill: #5e584e; font-size: 14px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .dash { fill: none; stroke: #5e584e; stroke-width: 2; stroke-dasharray: 6 4; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs><marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/></marker></defs>
+  <rect class="box" x="16" y="20" width="150" height="56" rx="10"/>
+  <text x="91" y="54" text-anchor="middle">能亮多久？</text>
+  <path class="plain" d="M80,76 L76,116"/>
+  <rect class="box" x="194" y="20" width="150" height="56" rx="10"/>
+  <text x="269" y="54" text-anchor="middle">26.7 小時</text>
+  <path class="plain" d="M280,76 L284,152"/>
+  <circle cx="72" cy="148" r="29" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/><circle cx="63" cy="145" r="3" fill="#1c1915"/><circle cx="81" cy="145" r="3" fill="#1c1915"/><path class="plain" d="M64,160 L80,160"/>
+  <rect class="box" x="46" y="177" width="52" height="88"/>
+  <rect x="244" y="156" width="80" height="109" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/><path class="plain" d="M284,156 L284,176 M284,212 L284,265 M244,212 L324,212 M244,238 L324,238"/><circle cx="273" cy="188" r="3" fill="#1c1915"/><circle cx="295" cy="188" r="3" fill="#1c1915"/><path class="plain" d="M275,198 Q284,206 293,198"/>
+  <circle cx="172" cy="168" r="24" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/><path class="plain" d="M163,172 L168,162 L176,162 L181,172 M172,130 L172,138 M138,146 L146,151 M206,146 L198,151"/><rect class="box" x="162" y="191" width="20" height="16"/><path class="plain" d="M172,207 L172,240 L244,240"/>
+  <path class="plain" d="M20,265 L340,265"/>
+  <text x="180" y="299" text-anchor="middle" class="sub">一條巧克力，一顆 10 瓦的燈泡</text>
+</svg>
