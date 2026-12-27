@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 364">
+  <rect width="360" height="364" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; text-anchor: middle; }
+    .sub { fill: #5e584e; font-size: 14px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs><marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/></marker></defs>
+  <rect class="box" x="40" y="16" width="280" height="62"/><text x="180" y="43">瀏覽器打開網站</text><text x="180" y="66" class="sub">由人或代理程式操作</text>
+  <path class="ln" d="M180,78 L180,104"/>
+  <rect class="box" x="40" y="106" width="280" height="62"/><text x="180" y="133">記下網路往來</text><text x="180" y="156" class="sub">網站向伺服器要了哪些資料</text>
+  <path class="ln" d="M180,168 L180,194"/>
+  <rect class="box" x="40" y="196" width="280" height="62"/><text x="180" y="223">模型閱讀紀錄</text><text x="180" y="246" class="sub">找出網站實際使用的窗口</text>
+  <path class="ln" d="M180,258 L180,284"/>
+  <rect class="box" x="40" y="286" width="280" height="62"/><text x="180" y="313">寫出用戶端程式</text><text x="180" y="336" class="sub">之後由程式直接取資料</text>
+</svg>
