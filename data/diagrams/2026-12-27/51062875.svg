@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 290">
+  <rect width="360" height="290" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; text-anchor: middle; }
+    .sub { fill: #5e584e; font-size: 14px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs><marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/></marker></defs>
+  <text x="180" y="32">小型開放模型落後多久？</text>
+  <text x="20" y="72" style="text-anchor:start">整體能力（平均）</text>
+  <rect x="20" y="84" width="95.19999999999999" height="26" fill="#5e584e" stroke="#1c1915" stroke-width="2"/><text x="125.19999999999999" y="103" style="text-anchor:start">11.2 個月</text>
+  <text x="20" y="142" style="text-anchor:start">代理式寫程式、理工推理</text>
+  <rect x="20" y="154" width="51" height="26" fill="#5e584e" stroke="#1c1915" stroke-width="2"/><text x="81" y="173" style="text-anchor:start">約 5 至 7 個月</text>
+  <text x="20" y="212" style="text-anchor:start">不連網回答事實</text>
+  <rect x="20" y="224" width="238" height="26" fill="#5e584e" stroke="#1c1915" stroke-width="2"/><text x="139" y="243" style="fill:#fffdf8">約 28 個月</text>
+  <text x="180" y="276" class="sub">資料：Epoch AI，2026 年 12 月 21 日</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300">
+  <rect width="360" height="300" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; text-anchor: middle; }
+    .sub { fill: #5e584e; font-size: 14px; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs><marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/></marker></defs>
+  <rect class="box" x="14" y="18" width="156" height="54" rx="10"/><text x="92" y="51">要試試我做的嗎？</text><path class="plain" d="M92,72 L92,104"/>
+  <rect class="box" x="190" y="18" width="156" height="54" rx="10"/><text x="268" y="51">我也正在做一個</text><path class="plain" d="M268,72 L268,104"/>
+  <circle cx="92" cy="140" r="27" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/><circle cx="83" cy="137" r="3" fill="#1c1915"/><circle cx="101" cy="137" r="3" fill="#1c1915"/><path class="plain" d="M84,151 L100,151"/>
+  <rect class="box" x="66" y="167" width="52" height="82"/>
+  <rect class="box" x="50" y="190" width="84" height="38"/><text x="92" y="215">軟體</text>
+  <circle cx="268" cy="140" r="27" fill="#fffdf8" stroke="#1c1915" stroke-width="2"/><circle cx="259" cy="137" r="3" fill="#1c1915"/><circle cx="277" cy="137" r="3" fill="#1c1915"/><path class="plain" d="M260,151 L276,151"/>
+  <rect class="box" x="242" y="167" width="52" height="82"/>
+  <rect class="box" x="226" y="190" width="84" height="38"/><text x="268" y="215">軟體</text>
+  <path class="plain" d="M20,249 L340,249"/><text x="180" y="280" class="sub">兩個人，兩套軟體</text>
+</svg>

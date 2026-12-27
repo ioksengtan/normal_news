@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-27",
+  "issueNumber": 83,
+  "timezone": "Asia/Taipei",
+  "publishedAt": "2026-12-27T07:00:00+08:00",
+  "fetchedAt": "2026-12-27T00:31:43.289Z",
+  "sources": {
+    "github": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "hackernews": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "producthunt": {
+      "status": "failed",
+      "fallback": false,
+      "error": "沒有環境變數 PRODUCT_HUNT_TOKEN"
+    }
+  },
+  "items": [
+    {
+      "id": "0x0funky/agent-sprite-forge",
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "language": "Python",
+      "starsToday": 512,
+      "stars": 8034,
+      "summary": "Agent Sprite Forge 是一組給程式代理使用的技能，協助製作 2D 遊戲的人產生角色、動作與地圖。程式代理像聽文字指令做事的助手，技能則像交給它的工作手冊。使用者先同意一張角色圖，影片模型再為每個動作產生短片，最後由程式工具去背、對齊並調整時間，整理成遊戲能用的圖。1.0 版還能做出可在瀏覽器遊玩的頭目戰、橫向捲軸關卡與俯視地圖。專案說明，新的遊戲功能只在一台 Windows 電腦上試過，尚未在手機、macOS 或 Linux 測試。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-27/0x0funky/agent-sprite-forge.svg",
+        "alt": "一張角色圖經使用者同意後，產生各動作的短片，再由程式工具整理成遊戲用的動作圖。",
+        "caption": "先確定一張角色圖，再做短片，最後整理成遊戲用的動作圖。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 0
+    },
+    {
+      "id": 51062875,
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "titleZh": "Epoch AI：筆電能跑的開放模型，平均晚 11.2 個月追上前沿模型",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "hnUrl": "https://news.ycombinator.com/item?id=51062875",
+      "score": 736,
+      "comments": 310,
+      "summary": "研究機構 Epoch AI 比較 2024 年 1 月以來的人工智慧模型。它計算，能放進 48GB 記憶體 MacBook Pro 的開放權重模型，平均晚 11.2 個月達到前沿模型的能力。開放權重是指公開模型的內部數值，像公開一台機器的調校設定，讓人能在自己的電腦上執行。不同能力的差距不一樣：代理式寫程式與理工推理約落後 5 至 7 個月，不連網回答事實約落後 28 個月。Epoch AI 也說，差距從 2024 年 1 月的 6.3 個月，增加到 2026 年 12 月的 16.2 個月。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-27/51062875.svg",
+        "alt": "長條圖比較小型開放模型的落後時間：整體平均 11.2 個月，代理式寫程式與理工推理約 5 至 7 個月，不連網回答事實約 28 個月。",
+        "caption": "不同能力的落後時間不同；中間一條以 6 個月的長度繪製。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 0
+    },
+    {
+      "id": "google/or-tools",
+      "name": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "language": "C++",
+      "starsToday": 207,
+      "stars": 15308,
+      "summary": "OR-Tools 是 Google 的開源軟體套件，給需要解決「組合最佳化」問題的開發者使用。這類問題要從很多種安排裡找出合適的一種，例如送貨車該先去哪一站，或怎樣把大小不同的物品裝進箱子。套件提供多種求解器，也就是依照條件計算答案的程式，可處理限制條件、線性規劃、車輛路線、裝箱與網路流量等問題。它以 C++ 寫成，也能從 Python、C# 與 Java 使用，並在 Linux、macOS 與 Windows 上測試過。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 1
+    },
+    {
+      "id": 51066798,
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "titleZh": "研究者在 Qwen3-32B 中找到 56 個與緩衝區溢位判斷有關的神經元",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "hnUrl": "https://news.ycombinator.com/item?id=51066798",
+      "score": 105,
+      "comments": 20,
+      "summary": "作者 bweights 在 LessWrong 發表實驗，研究 Qwen3-32B 模型怎樣判斷「緩衝區溢位」。這種程式錯誤像把太多水倒進小杯子，資料會超出預留的空間。作者比較一對對只差一小處的 C 程式，找出 56 個相關的神經元，也就是模型裡負責計算的小單位。關掉它們後，在抽樣程式中，有錯與沒錯版本的判斷差距減少約三分之二；隨機關掉同樣數量則幾乎沒有影響。作者說，實驗只用一個模型與簡短的合成程式，在真實程式碼上沒有看到這種訊號。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 1
+    },
+    {
+      "id": "kalil0321/reverse-api-engineer",
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "language": "Python",
+      "starsToday": 1380,
+      "stars": 12884,
+      "summary": "Reverse API Engineer 給想用程式取得網站資料的開發者使用。使用者提供網站與目標，由自己或代理程式操作瀏覽器；工具記下網站與伺服器的往來，再請模型寫出用戶端程式。這像先看客人怎麼向櫃檯點餐，再照同樣的方式寫一張點餐單。這種讓程式互相溝通的窗口叫應用程式介面（API）。成品可用 Python、JavaScript、Go 等 10 種語言。說明文件提醒，手動模式的錄製檔會包含該視窗所到網站的 Cookie 與權杖，也就是可用來辨認登入身分的資料。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-27/kalil0321/reverse-api-engineer.svg",
+        "alt": "瀏覽器打開網站後，工具記下網路往來，模型閱讀紀錄，再寫出用戶端程式。",
+        "caption": "先記下網站怎麼取得資料，再寫成程式。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 2
+    },
+    {
+      "id": 51066416,
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "titleZh": "UK Pirate Radio：收錄 1,400 個英國地下電台的線上檔案庫",
+      "url": "https://ukpirateradio.co.uk/",
+      "hnUrl": "https://news.ycombinator.com/item?id=51066416",
+      "score": 116,
+      "comments": 35,
+      "summary": "UK Pirate Radio 是愛好者經營的線上檔案庫，整理英國的地下電台，也就是未取得執照就播音的電台。網站列出 1,400 個電台，從 1964 年在船上播音的 Radio Caroline，到今天仍斷續出現在調頻（FM）上的電台。它像一本可以聽的老相簿，讀者能依年代、地區或音樂類型查找，再循線找到當年聽眾錄下的節目。網站也介紹發射設備，並徵集錄音、照片與回憶。有些電台留下數百卷錄音，有些只剩名稱與聽眾筆記中的一行紀錄。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 2
+    },
+    {
+      "id": "anthropics/claude-code-action",
+      "name": "anthropics/claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "language": "TypeScript",
+      "starsToday": 253,
+      "stars": 11015,
+      "summary": "Claude Code Action 讓開發團隊在 GitHub 上使用 Anthropic 的程式代理 Claude Code。程式代理像一位聽文字指令做事的助手。團隊成員可以在留言中標記 @claude 提問，請它檢查別人提出的程式修改，或直接修正與新增功能；也能設定定期維護、問題分類等自動工作。它在團隊自己的 GitHub 執行環境中運作，模型請求則送往團隊選擇的服務商，包括 Anthropic、Amazon Bedrock、Google Vertex AI 與 Microsoft Foundry。安裝 GitHub 應用程式與加入密鑰，需要儲存庫管理員權限。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 3
+    },
+    {
+      "id": 51055663,
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "titleZh": "密西根大學醫學中心：移除放射性金屬的藥丸完成首次人體試驗",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "hnUrl": "https://news.ycombinator.com/item?id=51055663",
+      "score": 240,
+      "comments": 57,
+      "summary": "原文刊在密西根大學醫學中心網站，該網站的 robots.txt 無法讀取，本站依規範不抓內文，以下依標題與 Hacker News 討論整理。標題寫，一款用來移除放射性金屬的藥丸，在首次人體試驗中耐受性良好，也就是受試者大致能承受用藥。留言者談到螯合劑，這類藥物像夾子，會抓住體內的金屬，幫助排出。有留言者轉述，人體試驗看的是安全劑量，移除放射性金屬的效果目前只在動物身上測試過。也有人指出，它針對錒系元素，不包含其他核分裂產物。細節請以原文為準。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 3
+    },
+    {
+      "id": "thesysdev/openui",
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "language": "TypeScript",
+      "starsToday": 938,
+      "stars": 26785,
+      "summary": "OpenUI 是開源的介面產生框架，給製作聊天助手等應用程式的開發者使用。它讓語言模型除了回覆文字，也能產生圖表、表單與表格。開發者先決定可用的元件，模型再從中挑選組合，就像只用盒子裡現有的積木拼出畫面；內容還在產生時，畫面就會逐步顯示。它支援 React、Vue、Svelte、Angular 等框架，也能在 Slack、Discord、Telegram 等通訊平台送出互動訊息。專案表示，它的專用語言比常見資料格式 JSON 最多少用 67% 的詞元，詞元是模型處理文字的小單位。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 4
+    },
+    {
+      "id": 51061881,
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "titleZh": "Hacker News 討論：大家都在做軟體，卻沒有人使用",
+      "url": null,
+      "hnUrl": "https://news.ycombinator.com/item?id=51061881",
+      "score": 1221,
+      "comments": 895,
+      "summary": "使用者 thelamer 在 Hacker News 發文說，每天都有數千個用心製作的軟體專案推出，卻幾乎沒有人安裝使用，因為原本的使用者也忙著做自己的工具。這像市集裡人人都在擺攤，逛攤位的人卻變少了。發文者建議，由較大的組織訂出任務，讓大家選擇要把人工智慧的用量投入哪一項。留言看法不同：有人說，為自己做工具本身就有樂趣；也有人說，寫程式變容易後，確認別人是否需要、讓人知道這個產品，仍然要花工夫。以上都是個人看法。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 4
+    }
+  ],
+  "humor": [
+    {
+      "src": "data/humor/2026-12-27/everyone-building.svg",
+      "alt": "兩個人各拿著自己做的軟體，一人問要不要試試，另一人回答自己也正在做一個。",
+      "caption": "發文者說，原本的使用者也忙著做自己的工具。",
+      "relatedItemId": "51061881"
+    }
+  ]
+}
