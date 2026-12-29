@@ -419,6 +419,11 @@
       "date": "2026-12-28",
       "issueNumber": 84,
       "path": "data/issues/2026-12-28.json"
+    },
+    {
+      "date": "2026-12-29",
+      "issueNumber": 85,
+      "path": "data/issues/2026-12-29.json"
     }
   ]
 }
