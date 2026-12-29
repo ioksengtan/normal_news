@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-29",
+  "issueNumber": 85,
+  "timezone": "Asia/Taipei",
+  "publishedAt": "2026-12-29T07:00:00+08:00",
+  "fetchedAt": "2026-12-29T00:32:08.819Z",
+  "sources": {
+    "github": {
+      "status": "ok",
+      "fallback": true,
+      "error": null
+    },
+    "hackernews": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "producthunt": {
+      "status": "failed",
+      "fallback": false,
+      "error": "沒有環境變數 PRODUCT_HUNT_TOKEN"
+    }
+  },
+  "items": [
+    {
+      "id": "fursonek/smooth",
+      "name": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "language": "Rust",
+      "starsToday": null,
+      "stars": 10632,
+      "summary": "Smooth 是給 Windows 11 使用者的開源桌面工具，用程式語言 Rust 寫成，取代工作列、開始選單、Alt+Tab 視窗切換與快速設定。畫面上的浮動列分成一塊塊小島，分別顯示天氣、記憶體或網路等資訊；中間的膠囊會顯示正在播放的音樂、計時器與通知。隱藏原本的工作列之前，它會先記下原來的樣子，另有一個小程序在旁等候，像舞台邊的替補，主程式結束或當機時就把工作列放回去。目前是 0.6 早期版本，說明文件表示只在一個 Windows 組建版本上執行過，程式檔也沒有簽章。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-29/fursonek/smooth.svg",
+        "alt": "Smooth 先記下原本的工作列再隱藏它；主程式結束或當機時，另一個小程序把工作列放回去。",
+        "caption": "先記下、再隱藏；主程式停了，由小程序放回工作列。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 0
+    },
+    {
+      "id": 51093837,
+      "title": "Time to DeClaude",
+      "titleZh": "DeClaude 網站：號召停用 Claude，並整理相關消息與替代工具",
+      "url": "https://de-claude.net/",
+      "hnUrl": "https://news.ycombinator.com/item?id=51093837",
+      "score": 999,
+      "comments": 214,
+      "summary": "DeClaude 自稱是獨立的社群追蹤網站，號召使用者取消 Claude 訂閱、改用其他工具，與開發 Claude 的 Anthropic 無關。網站像一面公布欄，收集帳號停用、政策變動與替代工具的消息，並註明摘要由人工智慧協助撰寫。它提到，Anthropic 在 12 月 18 日宣布，下一版 Opus 會限制協助「預訓練」研究，也就是訓練語言模型的第一個階段。網站也說，公開貼文與自願投票無法得知實際有多少人取消訂閱。Hacker News 上有人質疑網站內容本身就是用人工智慧產生的。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 0
+    },
+    {
+      "id": "yetone/alma",
+      "name": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "language": "Go",
+      "starsToday": null,
+      "stars": 7675,
+      "summary": "Alma 是管理程式代理的開源工具，給同時使用多個代理寫程式的人。程式代理像聽文字指令做事的助手；Alma 則像一張總機台，把 Claude Code、Codex 與 pi 的每個代理各顯示成一段對話，標出哪一個正在等人回覆，使用者可以在電腦或手機上回答。它也是終端工具 herdr 的圖形介面，並有自己的代理，可連接多家公司的模型，附內建瀏覽器與存在本機的記憶。支援 macOS、Windows、Linux、iPhone 與 Android，其中 iPhone 版仍在測試。手機與電腦之間的連線經過端對端加密的中繼伺服器。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 1
+    },
+    {
+      "id": 51093501,
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "titleZh": "Linux man-pages 因缺乏經費停止維護",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "hnUrl": "https://news.ycombinator.com/item?id=51093501",
+      "score": 538,
+      "comments": 250,
+      "summary": "原文是 LWN 網站收錄的郵件，該網站的 robots.txt 禁止抓取這個頁面，以下依標題與 Hacker News 討論整理。標題指出，Linux man-pages 因缺乏經費而不再維護。這個專案像 Linux 的使用說明書，記錄系統核心與基礎程式庫 glibc 提供給程式使用的功能。留言者 htfy96 統計，2026 年修改說明頁的 682 次提交中，維護者 Alejandro 占 397 次，約 58%。有人主張改由人工智慧撰寫，也有人反對，認為說明書要寫的是作者承諾的行為，不只是程式現在的做法。細節請以原文為準。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 1
+    },
+    {
+      "id": "anomalyco/bloodshot",
+      "name": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "language": "C",
+      "starsToday": null,
+      "stars": 5903,
+      "summary": "Bloodshot 是用程式碼製作影片的開源工具，給想用寫程式代替操作多套剪輯軟體的人。它以程式語言 Blood 寫成，把 3D 建模、光線計算、流體與煙火模擬、動態文字、剪接及混音放在同一份程式裡，像用一張寫得很細的食譜做菜，照著做，每次都得到同樣的畫面與聲音。每一格畫面可以獨立計算，因此能分給多台電腦處理。專案說明，每部影片會編譯成約 5MB 的執行檔。目前是 0.1.0 早期版本，1.0 之前的改版不保證與舊版相容。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 2
+    },
+    {
+      "id": 51093851,
+      "title": "Check if Claude's trojan ran on your device",
+      "titleZh": "檢查工具：查看 Claude 桌面版的裝置檢查是否在電腦上執行過",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "hnUrl": "https://news.ycombinator.com/item?id=51093851",
+      "score": 568,
+      "comments": 177,
+      "summary": "開發者 Rokas 公開一個 Python 程式，讓使用者查看 Claude 桌面版的裝置檢查模組 Umber Finch 是否在自己的電腦上執行過。它像翻閱訪客登記簿，只讀取應用程式留下的紀錄，不連網路。說明文件指出，這個加密模組出現在 12 月 15 日至 28 日的版本，能收集電腦的資訊，20.3155.2 版已移除。文件轉述 Anthropic 一名工程師的說法：這是針對部分帳號的測試，用來找出大量註冊與轉售帳號的行為，不讀取對話，現已關閉。作者提醒，沒找到紀錄不代表沒有執行過，程式也還沒在 Windows 與 Linux 上試過。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 2
+    },
+    {
+      "id": "context-dot-dev/blood-browser",
+      "name": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "language": "JavaScript",
+      "starsToday": null,
+      "stars": 4258,
+      "summary": "Blood Browser 是給程式使用的開源瀏覽器，沒有視窗畫面，適合需要自動讀取或操作網頁的開發者。它像一位只交書面報告的讀者，打開網頁、執行其中的程式後，交回文字、連結、截圖或 PDF。它不以 Chromium 為基礎，整個程式是一個 26MB 的檔案，也能沿用 Playwright、Puppeteer 與 Selenium 的腳本。專案表示，在自己的測試中讀取 933 個網頁用了 29MB 記憶體，無視窗的 Chromium 用了 1,011MB；同時說明差距在內容少的網頁最大，在複雜網站會縮小，有些項目是 Chrome 較快。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-29/context-dot-dev/blood-browser.svg",
+        "alt": "長條圖：讀取 933 個網頁，Blood Browser 用 29MB 記憶體，無視窗的 Chromium 用 1,011MB。",
+        "caption": "專案自己的測試：讀取 933 頁所用的記憶體。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 3
+    },
+    {
+      "id": 51095595,
+      "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
+      "titleZh": "Peter Vijeh 分析：美軍攻擊古巴前，預測市場的新帳號占比升至 32.5%",
+      "url": "https://www.petervijeh.com/projects/cuba-strike",
+      "hnUrl": "https://news.ycombinator.com/item?id=51095595",
+      "score": 99,
+      "comments": 29,
+      "summary": "Peter Vijeh 分析預測市場 Polymarket 的公開交易資料。預測市場讓人用錢押注事件會不會發生，價格像大家一起估出的機率。美國總統川普在美東時間 12 月 28 日凌晨 2 時 08 分宣布攻擊哈瓦那附近目標；他統計，在此之前的 24 小時，買「會發生」的 40 個帳號中有 13 個是新帳號，占 32.5%，前兩天則是 11.0%。這 13 個帳號共投入 6,469 美元。作者說明，新帳號本來就偏好低價的選項，這些資料無法得知交易者是誰，也不能證明有內線交易。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-29/51095595.svg",
+        "alt": "長條圖：買「會發生」的帳號中，新帳號的占比在前兩天是 11.0%，最後 24 小時是 32.5%。",
+        "caption": "新帳號占比上升，但作者說這不能證明有內線交易。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 3
+    },
+    {
+      "id": "LiteLoaderCC/LiteloaderCC",
+      "name": "LiteLoaderCC/LiteloaderCC",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "language": "JavaScript",
+      "starsToday": null,
+      "stars": 2469,
+      "summary": "LiteLoaderCC 是替 Claude 桌面版加裝外掛的開源框架，由帳號遭停用的一位使用者製作，與 Anthropic 無關。外掛像替書桌加裝的抽屜，可以各自增減。內建的 Anti Check 會列出裝置檢查項目與本機的數值，另有外掛可查看桌面版送出的網路請求；首次啟動時，它會關閉 Claude Code 的使用統計與錯誤報告，自動更新也會隨之停用。說明文件提醒，安裝器會修改本機的應用程式檔案，外掛擁有主程序權限，而修改回報內容可能違反服務條款，專案不保證帳號不被停用。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 4
+    },
+    {
+      "id": 51093899,
+      "title": "Fraude – Anthropic Wall of Shame",
+      "titleZh": "Fraude 網站：收集對 Anthropic 的批評與紀錄",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "hnUrl": "https://news.ycombinator.com/item?id=51093899",
+      "score": 313,
+      "comments": 63,
+      "summary": "Fraude 是一個收集 Anthropic 爭議紀錄的網站，名稱與該公司的產品 Claude 相近。網站標示不同意人工智慧讀取與資料探勘，本站因此不採用內文，以下依標題與 Hacker News 討論整理。留言中，有人批評 Anthropic 以安全為由，把模型的能力留給自己；有人說，模型常拒絕自己的要求，因此已取消訂閱。也有人質疑這個網站過不久就會停擺，或認為其他人工智慧公司也該有同樣的紀錄，才能比較。這些像意見箱裡的紙條，都是留言者的個人看法，本站沒有查證。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 4
+    }
+  ],
+  "humor": [
+    {
+      "src": "data/humor/2026-12-29/taskbar-understudy.svg",
+      "alt": "一個小程序坐在舞台邊的椅子上，抱著工作列等候上場。",
+      "caption": "小程序在旁等候，主程式一停，就把工作列放回去。",
+      "relatedItemId": "fursonek/smooth"
+    }
+  ]
+}

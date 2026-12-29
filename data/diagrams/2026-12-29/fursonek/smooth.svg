@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 364">
+  <rect width="360" height="364" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; text-anchor: middle; }
+    .sub { fill: #5e584e; font-size: 14px; }
+    .l { text-anchor: start; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .bar { fill: #5e584e; stroke: #1c1915; stroke-width: 2; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs><marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/></marker></defs>
+  <rect class="box" x="30" y="16" width="300" height="62"/><text x="180" y="43">記下原本的工作列</text><text x="180" y="66" class="sub">隱藏之前先做</text>
+  <path class="ln" d="M180,78 L180,104"/>
+  <rect class="box" x="30" y="106" width="300" height="62"/><text x="180" y="133">換上 Smooth 的浮動列</text><text x="180" y="156" class="sub">小程序在旁等候</text>
+  <path class="ln" d="M180,168 L180,194"/>
+  <rect class="box" x="30" y="196" width="300" height="62"/><text x="180" y="223">主程式結束或當機</text><text x="180" y="246" class="sub">浮動列不見了</text>
+  <path class="ln" d="M180,258 L180,284"/>
+  <rect class="box" x="30" y="286" width="300" height="62"/><text x="180" y="313">小程序放回工作列</text><text x="180" y="336" class="sub">恢復原來的樣子</text>
+</svg>

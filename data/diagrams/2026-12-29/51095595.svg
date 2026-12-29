@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 222">
+  <rect width="360" height="222" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; text-anchor: middle; }
+    .sub { fill: #5e584e; font-size: 14px; }
+    .l { text-anchor: start; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .bar { fill: #5e584e; stroke: #1c1915; stroke-width: 2; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs><marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/></marker></defs>
+  <text x="180" y="30">買「會發生」的人裡，新帳號占比</text>
+  <text x="20" y="68" class="l">前兩天</text><rect class="bar" x="20" y="76" width="78" height="24"/><text x="108" y="94" class="l">11.0%</text>
+  <text x="20" y="134" class="l">宣布前 24 小時</text><rect class="bar" x="20" y="142" width="230" height="24"/><text x="260" y="160" class="l">32.5%</text>
+  <text x="180" y="204" class="sub">40 個帳號中有 13 個是新帳號</text>
+</svg>
