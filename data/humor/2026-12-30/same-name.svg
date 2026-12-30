@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300">
+  <rect width="360" height="300" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; text-anchor: middle; }
+    .sub { fill: #5e584e; font-size: 14px; }
+    .l { text-anchor: start; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .bar { fill: #5e584e; stroke: #1c1915; stroke-width: 2; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs><marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/></marker></defs>
+  <path class="plain" d="M20,226 L340,226"/>
+  <rect class="box" x="14" y="24" width="156" height="58"/><text x="92" y="59">我做了滑降遊戲。</text>
+  <path class="plain" d="M92,82 L92,108"/>
+  <rect class="box" x="190" y="24" width="156" height="58"/><text x="268" y="59">我也是。</text>
+  <path class="plain" d="M268,82 L268,108"/>
+  <circle class="box" cx="92" cy="138" r="24"/><circle cx="84" cy="135" r="2.5" fill="#1c1915"/><circle cx="100" cy="135" r="2.5" fill="#1c1915"/><path class="plain" d="M86,148 L98,148"/>
+  <rect class="box" x="70" y="162" width="44" height="64"/>
+  <rect class="box" x="42" y="176" width="100" height="32"/><text x="92" y="198">Fall Line</text>
+  <circle class="box" cx="268" cy="138" r="24"/><circle cx="260" cy="135" r="2.5" fill="#1c1915"/><circle cx="276" cy="135" r="2.5" fill="#1c1915"/><path class="plain" d="M262,148 L274,148"/>
+  <rect class="box" x="246" y="162" width="44" height="64"/>
+  <rect class="box" x="218" y="176" width="100" height="32"/><text x="268" y="198">Fall Line</text>
+  <text x="180" y="258">兩款遊戲，同一個名字</text>
+  <text x="180" y="282" class="sub">都叫 Fall Line</text>
+</svg>
