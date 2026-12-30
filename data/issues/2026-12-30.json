@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-30",
+  "issueNumber": 86,
+  "timezone": "Asia/Taipei",
+  "publishedAt": "2026-12-30T07:00:00+08:00",
+  "fetchedAt": "2026-12-30T00:31:52.214Z",
+  "sources": {
+    "github": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "hackernews": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "producthunt": {
+      "status": "failed",
+      "fallback": false,
+      "error": "沒有環境變數 PRODUCT_HUNT_TOKEN"
+    }
+  },
+  "items": [
+    {
+      "id": "BitterSecurity/Decepticon",
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "language": "Python",
+      "starsToday": 2508,
+      "stars": 30388,
+      "summary": "Decepticon 是給資安人員用的開源工具，由人工智慧代理扮演「紅隊」。紅隊像消防演習裡的出題者，在取得同意後模擬攻擊，找出防守的漏洞。每次行動都要先由操作者核准目標與交戰規則，再由 16 個各有分工的代理偵察、嘗試入侵；指令都在隔離的 Kali Linux 環境裡執行。專案表示，它在 XBOW 測試的 104 題中通過 102 題，測試用的是專案自己帳號下的題庫版本。目前可安裝的是終端機版本，桌面版尚未推出，程式也正改用程式語言 Rust 重寫。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-30/BitterSecurity/Decepticon.svg",
+        "alt": "操作者先核准目標與規則，16 個代理分工，在隔離環境裡執行指令，找出防守的漏洞。",
+        "caption": "先核准目標與規則，代理才開始模擬攻擊。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 0
+    },
+    {
+      "id": 51109070,
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "titleZh": "Wakefield 公布 glibc 漏洞：一般使用者不用密碼就能取得最高權限",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "hnUrl": "https://news.ycombinator.com/item?id=51109070",
+      "score": 629,
+      "comments": 230,
+      "summary": "資安公司 Wakefield 公布 Linux 基礎程式庫 glibc 的漏洞，編號 CVE-2026-136270。已經能在電腦上執行程式的一般使用者，不用密碼就能取得最高權限，像住戶拿到整棟大樓的總鑰匙。問題出在高權限程式沒有擋下一項指定文字編碼的設定，源頭是 1999 年的程式碼；目前的攻擊方法還需要 2020 年的兩項修改。Wakefield 在 Debian、Ubuntu、RHEL、Fedora、Amazon Linux 與 Arch 等系統上重現成功，Alpine 不受影響。修補程式已在 12 月 8 日釋出，該公司建議透過系統的套件管理工具更新 glibc。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-30/51109070.svg",
+        "alt": "使用者指定文字編碼，高權限程式沒有擋下，因此不用密碼就取得最高權限；12 月 8 日已釋出修補。",
+        "caption": "一項沒擋下的設定，讓一般使用者取得最高權限；修補已釋出。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 0
+    },
+    {
+      "id": "Thysrael/Horizon",
+      "name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "language": "Python",
+      "starsToday": 1197,
+      "stars": 23769,
+      "summary": "Horizon 是自動整理每日新聞的開源工具，給需要追蹤很多消息來源的人。它像一位私人剪報員，從 Hacker News、Reddit、GitHub、Telegram 與網站訂閱等來源收集內容，由人工智慧依使用者訂的標準打 0 到 10 分，留下過門檻的項目，再合併重複的報導。留下的項目會加上摘要、背景與社群討論，整理成多種語言的簡報，可存成檔案、發布成網頁，或寄到電子郵件與微信。使用者可以替科技新聞、財經新聞等不同內容設定不同的評分標準與寫法，不需要改程式。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-30/Thysrael/Horizon.svg",
+        "alt": "Horizon 從各種來源收集內容，打 0 到 10 分，留下過門檻的項目並合併重複，最後整理成每日簡報。",
+        "caption": "收集、打分、合併重複，再整理成簡報。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 1
+    },
+    {
+      "id": 51109767,
+      "title": "Ask HN: Best short but information dense books?",
+      "titleZh": "問 Hacker News：有哪些篇幅短、資訊量大的好書？",
+      "url": null,
+      "hnUrl": "https://news.ycombinator.com/item?id=51109767",
+      "score": 232,
+      "comments": 196,
+      "summary": "一位 Hacker News 使用者徵求篇幅短、內容密集，又不只是教科書的書，並舉例《The Machinery of Life》用約 150 頁和許多圖說明細胞如何運作。這類書像濃縮果汁，量少料多。留言者推薦牛津大學的「A Very Short Introduction」系列、介紹 C 語言的《The C Programming Language》、薛丁格談生命與物理的《What is Life?》，以及哲學家蒯因（W. V. Quine）102 頁的《Pursuit of Truth》。也有人推薦較長的書，例如用 370 頁解說圖靈 36 頁論文的《The Annotated Turing》。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 1
+    },
+    {
+      "id": "thisnick/agent-wechat",
+      "name": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "language": "Rust",
+      "starsToday": 1877,
+      "stars": 5120,
+      "summary": "Agent WeChat 是開源的微信用戶端，不必執行官方程式，就能在電腦、終端機或透過應用程式介面（API）使用微信。應用程式介面像餐廳的點餐窗口，讓其他程式照固定格式提出要求，因此人工智慧代理也能收發訊息。它以程式語言 Rust 寫成，直接與微信的伺服器溝通，支援群組、圖片、語音與視訊通話、朋友圈及轉帳等功能。說明文件指出，這是獨立專案，並非騰訊製作或認可；微信的使用條款仍然適用，使用非官方用戶端的帳號可能受到限制。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 2
+    },
+    {
+      "id": 51111927,
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "titleZh": "資安新聞網站 KrebsOnSecurity 成立 17 週年，回顧 2026 年報導",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "hnUrl": "https://news.ycombinator.com/item?id=51111927",
+      "score": 48,
+      "comments": 0,
+      "summary": "資安新聞網站 KrebsOnSecurity 在 12 月 29 日滿 17 週年，發文回顧今年的報導。其中一項是 Kimwolf 殭屍網路，也就是一大群遭人遙控的連網裝置，像被別人拿走遙控器的家電；文章說它擴散到數百萬台裝置，一名嫌疑人已在 5 月被捕。文章也提到，身分驗證公司 IDScan.net 遭入侵，美國與加拿大超過 1.53 億份駕照掃描檔被竊。作者另外指出，人工智慧協助找出許多軟體漏洞，微軟下半年平均每月釋出近 1,000 個修補程式，過去每月是幾十個。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 2
+    },
+    {
+      "id": "shinyobjectz/raea",
+      "name": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "language": "TypeScript",
+      "starsToday": 295,
+      "stars": 7768,
+      "summary": "raea 是讓人工智慧製作影片、動態圖像、3D 場景與遊戲的工具。使用者在對話中說明想要的內容，由自己選用的模型寫成 React 與 TypeScript 程式碼，再由電腦的顯示晶片算出畫面，像導演口述、助手照著寫好的分鏡表拍攝。成品可以在時間軸上手動修剪，也能留下註記交回修改。支援 macOS、Windows 與 Linux，程式與繪圖引擎免費，雲端儲存等功能另外收費。專案說明，目前版本還不穩定，Linux 與 Windows 版尤其如此；授權條款不允許拿它製作與 raea 競爭的產品。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 3
+    },
+    {
+      "id": 51104011,
+      "title": "Unauthorized exfiltration from a testing environment",
+      "titleZh": "Google 公布測試環境遭入侵，兩款 Gemini 模型的程式碼被複製",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "hnUrl": "https://news.ycombinator.com/item?id=51104011",
+      "score": 1496,
+      "comments": 744,
+      "summary": "Google 表示，一個存放 Gemini 模型的獨立雲端測試環境在 12 月 24 日與 25 日遭到入侵。攻擊者利用與一名員工登入憑證有關的漏洞，複製了 Gemini 4 Hydrogen 與 Gemini 4 Carbon 兩款模型部分版本的程式碼。登入憑證像員工的門禁卡，用來證明身分。Google 說已封鎖攻擊者的存取，沒有跡象顯示模型遭竄改、有內部人員參與，或客戶、使用者與訓練資料遭存取，也沒有發現尚未推出的模型被存取。公司正與執法單位調查攻擊者的身分，公告沒有說明被複製的資料量。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 3
+    },
+    {
+      "id": "infiniflow/ragflow",
+      "name": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "language": "Go",
+      "starsToday": 280,
+      "stars": 96665,
+      "summary": "RAGFlow 是開源的「檢索增強生成」（RAG）引擎，給想讓語言模型依自家文件回答問題的開發者與企業。檢索增強生成像開書考試，模型先翻找資料，再根據找到的段落作答。它能讀取 Word、簡報、試算表、PDF 與掃描檔等，把內容切成小段，並在答案旁附上可以追查的出處。遇到複雜問題時，它會拆成幾個步驟，多次查找並核對證據，使用者可以選擇四種思考深度。1.0.0 版在 2026 年 11 月 6 日推出，可以自行架設，也有雲端服務。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 4
+    },
+    {
+      "id": 51110905,
+      "title": "Why is everyone making the same game?",
+      "titleZh": "開發者 Himanshu 分析：為什麼大家都在做同一款遊戲？",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "hnUrl": "https://news.ycombinator.com/item?id=51110905",
+      "score": 205,
+      "comments": 127,
+      "summary": "遊戲開發者 Himanshu 整理近期用人工智慧製作的瀏覽器遊戲，發現許多作品的名稱、畫面與操作相近，例如有兩款滑降遊戲都叫 Fall Line。他認為原因之一是訂閱額度到期就作廢，像快過期的餐券，加上年底多家公司加送用量，有人就拿剩下的額度做遊戲；過於簡單的指令也讓成品彼此相似，他說這是自己的假設。他檢視 30 個可由程式助手協助上架的網站，認為平台招攬的對象是開發者，而不是玩家，也表示找不到玩家是否持續回來玩的數據。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 4
+    }
+  ],
+  "humor": [
+    {
+      "src": "data/humor/2026-12-30/same-name.svg",
+      "alt": "兩個人各抱著一個牌子，上面都寫著 Fall Line。",
+      "caption": "兩款滑降遊戲，都叫 Fall Line。",
+      "relatedItemId": "51110905"
+    }
+  ]
+}
