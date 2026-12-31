@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 380">
+  <rect width="360" height="380" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; text-anchor: middle; }
+    .sub { fill: #5e584e; font-size: 14px; }
+    .l { text-anchor: start; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .bar { fill: #5e584e; stroke: #1c1915; stroke-width: 2; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs><marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/></marker></defs>
+  <path class="plain" d="M28,40 L28,322"/>
+  <circle cx="28" cy="47" r="8" fill="#1c1915"/>
+  <rect class="box" x="50" y="16" width="296" height="76"/><text x="64" y="38" class="sub l">現在</text><text x="64" y="61" class="l">小於 384 位元的曲線</text><text x="64" y="82" class="sub l">不建議使用，應開始更換</text>
+  <circle cx="28" cy="137" r="8" fill="#1c1915"/>
+  <rect class="box" x="50" y="106" width="296" height="76"/><text x="64" y="128" class="sub l">2027 年底後</text><text x="64" y="151" class="l">上述曲線</text><text x="64" y="172" class="sub l">禁用，只留舊資料用途</text>
+  <circle cx="28" cy="227" r="8" fill="#1c1915"/>
+  <rect class="box" x="50" y="196" width="296" height="76"/><text x="64" y="218" class="sub l">2028 年底後</text><text x="64" y="241" class="l">RSA 與較大的曲線</text><text x="64" y="262" class="sub l">改列不建議使用</text>
+  <circle cx="28" cy="317" r="8" fill="#1c1915"/>
+  <rect class="box" x="50" y="286" width="296" height="76"/><text x="64" y="308" class="sub l">2032 年底後</text><text x="64" y="331" class="l">量子電腦可破解的公鑰</text><text x="64" y="352" class="sub l">計畫全面禁用</text>
+</svg>

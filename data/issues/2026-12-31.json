@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-31",
+  "issueNumber": 87,
+  "timezone": "Asia/Taipei",
+  "publishedAt": "2026-12-31T07:00:00+08:00",
+  "fetchedAt": "2026-12-31T00:31:39.220Z",
+  "sources": {
+    "github": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "hackernews": {
+      "status": "ok",
+      "fallback": false,
+      "error": null
+    },
+    "producthunt": {
+      "status": "failed",
+      "fallback": false,
+      "error": "沒有環境變數 PRODUCT_HUNT_TOKEN"
+    }
+  },
+  "items": [
+    {
+      "id": "cursor/plugins",
+      "name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "language": "TypeScript",
+      "starsToday": 2574,
+      "stars": 32657,
+      "summary": "這是程式開發工具 Cursor 的官方外掛目錄，給想替 Cursor 增加功能的開發者。外掛像手機的配件，裝上後多一項用途；每個外掛放在自己的資料夾，可以包含給人工智慧代理的技能、規則，或連接外部服務的設定。說明文件目前列出 607 個外掛，多數用來串接其他服務，也有審查程式碼、讀寫 Gmail 與 Google 雲端硬碟等用途。第三方新外掛如果只含固定網址的連線設定，並通過自動檢查與測試，可以不經真人審查就收錄；其餘情況要等人處理。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-31/cursor/plugins.svg",
+        "alt": "從 607 個外掛的目錄挑選需要的外掛，接到 Cursor，就能使用信箱、雲端硬碟等其他工具與服務。",
+        "caption": "從目錄挑外掛，接上 Cursor，多一項用途。"
+      },
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 0
+    },
+    {
+      "id": 51125724,
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "titleZh": "NIST 更新加密演算法汰換時程，小於 384 位元的橢圓曲線 2027 年底後禁用",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "hnUrl": "https://news.ycombinator.com/item?id=51125724",
+      "score": 189,
+      "comments": 61,
+      "summary": "美國國家標準與技術研究院（NIST）更新加密演算法的汰換時程。加密像替資料上鎖，演算法就是鎖的設計。NIST 說，量子電腦的進展與近期公布的破解研究，讓更換更為急迫。小於 384 位元的橢圓曲線加密，包括 P-256 與 Ed25519，現在起列為不建議使用，2027 年底後禁用，只保留驗證舊簽章等舊資料用途。RSA 與 P-384 以上的曲線在 2028 年底後列為不建議使用；2032 年底後，計畫全面禁用量子電腦可破解的公鑰演算法。NIST 要各單位改用 ML-KEM、ML-DSA 與 SLH-DSA 三項標準。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-31/51125724.svg",
+        "alt": "時間軸：現在起不建議使用小於 384 位元的曲線，2027 年底後禁用；2028 年底後 RSA 與較大的曲線列為不建議使用；2032 年底後計畫全面禁用。",
+        "caption": "NIST 的四個時間點，從現在到 2032 年底後。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 0
+    },
+    {
+      "id": "0x0funky/agent-sprite-forge",
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "language": "Python",
+      "starsToday": 2326,
+      "stars": 14761,
+      "summary": "Agent Sprite Forge 是一組給人工智慧代理的「技能」，也就是照著做的工作說明書，給想製作 2D 遊戲圖像的人。使用者用文字描述角色或場景，代理會先畫出一張圖讓人確認，再做出走路、攻擊等動作、地圖，甚至能在瀏覽器玩的遊戲。程式工具會檢查背景、像素格線、大小與時間，只重畫有問題的那幾張，最後輸出 Godot 等遊戲引擎可用的檔案。它可搭配 Codex、Grok 或 Antigravity 使用；Claude Code 能指揮流程但不能畫圖，需要再搭配其中一種。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 1
+    },
+    {
+      "id": 51120999,
+      "title": "Ladybird is now available for Windows",
+      "titleZh": "Ladybird 瀏覽器推出 Windows 早期測試版",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "hnUrl": "https://news.ycombinator.com/item?id=51120999",
+      "score": 865,
+      "comments": 438,
+      "summary": "開發中的瀏覽器 Ladybird 推出 Windows 的早期測試版（alpha），從 2026.53.0 版開始提供下載。早期測試版像還在試菜的新菜單，先請人試用再修改。Andreas Kling 在公告中說，團隊原本打算晚很多才做，因為很多人一直要求才優先處理。它和 macOS、Linux 版使用同一套引擎，網頁內容在隔離環境中執行，目前只支援 x64 架構的個人電腦。公告提醒，Windows 版是三個版本中最新的，可能有其他版本沒有的錯誤，而且測試階段不對安全性作保證。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 1
+    },
+    {
+      "id": "mattpocock/skills",
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "language": "Shell",
+      "starsToday": 1689,
+      "stars": 362375,
+      "summary": "這是開發者 Matt Pocock 公開的個人技能集，給用人工智慧代理寫程式的工程師。技能像食譜卡，寫下一件事該照什麼步驟做。其中「grill-me」要代理動手前先詳細提問，確認雙方想的是同一件事；「tdd」要代理先寫一個不會通過的測試，再寫程式讓它通過；另外還有找出錯誤原因、檢查程式架構的技能。作者說，這些技能刻意做得小、容易修改，也能互相搭配，不限定使用哪一種模型。安裝方式有兩種：會更新的外掛，或複製到專案裡自行修改的檔案。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 2
+    },
+    {
+      "id": 51120884,
+      "title": "How LLMs work, an intuitive and visual guide",
+      "titleZh": "Jonathan Huang 用圖解說明大型語言模型如何預測下一個字",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "hnUrl": "https://news.ycombinator.com/item?id=51120884",
+      "score": 678,
+      "comments": 145,
+      "summary": "Jonathan Huang 撰文圖解大型語言模型（LLM）如何運作，以「法國的首都是」這句話為例。最簡單的做法只看前一個字查表，因此分不出問的是法國還是德國。語言模型則先把句子切成小塊，換成一串串數字，再一層層參考前文，像讀到句尾時回頭看重點，最後算出每個候選字的機率。文章也解釋，模型依機率選字，不正確的內容也可能被選中，所以會出現錯誤答案；把指示在長文後面再寫一次，則可能提高準確度。作者註明，圖中的數字是為了方便理解而編的。",
+      "placeholder": false,
+      "diagram": {
+        "src": "data/diagrams/2026-12-31/51120884.svg",
+        "alt": "句子先切成小塊，換成數字，再一層層參考前文，最後算出下一塊的機率，巴黎最高。",
+        "caption": "以「法國的首都是」為例，模型一步步算出下一個字。"
+      },
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 2
+    },
+    {
+      "id": "OpenBMB/VoxCPM",
+      "name": "OpenBMB/VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "language": "Python",
+      "starsToday": 495,
+      "stars": 46696,
+      "summary": "VoxCPM 是把文字轉成語音的開源模型，像一位照稿朗讀的配音員，給需要合成語音的開發者。目前的主要版本 VoxCPM2 有 20 億個參數，參數就像模型裡可調整的旋鈕。專案表示，它用超過 200 萬小時的語音訓練，支援中文、英文、日文等 30 種語言，也列出閩南話、粵語等中文方言。使用者可以用文字描述想要的聲音，或提供一小段錄音來模仿音色。說明文件禁止用它冒充他人、詐騙或散布假訊息，建議清楚標示合成內容，並提醒每次產生的結果可能不同。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 3
+    },
+    {
+      "id": 51125003,
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "titleZh": "Peter Gutmann 撰文：資安界花太多心力在加密，忽略實際的攻擊",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "hnUrl": "https://news.ycombinator.com/item?id=51125003",
+      "score": 106,
+      "comments": 41,
+      "summary": "奧克蘭大學的 Peter Gutmann 在密碼學郵件論壇發文，認為資安界把太多心力放在更換加密演算法。他的看法像是一直換更好的門鎖，小偷卻從沒關的窗戶進來。他舉例，2012 年有研究發現，近 12,000 個使用 DKIM 電子郵件驗證的網域中，超過 4,000 個金鑰過弱，但他說沒有證據顯示有人攻擊過這些金鑰。他主張，除了已完全被破解的演算法，換哪一種對攻擊者沒有差別，心力應放在程式漏洞、設定錯誤與存取控制等問題。這是他個人的意見。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 3
+    },
+    {
+      "id": "pbakaus/impeccable",
+      "name": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "language": "Rust",
+      "starsToday": 1065,
+      "stars": 133997,
+      "summary": "Impeccable 是給人工智慧程式代理用的網頁設計工具，給用代理製作介面的開發者。它提供 24 個指令，像一張和設計師溝通的詞彙表，例如「bolder」讓保守的設計更鮮明，「quieter」讓太搶眼的畫面收斂，「critique」則替設計評分並排出修改順序。另有一個偵測器，用 63 條固定規則找出人工智慧常見的設計套路與排版問題，例如卡片裡再放卡片、跳過標題層級，執行時不需要語言模型。它可用於 Claude Code、Codex、Gemini CLI 等工具；作者說，它最適合用來改進已經做好的介面。",
+      "placeholder": false,
+      "source": "github",
+      "sourceLabel": "GitHub",
+      "rank": 4
+    },
+    {
+      "id": 51125212,
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "titleZh": "Nick Drozd 公布「嗶嗶忙碌海狸」新紀錄：BBB(3, 3) 大於 10↑↑↑3",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "hnUrl": "https://news.ycombinator.com/item?id=51125212",
+      "score": 80,
+      "comments": 17,
+      "summary": "Nick Drozd 公布「嗶嗶忙碌海狸」遊戲的新紀錄。這個數學遊戲使用圖靈機，也就是一種想像中的簡單電腦，像一個人照著小抄在長紙帶上逐格寫字。玩家要找出規則很少、卻能執行很久才「準停機」的程式；準停機是指部分指令從此不再用到，但機器仍可能繼續跑。新程式只有 3 種狀態、3 種符號，步數下限寫成 10↑↑↑3，箭頭是用來表示極大數字的記號。他在 2025 年公布的下限是 10↑↑6，新舊兩個程式只差一條指令。這個遊戲由 Scott Aaronson 在 2020 年提出。",
+      "placeholder": false,
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "rank": 4
+    }
+  ],
+  "humor": [
+    {
+      "src": "data/humor/2026-12-31/windows-please.svg",
+      "alt": "三個人說想要 Windows 版，另一個人回答那就提前做。",
+      "caption": "原本打算晚很多才做，很多人一直要求，就優先做了。",
+      "relatedItemId": "51120999"
+    }
+  ]
+}
