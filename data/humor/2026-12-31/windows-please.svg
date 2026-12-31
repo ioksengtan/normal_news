@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300">
+  <rect width="360" height="300" fill="#f4f0e6"/>
+  <style>
+    text { font-family: "Noto Serif TC", "Songti TC", "PMingLiU", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif; fill: #1c1915; font-size: 17px; text-anchor: middle; }
+    .sub { fill: #5e584e; font-size: 14px; }
+    .l { text-anchor: start; }
+    .box { fill: #fffdf8; stroke: #1c1915; stroke-width: 2; }
+    .bar { fill: #5e584e; stroke: #1c1915; stroke-width: 2; }
+    .ln { stroke: #1c1915; stroke-width: 2; fill: none; marker-end: url(#箭頭); }
+    .plain { stroke: #1c1915; stroke-width: 2; fill: none; }
+  </style>
+  <defs><marker id="箭頭" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1c1915"/></marker></defs>
+  <path class="plain" d="M20,226 L340,226"/>
+  <rect class="box" x="14" y="24" width="156" height="58"/><text x="92" y="59">想要 Windows 版！</text>
+  <path class="plain" d="M80,82 L80,108"/>
+  <rect class="box" x="190" y="24" width="156" height="58"/><text x="268" y="59">那就提前做。</text>
+  <path class="plain" d="M268,82 L268,108"/>
+  <rect class="box" x="26" y="162" width="28" height="64"/><circle class="box" cx="40" cy="145" r="17"/><circle cx="34" cy="143" r="2.5" fill="#1c1915"/><circle cx="46" cy="143" r="2.5" fill="#1c1915"/><path class="plain" d="M35,153 L45,153"/>
+  <rect class="box" x="61" y="162" width="38" height="64"/><circle class="box" cx="80" cy="140" r="22"/><circle cx="74" cy="138" r="2.5" fill="#1c1915"/><circle cx="86" cy="138" r="2.5" fill="#1c1915"/><path class="plain" d="M75,148 L85,148"/>
+  <rect class="box" x="108" y="162" width="28" height="64"/><circle class="box" cx="122" cy="145" r="17"/><circle cx="116" cy="143" r="2.5" fill="#1c1915"/><circle cx="128" cy="143" r="2.5" fill="#1c1915"/><path class="plain" d="M117,153 L127,153"/>
+  <rect class="box" x="247" y="162" width="42" height="64"/><circle class="box" cx="268" cy="138" r="24"/><circle cx="262" cy="136" r="2.5" fill="#1c1915"/><circle cx="274" cy="136" r="2.5" fill="#1c1915"/><path class="plain" d="M263,146 L273,146"/>
+  <text x="180" y="258">原本打算晚很多才做</text>
+  <text x="180" y="282" class="sub">很多人一直要求，就優先做了</text>
+</svg>
